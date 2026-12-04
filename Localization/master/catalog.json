@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "channel": "master",
-  "upstream_commit": "0e9fa56cf55c97fffe77a7656ab63c5a6a1993c7",
+  "upstream_commit": "9e0e8b718349e7bf2ea01540db07bc8a1043e744",
   "entries": {
     "ui.auto.d01f6c691e27": {
       "source": "%s is active, but not currently used by the game\nPlease enter the game",
@@ -25,7 +25,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10954,
+          "line": 10992,
           "callee": "ImGui::Text:vararg",
           "arg": 5
         }
@@ -40,7 +40,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7257,
+          "line": 7288,
           "callee": "ImGui::Text",
           "arg": 0
         }
@@ -55,7 +55,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7261,
+          "line": 7292,
           "callee": "ImGui::Text",
           "arg": 0
         }
@@ -94,7 +94,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6454,
+          "line": 6485,
           "callee": "ScopedCollapsingHeader",
           "arg": 0
         }
@@ -117,7 +117,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7007,
+          "line": 7038,
           "callee": "SeparatorWithHelpMarker",
           "arg": 1
         }
@@ -140,7 +140,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7409,
+          "line": 7440,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -155,7 +155,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8131,
+          "line": 8162,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -170,7 +170,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5728,
+          "line": 5730,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -185,7 +185,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6543,
+          "line": 6574,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -200,13 +200,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5117,
+          "line": 5119,
           "callee": "ShowTooltip",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6033,
+          "line": 6035,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -221,13 +221,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5119,
+          "line": 5121,
           "callee": "ImGui::Button",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6035,
+          "line": 6037,
           "callee": "ImGui::Button",
           "arg": 0
         }
@@ -242,7 +242,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5732,
+          "line": 5734,
           "callee": "ImGui::Button",
           "arg": 0
         }
@@ -257,31 +257,31 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4172,
+          "line": 4174,
           "callee": "ImGui::Selectable",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7239,
+          "line": 7270,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7286,
+          "line": 7317,
           "callee": "assignment:.label",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7341,
+          "line": 7372,
           "callee": "assignment:.label",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9573,
+          "line": 9611,
           "callee": "ImGui::Selectable",
           "arg": 0
         }
@@ -296,7 +296,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8035,
+          "line": 8066,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -319,13 +319,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7874,
+          "line": 7905,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10806,
+          "line": 10844,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -364,7 +364,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5785,
+          "line": 5787,
           "callee": "ImGui::TextColored",
           "arg": 1
         }
@@ -379,7 +379,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9533,
+          "line": 9571,
           "callee": "ImGui::Button",
           "arg": 0
         }
@@ -394,7 +394,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3781,
+          "line": 3783,
           "callee": "ImGui::Text",
           "arg": 0
         }
@@ -409,7 +409,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10977,
+          "line": 11015,
           "callee": "ImGui::Button",
           "arg": 0
         }
@@ -424,7 +424,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10902,
+          "line": 10940,
           "callee": "ImGui::Button",
           "arg": 0
         }
@@ -439,7 +439,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10985,
+          "line": 11023,
           "callee": "ImGui::Button",
           "arg": 0
         }
@@ -454,7 +454,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7408,
+          "line": 7439,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -469,7 +469,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9541,
+          "line": 9579,
           "callee": "ImGui::Text",
           "arg": 0
         }
@@ -484,7 +484,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9546,
+          "line": 9584,
           "callee": "ImGui::Text",
           "arg": 0
         }
@@ -499,7 +499,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9551,
+          "line": 9589,
           "callee": "ImGui::Text",
           "arg": 0
         }
@@ -522,7 +522,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8584,
+          "line": 8615,
           "callee": "ImGui::ColorEdit3",
           "arg": 0
         }
@@ -545,13 +545,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7597,
+          "line": 7628,
           "callee": "ImGui::Combo",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7645,
+          "line": 7676,
           "callee": "ImGui::Combo",
           "arg": 0
         }
@@ -566,7 +566,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5905,
+          "line": 5907,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -617,7 +617,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8048,
+          "line": 8079,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -640,7 +640,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6600,
+          "line": 6631,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -655,7 +655,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6608,
+          "line": 6639,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -670,7 +670,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6614,
+          "line": 6645,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -685,7 +685,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6578,
+          "line": 6609,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -700,7 +700,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8117,
+          "line": 8148,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -715,7 +715,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6556,
+          "line": 6587,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -730,7 +730,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6584,
+          "line": 6615,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -745,7 +745,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6592,
+          "line": 6623,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -760,7 +760,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6564,
+          "line": 6595,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -847,7 +847,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6570,
+          "line": 6601,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -862,7 +862,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10962,
+          "line": 11000,
           "callee": "StrFmt",
           "arg": 0
         }
@@ -885,7 +885,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5611,
+          "line": 5613,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -900,7 +900,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10787,
+          "line": 10825,
           "callee": "ImGui::InputScalar",
           "arg": 0
         }
@@ -939,13 +939,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5115,
+          "line": 5117,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6031,
+          "line": 6033,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -968,13 +968,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7915,
+          "line": 7946,
           "callee": "ImGui::Checkbox",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9194,
+          "line": 9232,
           "callee": "ImGui::TableSetupColumn",
           "arg": 0
         }
@@ -997,13 +997,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6380,
+          "line": 6411,
           "callee": "ShowTooltip",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6690,
+          "line": 6721,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -1018,7 +1018,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5724,
+          "line": 5726,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -1033,7 +1033,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5915,
+          "line": 5917,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -1048,7 +1048,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10964,
+          "line": 11002,
           "callee": "StrFmt",
           "arg": 0
         }
@@ -1079,13 +1079,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6406,
+          "line": 6437,
           "callee": "ImGui::Checkbox",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6704,
+          "line": 6735,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -1108,7 +1108,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6501,
+          "line": 6532,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -1123,7 +1123,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6633,
+          "line": 6664,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -1138,7 +1138,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6627,
+          "line": 6658,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -1153,7 +1153,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5610,
+          "line": 5612,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -1168,7 +1168,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6510,
+          "line": 6541,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -1183,7 +1183,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6433,
+          "line": 6464,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -1206,13 +1206,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6436,
+          "line": 6467,
           "callee": "ImGui::Checkbox",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6729,
+          "line": 6760,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -1227,13 +1227,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6450,
+          "line": 6481,
           "callee": "ImGui::Checkbox",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6736,
+          "line": 6767,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -1248,13 +1248,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6438,
+          "line": 6469,
           "callee": "ShowTooltip",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6731,
+          "line": 6762,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -1269,7 +1269,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7419,
+          "line": 7450,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -1284,7 +1284,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5921,
+          "line": 5923,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -1299,7 +1299,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7420,
+          "line": 7451,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -1314,13 +1314,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5106,
+          "line": 5108,
           "callee": "ImGui::Checkbox",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6022,
+          "line": 6024,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -1335,7 +1335,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7421,
+          "line": 7452,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -1382,7 +1382,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6762,
+          "line": 6793,
           "callee": "SeparatorWithHelpMarker",
           "arg": 0
         }
@@ -1397,7 +1397,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6772,
+          "line": 6803,
           "callee": "SeparatorWithHelpMarker",
           "arg": 0
         }
@@ -1436,7 +1436,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4259,
+          "line": 4261,
           "callee": "ImGui::Text",
           "arg": 0
         }
@@ -1466,7 +1466,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7007,
+          "line": 7038,
           "callee": "SeparatorWithHelpMarker",
           "arg": 0
         }
@@ -1513,7 +1513,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8057,
+          "line": 8088,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -1528,13 +1528,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6372,
+          "line": 6403,
           "callee": "ImGui::Checkbox",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6688,
+          "line": 6719,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -1565,7 +1565,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5801,
+          "line": 5803,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -1580,7 +1580,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5804,
+          "line": 5806,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -1595,7 +1595,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6417,
+          "line": 6448,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -1618,19 +1618,19 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5338,
+          "line": 5340,
           "callee": "c-string-array",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7301,
+          "line": 7332,
           "callee": "PopulateCombo",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9193,
+          "line": 9231,
           "callee": "ImGui::TableSetupColumn",
           "arg": 0
         }
@@ -1668,7 +1668,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7416,
+          "line": 7447,
           "callee": "PopulateCombo",
           "arg": 0
         }
@@ -1762,7 +1762,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6635,
+          "line": 6666,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -1777,7 +1777,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6629,
+          "line": 6660,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -1792,13 +1792,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10782,
+          "line": 10820,
           "callee": "ImGui::Begin",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10876,
+          "line": 10914,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -1813,7 +1813,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10489,
+          "line": 10527,
           "callee": "ImGui::TextDisabled",
           "arg": 0
         }
@@ -1844,7 +1844,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3689,
+          "line": 3691,
           "callee": "ImGui::TextLinkOpenURL",
           "arg": 0
         }
@@ -1859,7 +1859,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8135,
+          "line": 8166,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -1905,7 +1905,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7380,
+          "line": 7411,
           "callee": "PopulateCombo",
           "arg": 0
         }
@@ -1936,7 +1936,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7440,
+          "line": 7471,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -1967,7 +1967,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10954,
+          "line": 10992,
           "callee": "ImGui::Text:vararg",
           "arg": 5
         }
@@ -1982,13 +1982,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7878,
+          "line": 7909,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10806,
+          "line": 10844,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -2074,13 +2074,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7870,
+          "line": 7901,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10806,
+          "line": 10844,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -2095,7 +2095,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5968,
+          "line": 5970,
           "callee": "ImGui::InputInt",
           "arg": 0
         }
@@ -2110,7 +2110,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5954,
+          "line": 5956,
           "callee": "ImGui::InputInt",
           "arg": 0
         }
@@ -2125,7 +2125,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5959,
+          "line": 5961,
           "callee": "ImGui::InputInt",
           "arg": 0
         }
@@ -2140,7 +2140,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5963,
+          "line": 5965,
           "callee": "ImGui::InputInt",
           "arg": 0
         }
@@ -2155,7 +2155,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5950,
+          "line": 5952,
           "callee": "ImGui::TreeNode",
           "arg": 0
         }
@@ -2186,7 +2186,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4630,
+          "line": 4632,
           "callee": "ImGui::TextColored",
           "arg": 1
         }
@@ -2209,7 +2209,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6490,
+          "line": 6521,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -2232,7 +2232,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10873,
+          "line": 10911,
           "callee": "ImGui::InputScalar",
           "arg": 0
         }
@@ -2247,7 +2247,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5780,
+          "line": 5782,
           "callee": "ImGui::TextColored",
           "arg": 1
         }
@@ -2270,7 +2270,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8594,
+          "line": 8625,
           "callee": "ImGui::Button",
           "arg": 0
         }
@@ -2285,7 +2285,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5977,
+          "line": 5979,
           "callee": "ImGui::Button",
           "arg": 0
         }
@@ -2308,13 +2308,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5127,
+          "line": 5129,
           "callee": "ImGui::Button",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6042,
+          "line": 6044,
           "callee": "ImGui::Button",
           "arg": 0
         }
@@ -2337,7 +2337,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6478,
+          "line": 6509,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -2352,7 +2352,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6624,
+          "line": 6655,
           "callee": "ImGui::TreeNode",
           "arg": 0
         }
@@ -2367,7 +2367,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5775,
+          "line": 5777,
           "callee": "ImGui::TextColored",
           "arg": 1
         }
@@ -2398,7 +2398,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6431,
+          "line": 6462,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -2421,7 +2421,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9506,
+          "line": 9544,
           "callee": "ImGui::Button",
           "arg": 0
         }
@@ -2490,7 +2490,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4264,
+          "line": 4266,
           "callee": "ImGui::Button",
           "arg": 0
         }
@@ -2521,7 +2521,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6538,
+          "line": 6569,
           "callee": "ImGui::TreeNode",
           "arg": 0
         }
@@ -2536,7 +2536,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5933,
+          "line": 5935,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -2551,13 +2551,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7882,
+          "line": 7913,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10806,
+          "line": 10844,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -2572,13 +2572,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7866,
+          "line": 7897,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10806,
+          "line": 10844,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -2648,7 +2648,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3683,
+          "line": 3685,
           "callee": "ImGui::TextColored",
           "arg": 1
         }
@@ -2671,7 +2671,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10814,
+          "line": 10852,
           "callee": "ImGui::BeginCombo",
           "arg": 0
         }
@@ -2686,7 +2686,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10867,
+          "line": 10905,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -2709,7 +2709,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6055,
+          "line": 6057,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -2724,13 +2724,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6452,
+          "line": 6483,
           "callee": "ShowTooltip",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6738,
+          "line": 6769,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -2745,7 +2745,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10894,
+          "line": 10932,
           "callee": "ImGui::Button",
           "arg": 0
         }
@@ -2760,7 +2760,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6780,
+          "line": 6811,
           "callee": "ImGui::TextColored",
           "arg": 1
         }
@@ -2783,7 +2783,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5245,
+          "line": 5247,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -2798,7 +2798,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4239,
+          "line": 4241,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -2834,7 +2834,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4955,
+          "line": 4957,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -2849,13 +2849,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5239,
+          "line": 5241,
           "callee": "ShowTooltip",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5248,
+          "line": 5250,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -2870,7 +2870,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5794,
+          "line": 5796,
           "callee": "ImGui::TextColored",
           "arg": 1
         }
@@ -2901,7 +2901,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10495,
+          "line": 10533,
           "callee": "ImGui::TextColored",
           "arg": 1
         }
@@ -2916,7 +2916,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8053,
+          "line": 8084,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -2939,7 +2939,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4658,
+          "line": 4660,
           "callee": "ImGui::TextColored",
           "arg": 1
         }
@@ -2978,49 +2978,49 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4715,
+          "line": 4717,
           "callee": ".set_disabled",
           "arg": 1
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4738,
+          "line": 4740,
           "callee": ".set_disabled",
           "arg": 1
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4742,
+          "line": 4744,
           "callee": ".set_disabled",
           "arg": 1
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4746,
+          "line": 4748,
           "callee": ".set_disabled",
           "arg": 1
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4790,
+          "line": 4792,
           "callee": ".set_disabled",
           "arg": 1
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4794,
+          "line": 4796,
           "callee": ".set_disabled",
           "arg": 1
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4798,
+          "line": 4800,
           "callee": ".set_disabled",
           "arg": 1
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4909,
+          "line": 4911,
           "callee": ".set_disabled",
           "arg": 1
         }
@@ -3035,7 +3035,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4725,
+          "line": 4727,
           "callee": ".set_disabled",
           "arg": 1
         }
@@ -3050,7 +3050,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4732,
+          "line": 4734,
           "callee": ".set_disabled",
           "arg": 1
         }
@@ -3065,13 +3065,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4799,
+          "line": 4801,
           "callee": ".set_disabled",
           "arg": 1
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4872,
+          "line": 4874,
           "callee": ".set_disabled",
           "arg": 1
         }
@@ -3102,7 +3102,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6817,
+          "line": 6848,
           "callee": "container:std::vector<FlagDefinition>",
           "arg": 0
         }
@@ -3117,7 +3117,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6830,
+          "line": 6861,
           "callee": "container:std::vector<FlagDefinition>",
           "arg": 0
         }
@@ -3132,7 +3132,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6831,
+          "line": 6862,
           "callee": "container:std::vector<FlagDefinition>",
           "arg": 0
         }
@@ -3147,7 +3147,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6836,
+          "line": 6867,
           "callee": "container:std::vector<FlagDefinition>",
           "arg": 0
         }
@@ -3162,7 +3162,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6837,
+          "line": 6868,
           "callee": "container:std::vector<FlagDefinition>",
           "arg": 0
         }
@@ -3185,7 +3185,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6818,
+          "line": 6849,
           "callee": "container:std::vector<FlagDefinition>",
           "arg": 0
         }
@@ -3200,7 +3200,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6823,
+          "line": 6854,
           "callee": "container:std::vector<FlagDefinition>",
           "arg": 0
         }
@@ -3215,7 +3215,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6824,
+          "line": 6855,
           "callee": "container:std::vector<FlagDefinition>",
           "arg": 0
         }
@@ -3238,7 +3238,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6826,
+          "line": 6857,
           "callee": "container:std::vector<FlagDefinition>",
           "arg": 0
         }
@@ -3253,7 +3253,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6843,
+          "line": 6874,
           "callee": "ImGui::Text",
           "arg": 0
         }
@@ -3268,7 +3268,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6857,
+          "line": 6888,
           "callee": "ScopedCollapsingHeader",
           "arg": 0
         }
@@ -3283,7 +3283,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6897,
+          "line": 6928,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -3298,7 +3298,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6901,
+          "line": 6932,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -3369,7 +3369,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5301,
+          "line": 5303,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -3384,7 +3384,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5305,
+          "line": 5307,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -3407,7 +3407,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5338,
+          "line": 5340,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -3422,7 +3422,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5338,
+          "line": 5340,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -3437,7 +3437,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5339,
+          "line": 5341,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -3452,7 +3452,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5340,
+          "line": 5342,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -3467,7 +3467,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5341,
+          "line": 5343,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -3482,7 +3482,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5367,
+          "line": 5369,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -3497,7 +3497,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5677,
+          "line": 5679,
           "callee": "ImGui::TreeNode",
           "arg": 0
         }
@@ -3512,7 +3512,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5680,
+          "line": 5682,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -3527,7 +3527,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5690,
+          "line": 5692,
           "callee": "ImGui::InputFloat",
           "arg": 0
         }
@@ -3542,7 +3542,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5697,
+          "line": 5699,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -3557,7 +3557,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5708,
+          "line": 5710,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -3572,7 +3572,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5715,
+          "line": 5717,
           "callee": "ImGui::SliderInt",
           "arg": 0
         }
@@ -3587,7 +3587,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6649,
+          "line": 6680,
           "callee": "ImGui::TreeNode",
           "arg": 0
         }
@@ -3602,7 +3602,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6652,
+          "line": 6683,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -3617,7 +3617,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8674,
+          "line": 8705,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -3632,7 +3632,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10706,
+          "line": 10744,
           "callee": "ImGui::Button",
           "arg": 0
         }
@@ -3655,7 +3655,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/dllmain.cpp",
-          "line": 2186,
+          "line": 2227,
           "callee": ".setTitle",
           "arg": 0
         }
@@ -5353,109 +5353,109 @@
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6869,
+          "line": 6900,
           "callee": "ImGui::SetTooltip",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8297,
+          "line": 8328,
           "callee": "ImGui::TextWrapped",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8307,
+          "line": 8338,
           "callee": "ImGui::TextWrapped",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8767,
+          "line": 8798,
           "callee": "ImGui::TextWrapped",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9202,
+          "line": 9240,
           "callee": "ImGui::TextDisabled",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9731,
+          "line": 9769,
           "callee": "ImGui::TextDisabled",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9819,
+          "line": 9857,
           "callee": "ImGui::TextDisabled",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9823,
+          "line": 9861,
           "callee": "ImGui::TextDisabled",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9852,
+          "line": 9890,
           "callee": "ImGui::TextDisabled",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9869,
+          "line": 9907,
           "callee": "ImGui::TextWrapped",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9881,
+          "line": 9919,
           "callee": "ImGui::TextWrapped",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10236,
+          "line": 10274,
           "callee": "ImGui::TextDisabled",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10467,
+          "line": 10505,
           "callee": "ImGui::TextColored",
           "arg": 1
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10667,
+          "line": 10705,
           "callee": "ImGui::Text",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10670,
+          "line": 10708,
           "callee": "ImGui::Text",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10689,
+          "line": 10727,
           "callee": "ImGui::Text",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10692,
+          "line": 10730,
           "callee": "ImGui::Text",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 11013,
+          "line": 11051,
           "callee": "ImGui::TextWrapped",
           "arg": 0
         }
@@ -5609,7 +5609,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3529,
+          "line": 3531,
           "callee": "StrFmt",
           "arg": 0
         }
@@ -5777,7 +5777,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8145,
+          "line": 8176,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -5791,7 +5791,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3910,
+          "line": 3912,
           "callee": "ImGui::TextColored",
           "arg": 1
         }
@@ -5805,7 +5805,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3917,
+          "line": 3919,
           "callee": "ScopedCollapsingHeader",
           "arg": 0
         }
@@ -5819,7 +5819,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3923,
+          "line": 3925,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -5833,7 +5833,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3934,
+          "line": 3936,
           "callee": "ScopedCollapsingHeader",
           "arg": 0
         }
@@ -5847,7 +5847,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3940,
+          "line": 3942,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -5861,7 +5861,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3944,
+          "line": 3946,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -5875,7 +5875,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3958,
+          "line": 3960,
           "callee": "ScopedCollapsingHeader",
           "arg": 0
         }
@@ -5889,7 +5889,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3963,
+          "line": 3965,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -5903,7 +5903,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3963,
+          "line": 3965,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -5917,7 +5917,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3971,
+          "line": 3973,
           "callee": "ImGui::BeginCombo",
           "arg": 0
         }
@@ -5931,7 +5931,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3985,
+          "line": 3987,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -5945,7 +5945,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3987,
+          "line": 3989,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -5959,7 +5959,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3994,
+          "line": 3996,
           "callee": "ImGui::InputInt",
           "arg": 0
         }
@@ -5979,31 +5979,31 @@
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4036,
+          "line": 4038,
           "callee": "StrFmt",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5506,
+          "line": 5508,
           "callee": "StrFmt",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5511,
+          "line": 5513,
           "callee": "StrFmt",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6916,
+          "line": 6947,
           "callee": "StrFmt",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6921,
+          "line": 6952,
           "callee": "StrFmt",
           "arg": 0
         }
@@ -6017,7 +6017,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4040,
+          "line": 4042,
           "callee": "ImGui::BeginCombo",
           "arg": 0
         }
@@ -6031,7 +6031,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4044,
+          "line": 4046,
           "callee": "StrFmt",
           "arg": 0
         }
@@ -6045,7 +6045,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4058,
+          "line": 4060,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -6066,7 +6066,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4068,
+          "line": 4070,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -6080,7 +6080,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4068,
+          "line": 4070,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -6094,7 +6094,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4068,
+          "line": 4070,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -6108,7 +6108,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4068,
+          "line": 4070,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -6122,7 +6122,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4078,
+          "line": 4080,
           "callee": "ImGui::Combo",
           "arg": 0
         }
@@ -6136,7 +6136,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4102,
+          "line": 4104,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -6150,25 +6150,25 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4108,
+          "line": 4110,
           "callee": "c-string-array",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4286,
+          "line": 4288,
           "callee": "ImGui::Button",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5000,
+          "line": 5002,
           "callee": "ImGui::Selectable",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7229,
+          "line": 7260,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -6182,7 +6182,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4108,
+          "line": 4110,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -6196,7 +6196,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4108,
+          "line": 4110,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -6210,7 +6210,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4108,
+          "line": 4110,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -6224,7 +6224,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4108,
+          "line": 4110,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -6238,7 +6238,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4108,
+          "line": 4110,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -6252,7 +6252,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4108,
+          "line": 4110,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -6266,7 +6266,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4116,
+          "line": 4118,
           "callee": "ImGui::Combo",
           "arg": 0
         }
@@ -6280,7 +6280,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4126,
+          "line": 4128,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -6294,7 +6294,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4141,
+          "line": 4143,
           "callee": "ImGui::TextDisabled",
           "arg": 0
         }
@@ -6308,13 +6308,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4143,
+          "line": 4145,
           "callee": "ImGui::TextColored",
           "arg": 1
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4204,
+          "line": 4206,
           "callee": "ImGui::TextColored",
           "arg": 1
         }
@@ -6328,13 +6328,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4139,
+          "line": 4141,
           "callee": "ImGui::TextDisabled",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4145,
+          "line": 4147,
           "callee": "ImGui::TextDisabled",
           "arg": 0
         }
@@ -6348,13 +6348,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4213,
+          "line": 4215,
           "callee": "ImGui::Checkbox",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4368,
+          "line": 4370,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -6368,7 +6368,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4227,
+          "line": 4229,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -6396,7 +6396,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4275,
+          "line": 4277,
           "callee": "ImGui::Button",
           "arg": 0
         }
@@ -6410,7 +6410,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4298,
+          "line": 4300,
           "callee": "ScopedCollapsingHeader",
           "arg": 0
         }
@@ -6424,7 +6424,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4307,
+          "line": 4309,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -6438,7 +6438,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4310,
+          "line": 4312,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -6452,7 +6452,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4318,
+          "line": 4320,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -6466,7 +6466,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4321,
+          "line": 4323,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -6480,7 +6480,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4326,
+          "line": 4328,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -6494,7 +6494,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4329,
+          "line": 4331,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -6508,7 +6508,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4334,
+          "line": 4336,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -6522,7 +6522,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4337,
+          "line": 4339,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -6536,7 +6536,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4346,
+          "line": 4348,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -6550,7 +6550,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4349,
+          "line": 4351,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -6564,7 +6564,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4386,
+          "line": 4388,
           "callee": "ImGui::TextColored",
           "arg": 1
         }
@@ -6578,7 +6578,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4387,
+          "line": 4389,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -6592,13 +6592,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4398,
+          "line": 4400,
           "callee": "ImGui::Checkbox",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4425,
+          "line": 4427,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -6612,7 +6612,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4401,
+          "line": 4403,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -6626,7 +6626,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4428,
+          "line": 4430,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -6640,7 +6640,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4453,
+          "line": 4455,
           "callee": "ImGui::Button",
           "arg": 0
         }
@@ -6654,7 +6654,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4475,
+          "line": 4477,
           "callee": "ScopedCollapsingHeader:conditional",
           "arg": 0
         }
@@ -6668,7 +6668,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4475,
+          "line": 4477,
           "callee": "ScopedCollapsingHeader:conditional",
           "arg": 0
         }
@@ -6682,7 +6682,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4482,
+          "line": 4484,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -6696,7 +6696,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4485,
+          "line": 4487,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -6717,7 +6717,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4779,
+          "line": 4781,
           "callee": "assignment:.tooltip",
           "arg": 0
         }
@@ -6731,7 +6731,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4783,
+          "line": 4785,
           "callee": ".set_disabled",
           "arg": 1
         }
@@ -6745,25 +6745,25 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4876,
+          "line": 4878,
           "callee": "assignment:.label",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7228,
+          "line": 7259,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7238,
+          "line": 7269,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10427,
+          "line": 10465,
           "callee": "ImGui::TextDisabled",
           "arg": 0
         }
@@ -6777,7 +6777,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4887,
+          "line": 4889,
           "callee": ".set_disabled",
           "arg": 1
         }
@@ -6791,7 +6791,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4890,
+          "line": 4892,
           "callee": ".set_disabled",
           "arg": 1
         }
@@ -6805,7 +6805,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4906,
+          "line": 4908,
           "callee": ".set_disabled",
           "arg": 1
         }
@@ -6819,7 +6819,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4912,
+          "line": 4914,
           "callee": ".set_disabled",
           "arg": 1
         }
@@ -6833,7 +6833,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4961,
+          "line": 4963,
           "callee": "PopulateCombo",
           "arg": 0
         }
@@ -6847,7 +6847,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4962,
+          "line": 4964,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -6868,7 +6868,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4971,
+          "line": 4973,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -6882,7 +6882,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4975,
+          "line": 4977,
           "callee": "PopulateCombo",
           "arg": 0
         }
@@ -6896,7 +6896,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4976,
+          "line": 4978,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -6917,7 +6917,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5057,
+          "line": 5059,
           "callee": "ImGui::TextColored",
           "arg": 1
         }
@@ -6938,7 +6938,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5143,
+          "line": 5145,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -6952,7 +6952,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5144,
+          "line": 5146,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -6966,7 +6966,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5153,
+          "line": 5155,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -6980,7 +6980,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5157,
+          "line": 5159,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -6994,7 +6994,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5167,
+          "line": 5169,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -7015,7 +7015,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5188,
+          "line": 5190,
           "callee": "ScopedCollapsingHeader",
           "arg": 0
         }
@@ -7029,7 +7029,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5200,
+          "line": 5202,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -7050,7 +7050,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5217,
+          "line": 5219,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -7071,7 +7071,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5236,
+          "line": 5238,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -7085,7 +7085,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5252,
+          "line": 5254,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -7099,7 +7099,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5255,
+          "line": 5257,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -7113,7 +7113,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5261,
+          "line": 5263,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -7127,7 +7127,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5264,
+          "line": 5266,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -7141,7 +7141,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5313,
+          "line": 5315,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -7155,7 +7155,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5318,
+          "line": 5320,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -7169,7 +7169,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5323,
+          "line": 5325,
           "callee": "ImGui::InputInt",
           "arg": 0
         }
@@ -7183,7 +7183,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5328,
+          "line": 5330,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -7197,7 +7197,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5348,
+          "line": 5350,
           "callee": "ImGui::BeginCombo",
           "arg": 0
         }
@@ -7211,7 +7211,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5375,
+          "line": 5377,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -7232,7 +7232,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6917,
+          "line": 6948,
           "callee": "ImGui::BeginCombo",
           "arg": 0
         }
@@ -7246,13 +7246,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5525,
+          "line": 5527,
           "callee": "ShowTooltip",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6930,
+          "line": 6961,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -7266,7 +7266,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6934,
+          "line": 6965,
           "callee": "ImGui::Button",
           "arg": 0
         }
@@ -7287,7 +7287,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5531,
+          "line": 5533,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -7301,13 +7301,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5542,
+          "line": 5544,
           "callee": "ShowTooltip",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6952,
+          "line": 6983,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -7321,7 +7321,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6966,
+          "line": 6997,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -7335,7 +7335,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6979,
+          "line": 7010,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -7384,7 +7384,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5628,
+          "line": 5630,
           "callee": "ImGui::TreeNode",
           "arg": 0
         }
@@ -7398,7 +7398,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5632,
+          "line": 5634,
           "callee": "ImGui::InputInt",
           "arg": 0
         }
@@ -7412,7 +7412,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5637,
+          "line": 5639,
           "callee": "ImGui::InputInt",
           "arg": 0
         }
@@ -7426,7 +7426,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5641,
+          "line": 5643,
           "callee": "ImGui::InputInt",
           "arg": 0
         }
@@ -7440,7 +7440,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5646,
+          "line": 5648,
           "callee": "ImGui::InputInt",
           "arg": 0
         }
@@ -7454,7 +7454,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5650,
+          "line": 5652,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -7468,7 +7468,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5655,
+          "line": 5657,
           "callee": "ImGui::Button",
           "arg": 0
         }
@@ -7482,7 +7482,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5663,
+          "line": 5665,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -7496,7 +7496,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5692,
+          "line": 5694,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -7510,7 +7510,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5699,
+          "line": 5701,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -7524,7 +7524,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5710,
+          "line": 5712,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -7538,7 +7538,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5717,
+          "line": 5719,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -7552,7 +7552,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5936,
+          "line": 5938,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -7566,7 +7566,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5924,
+          "line": 5926,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -7580,7 +7580,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5947,
+          "line": 5949,
           "callee": "ScopedCollapsingHeader",
           "arg": 0
         }
@@ -7594,7 +7594,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5972,
+          "line": 5974,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -7608,7 +7608,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5985,
+          "line": 5987,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -7622,7 +7622,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6008,
+          "line": 6010,
           "callee": "ImGui::TextColored",
           "arg": 1
         }
@@ -7643,13 +7643,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6387,
+          "line": 6418,
           "callee": "ImGui::InputInt",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6697,
+          "line": 6728,
           "callee": "ImGui::InputInt",
           "arg": 0
         }
@@ -7663,13 +7663,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6397,
+          "line": 6428,
           "callee": "ShowTooltip",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6699,
+          "line": 6730,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -7683,7 +7683,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6400,
+          "line": 6431,
           "callee": "ImGui::Button",
           "arg": 0
         }
@@ -7697,7 +7697,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6411,
+          "line": 6442,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -7711,7 +7711,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6422,
+          "line": 6453,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -7725,7 +7725,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6483,
+          "line": 6514,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -7739,7 +7739,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6495,
+          "line": 6526,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -7753,7 +7753,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6520,
+          "line": 6551,
           "callee": "ImGui::Text",
           "arg": 0
         }
@@ -7767,7 +7767,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6526,
+          "line": 6557,
           "callee": "ImGui::Button",
           "arg": 0
         }
@@ -7788,7 +7788,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6558,
+          "line": 6589,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -7802,7 +7802,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6566,
+          "line": 6597,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -7816,7 +7816,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6572,
+          "line": 6603,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -7830,7 +7830,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6580,
+          "line": 6611,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -7844,7 +7844,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6586,
+          "line": 6617,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -7858,7 +7858,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6594,
+          "line": 6625,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -7872,7 +7872,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6602,
+          "line": 6633,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -7886,7 +7886,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6610,
+          "line": 6641,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -7900,7 +7900,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6616,
+          "line": 6647,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -7914,7 +7914,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6640,
+          "line": 6671,
           "callee": "ImGui::InputFloat",
           "arg": 0
         }
@@ -7928,7 +7928,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6642,
+          "line": 6673,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -7942,7 +7942,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6654,
+          "line": 6685,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -7956,7 +7956,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6666,
+          "line": 6697,
           "callee": "ImGui::Text",
           "arg": 0
         }
@@ -7970,7 +7970,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6671,
+          "line": 6702,
           "callee": "ImGui::TextColored",
           "arg": 1
         }
@@ -7984,7 +7984,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6676,
+          "line": 6707,
           "callee": "ImGui::TextColored",
           "arg": 1
         }
@@ -7998,7 +7998,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6763,
+          "line": 6794,
           "callee": "SeparatorWithHelpMarker",
           "arg": 1
         }
@@ -8012,7 +8012,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6767,
+          "line": 6798,
           "callee": "ImGui::TextColored",
           "arg": 1
         }
@@ -8026,7 +8026,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6773,
+          "line": 6804,
           "callee": "SeparatorWithHelpMarker",
           "arg": 1
         }
@@ -8040,7 +8040,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6777,
+          "line": 6808,
           "callee": "ImGui::TextColored",
           "arg": 1
         }
@@ -8054,7 +8054,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6784,
+          "line": 6815,
           "callee": "SeparatorWithHelpMarker",
           "arg": 0
         }
@@ -8068,7 +8068,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6784,
+          "line": 6815,
           "callee": "SeparatorWithHelpMarker",
           "arg": 1
         }
@@ -8082,7 +8082,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6793,
+          "line": 6824,
           "callee": "SeparatorWithHelpMarker",
           "arg": 0
         }
@@ -8096,7 +8096,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6794,
+          "line": 6825,
           "callee": "SeparatorWithHelpMarker",
           "arg": 1
         }
@@ -8117,7 +8117,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6808,
+          "line": 6839,
           "callee": "ImGui::Text",
           "arg": 0
         }
@@ -8131,7 +8131,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6817,
+          "line": 6848,
           "callee": "container:std::vector<FlagDefinition>",
           "arg": 0
         }
@@ -8145,7 +8145,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6818,
+          "line": 6849,
           "callee": "container:std::vector<FlagDefinition>",
           "arg": 0
         }
@@ -8159,7 +8159,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6823,
+          "line": 6854,
           "callee": "container:std::vector<FlagDefinition>",
           "arg": 0
         }
@@ -8173,7 +8173,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6824,
+          "line": 6855,
           "callee": "container:std::vector<FlagDefinition>",
           "arg": 0
         }
@@ -8187,7 +8187,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6826,
+          "line": 6857,
           "callee": "container:std::vector<FlagDefinition>",
           "arg": 0
         }
@@ -8201,7 +8201,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6830,
+          "line": 6861,
           "callee": "container:std::vector<FlagDefinition>",
           "arg": 0
         }
@@ -8215,7 +8215,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6831,
+          "line": 6862,
           "callee": "container:std::vector<FlagDefinition>",
           "arg": 0
         }
@@ -8229,7 +8229,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6832,
+          "line": 6863,
           "callee": "container:std::vector<FlagDefinition>",
           "arg": 0
         }
@@ -8243,7 +8243,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6833,
+          "line": 6864,
           "callee": "container:std::vector<FlagDefinition>",
           "arg": 0
         }
@@ -8257,7 +8257,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6834,
+          "line": 6865,
           "callee": "container:std::vector<FlagDefinition>",
           "arg": 0
         }
@@ -8271,7 +8271,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6835,
+          "line": 6866,
           "callee": "container:std::vector<FlagDefinition>",
           "arg": 0
         }
@@ -8285,7 +8285,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6836,
+          "line": 6867,
           "callee": "container:std::vector<FlagDefinition>",
           "arg": 0
         }
@@ -8299,7 +8299,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6837,
+          "line": 6868,
           "callee": "container:std::vector<FlagDefinition>",
           "arg": 0
         }
@@ -8313,7 +8313,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6849,
+          "line": 6880,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -8327,7 +8327,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6853,
+          "line": 6884,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -8341,7 +8341,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6874,
+          "line": 6905,
           "callee": "ImGui::TextDisabled",
           "arg": 0
         }
@@ -8355,7 +8355,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6878,
+          "line": 6909,
           "callee": "ImGui::TextDisabled",
           "arg": 0
         }
@@ -8369,19 +8369,19 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6224,
+          "line": 6255,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6884,
+          "line": 6915,
           "callee": "ImGui::TextDisabled",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8508,
+          "line": 8539,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -8395,7 +8395,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6942,
+          "line": 6973,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -8409,7 +8409,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6956,
+          "line": 6987,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -8437,7 +8437,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5270,
+          "line": 5272,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -8451,7 +8451,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5273,
+          "line": 5275,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -8465,7 +8465,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5278,
+          "line": 5280,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -8479,7 +8479,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5281,
+          "line": 5283,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -8493,7 +8493,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4631,
+          "line": 4633,
           "callee": "ImGui::Text",
           "arg": 0
         }
@@ -8514,7 +8514,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7010,
+          "line": 7041,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -8528,7 +8528,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7014,
+          "line": 7045,
           "callee": "ScopedCollapsingHeader",
           "arg": 0
         }
@@ -8542,7 +8542,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7029,
+          "line": 7060,
           "callee": "ImGui::RadioButton",
           "arg": 0
         }
@@ -8556,7 +8556,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7038,
+          "line": 7069,
           "callee": "ImGui::RadioButton",
           "arg": 0
         }
@@ -8570,7 +8570,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7047,
+          "line": 7078,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -8584,13 +8584,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7050,
+          "line": 7081,
           "callee": "ShowTooltip",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7057,
+          "line": 7088,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -8604,7 +8604,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7054,
+          "line": 7085,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -8618,7 +8618,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7066,
+          "line": 7097,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -8632,13 +8632,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7068,
+          "line": 7099,
           "callee": "ShowTooltip",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7073,
+          "line": 7104,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -8652,7 +8652,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7071,
+          "line": 7102,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -8666,7 +8666,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7076,
+          "line": 7107,
           "callee": "ImGui::Button",
           "arg": 0
         }
@@ -8680,7 +8680,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7085,
+          "line": 7116,
           "callee": "ImGui::Text",
           "arg": 0
         }
@@ -8694,7 +8694,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7106,
+          "line": 7137,
           "callee": "SeparatorWithHelpMarker",
           "arg": 0
         }
@@ -8708,7 +8708,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7106,
+          "line": 7137,
           "callee": "SeparatorWithHelpMarker",
           "arg": 1
         }
@@ -8729,7 +8729,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7142,
+          "line": 7173,
           "callee": "ImGui::Text",
           "arg": 0
         }
@@ -8743,7 +8743,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7145,
+          "line": 7176,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -8757,7 +8757,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7149,
+          "line": 7180,
           "callee": "ImGui::TextColored",
           "arg": 1
         }
@@ -8771,7 +8771,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7159,
+          "line": 7190,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -8785,7 +8785,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7161,
+          "line": 7192,
           "callee": "ImGui::Button",
           "arg": 0
         }
@@ -8799,7 +8799,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7168,
+          "line": 7199,
           "callee": "ImGui::Button",
           "arg": 0
         }
@@ -8813,7 +8813,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7175,
+          "line": 7206,
           "callee": "ScopedCollapsingHeader",
           "arg": 0
         }
@@ -8827,7 +8827,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7181,
+          "line": 7212,
           "callee": "ImGui::InputInt",
           "arg": 0
         }
@@ -8841,7 +8841,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7193,
+          "line": 7224,
           "callee": "ImGui::Text",
           "arg": 0
         }
@@ -8855,7 +8855,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7197,
+          "line": 7228,
           "callee": "ImGui::Button",
           "arg": 0
         }
@@ -8911,7 +8911,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7408,
+          "line": 7439,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -8925,7 +8925,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7410,
+          "line": 7441,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -8939,7 +8939,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7411,
+          "line": 7442,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -8953,7 +8953,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7412,
+          "line": 7443,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -8967,7 +8967,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7413,
+          "line": 7444,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -8988,13 +8988,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7231,
+          "line": 7262,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7244,
+          "line": 7275,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -9008,13 +9008,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7232,
+          "line": 7263,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7242,
+          "line": 7273,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -9028,7 +9028,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7233,
+          "line": 7264,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -9042,7 +9042,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7240,
+          "line": 7271,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -9056,7 +9056,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7243,
+          "line": 7274,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -9070,7 +9070,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7424,
+          "line": 7455,
           "callee": "PopulateCombo",
           "arg": 0
         }
@@ -9084,7 +9084,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7451,
+          "line": 7482,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -9126,7 +9126,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7497,
+          "line": 7528,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -9147,7 +9147,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7497,
+          "line": 7528,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -9168,7 +9168,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7498,
+          "line": 7529,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -9189,7 +9189,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7540,
+          "line": 7571,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -9203,7 +9203,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7542,
+          "line": 7573,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -9217,7 +9217,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7664,
+          "line": 7695,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -9231,7 +9231,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7667,
+          "line": 7698,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -9245,7 +9245,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7672,
+          "line": 7703,
           "callee": "ScopedCollapsingHeader",
           "arg": 0
         }
@@ -9259,7 +9259,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7547,
+          "line": 7578,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -9280,13 +9280,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7682,
+          "line": 7713,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7704,
+          "line": 7735,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -9300,13 +9300,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7685,
+          "line": 7716,
           "callee": "ShowTooltip",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7707,
+          "line": 7738,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -9320,13 +9320,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7692,
+          "line": 7723,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7714,
+          "line": 7745,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -9340,13 +9340,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7695,
+          "line": 7726,
           "callee": "ShowTooltip",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7717,
+          "line": 7748,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -9360,7 +9360,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7724,
+          "line": 7755,
           "callee": "ImGui::Button",
           "arg": 0
         }
@@ -9374,7 +9374,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7734,
+          "line": 7765,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -9388,7 +9388,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7737,
+          "line": 7768,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -9402,7 +9402,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7742,
+          "line": 7773,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -9423,7 +9423,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7752,
+          "line": 7783,
           "callee": "ScopedCollapsingHeader",
           "arg": 0
         }
@@ -9437,19 +9437,19 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7564,
+          "line": 7595,
           "callee": "ImGui::Checkbox",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7617,
+          "line": 7648,
           "callee": "ImGui::Checkbox",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7762,
+          "line": 7793,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -9463,19 +9463,19 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7567,
+          "line": 7598,
           "callee": "ShowTooltip",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7620,
+          "line": 7651,
           "callee": "ShowTooltip",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7764,
+          "line": 7795,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -9489,7 +9489,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7769,
+          "line": 7800,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -9503,7 +9503,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7772,
+          "line": 7803,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -9517,7 +9517,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7778,
+          "line": 7809,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -9531,7 +9531,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7781,
+          "line": 7812,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -9545,7 +9545,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7786,
+          "line": 7817,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -9559,7 +9559,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7789,
+          "line": 7820,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -9573,7 +9573,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7822,
+          "line": 7853,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -9587,7 +9587,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7829,
+          "line": 7860,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -9601,7 +9601,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7836,
+          "line": 7867,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -9615,7 +9615,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7844,
+          "line": 7875,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -9629,7 +9629,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7855,
+          "line": 7886,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -9643,7 +9643,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7918,
+          "line": 7949,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -9657,7 +9657,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7933,
+          "line": 7964,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -9671,7 +9671,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7934,
+          "line": 7965,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -9685,7 +9685,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7935,
+          "line": 7966,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -9699,7 +9699,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7936,
+          "line": 7967,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -9713,7 +9713,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7937,
+          "line": 7968,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -9727,7 +9727,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7938,
+          "line": 7969,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -9741,7 +9741,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7939,
+          "line": 7970,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -9755,7 +9755,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7940,
+          "line": 7971,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -9769,7 +9769,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7941,
+          "line": 7972,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -9783,7 +9783,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7942,
+          "line": 7973,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -9797,7 +9797,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7943,
+          "line": 7974,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -9811,7 +9811,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7944,
+          "line": 7975,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -9825,7 +9825,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7945,
+          "line": 7976,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -9839,7 +9839,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7946,
+          "line": 7977,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -9853,7 +9853,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7947,
+          "line": 7978,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -9867,7 +9867,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7948,
+          "line": 7979,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -9881,7 +9881,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7964,
+          "line": 7995,
           "callee": "PopulateCombo",
           "arg": 0
         }
@@ -9895,7 +9895,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7975,
+          "line": 8006,
           "callee": "ImGui::Button",
           "arg": 0
         }
@@ -9909,7 +9909,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7998,
+          "line": 8029,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -9923,7 +9923,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8003,
+          "line": 8034,
           "callee": "ImGui::Text",
           "arg": 0
         }
@@ -9937,7 +9937,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8004,
+          "line": 8035,
           "callee": "ImGui::Text:vararg",
           "arg": 1
         }
@@ -9951,7 +9951,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8004,
+          "line": 8035,
           "callee": "ImGui::Text:vararg",
           "arg": 1
         }
@@ -9965,7 +9965,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8040,
+          "line": 8071,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -9979,7 +9979,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8062,
+          "line": 8093,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -9993,7 +9993,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8075,
+          "line": 8106,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -10007,7 +10007,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8089,
+          "line": 8120,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -10021,7 +10021,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8066,
+          "line": 8097,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -10035,7 +10035,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8071,
+          "line": 8102,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -10049,7 +10049,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8162,
+          "line": 8193,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -10063,7 +10063,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8165,
+          "line": 8196,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -10077,7 +10077,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8170,
+          "line": 8201,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -10091,7 +10091,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8190,
+          "line": 8221,
           "callee": "ScopedCollapsingHeader",
           "arg": 0
         }
@@ -10105,7 +10105,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8196,
+          "line": 8227,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -10119,7 +10119,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8202,
+          "line": 8233,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -10133,7 +10133,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8206,
+          "line": 8237,
           "callee": "ImGui::SliderInt",
           "arg": 0
         }
@@ -10147,7 +10147,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8210,
+          "line": 8241,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -10161,7 +10161,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8214,
+          "line": 8245,
           "callee": "ImGui::Text",
           "arg": 0
         }
@@ -10175,7 +10175,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8220,
+          "line": 8251,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -10189,7 +10189,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8224,
+          "line": 8255,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -10203,7 +10203,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8227,
+          "line": 8258,
           "callee": "ImGui::Button",
           "arg": 0
         }
@@ -10217,7 +10217,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8236,
+          "line": 8267,
           "callee": "ImGui::Button",
           "arg": 0
         }
@@ -10231,7 +10231,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8242,
+          "line": 8273,
           "callee": "ImGui::TextDisabled",
           "arg": 0
         }
@@ -10245,7 +10245,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8245,
+          "line": 8276,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -10259,7 +10259,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8249,
+          "line": 8280,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -10336,7 +10336,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8488,
+          "line": 8519,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -10350,7 +10350,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8495,
+          "line": 8526,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -10364,7 +10364,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8508,
+          "line": 8539,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -10378,7 +10378,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8508,
+          "line": 8539,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -10392,7 +10392,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8508,
+          "line": 8539,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -10406,7 +10406,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8508,
+          "line": 8539,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -10420,7 +10420,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8511,
+          "line": 8542,
           "callee": "ImGui::BeginCombo",
           "arg": 0
         }
@@ -10434,7 +10434,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8532,
+          "line": 8563,
           "callee": "ScopedCollapsingHeader",
           "arg": 0
         }
@@ -10448,7 +10448,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8570,
+          "line": 8601,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -10462,7 +10462,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8611,
+          "line": 8642,
           "callee": "ImGui::ColorEdit3",
           "arg": 0
         }
@@ -10476,13 +10476,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8622,
+          "line": 8653,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8951,
+          "line": 8989,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -10496,7 +10496,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8651,
+          "line": 8682,
           "callee": "ImGui::Button",
           "arg": 0
         }
@@ -10517,7 +10517,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8680,
+          "line": 8711,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -10531,7 +10531,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8683,
+          "line": 8714,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -10545,7 +10545,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8683,
+          "line": 8714,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -10559,7 +10559,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8683,
+          "line": 8714,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -10573,7 +10573,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8683,
+          "line": 8714,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -10587,7 +10587,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8687,
+          "line": 8718,
           "callee": "ImGui::BeginCombo",
           "arg": 0
         }
@@ -10601,13 +10601,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8710,
+          "line": 8741,
           "callee": "c-string-array",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8838,
+          "line": 8869,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -10621,7 +10621,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8710,
+          "line": 8741,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -10635,7 +10635,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8710,
+          "line": 8741,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -10649,7 +10649,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8710,
+          "line": 8741,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -10663,7 +10663,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8710,
+          "line": 8741,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -10677,7 +10677,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8710,
+          "line": 8741,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -10698,7 +10698,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8716,
+          "line": 8747,
           "callee": "ImGui::BeginCombo",
           "arg": 0
         }
@@ -10719,7 +10719,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8746,
+          "line": 8777,
           "callee": "ImGui::SliderInt",
           "arg": 0
         }
@@ -10796,7 +10796,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9290,
+          "line": 9328,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -10810,7 +10810,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9305,
+          "line": 9343,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -10824,7 +10824,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9324,
+          "line": 9362,
           "callee": "StrFmt",
           "arg": 0
         }
@@ -10838,7 +10838,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9325,
+          "line": 9363,
           "callee": "ImGui::BeginCombo",
           "arg": 0
         }
@@ -10852,7 +10852,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9355,
+          "line": 9393,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -10866,7 +10866,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9366,
+          "line": 9404,
           "callee": "ImGui::Button",
           "arg": 0
         }
@@ -10880,7 +10880,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9372,
+          "line": 9410,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -10894,7 +10894,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9453,
+          "line": 9491,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -10908,7 +10908,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9454,
+          "line": 9492,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -10922,7 +10922,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9465,
+          "line": 9503,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -10936,7 +10936,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9471,
+          "line": 9509,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -10950,7 +10950,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9481,
+          "line": 9519,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -10964,7 +10964,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9487,
+          "line": 9525,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -10978,7 +10978,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9494,
+          "line": 9532,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -10992,7 +10992,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9497,
+          "line": 9535,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -11006,7 +11006,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9519,
+          "line": 9557,
           "callee": "ImGui::Button",
           "arg": 0
         }
@@ -11020,7 +11020,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9557,
+          "line": 9595,
           "callee": "ImGui::Text",
           "arg": 0
         }
@@ -11034,7 +11034,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9560,
+          "line": 9598,
           "callee": "ImGui::Text",
           "arg": 0
         }
@@ -11055,7 +11055,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9571,
+          "line": 9609,
           "callee": "ImGui::BeginCombo",
           "arg": 0
         }
@@ -11069,7 +11069,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9597,
+          "line": 9635,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -11083,7 +11083,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9600,
+          "line": 9638,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -11097,7 +11097,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9605,
+          "line": 9643,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -11111,7 +11111,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9608,
+          "line": 9646,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -11125,7 +11125,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9611,
+          "line": 9649,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -11139,7 +11139,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9614,
+          "line": 9652,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -11153,7 +11153,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9616,
+          "line": 9654,
           "callee": "ImGui::Text",
           "arg": 0
         }
@@ -11174,7 +11174,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9629,
+          "line": 9667,
           "callee": "ImGui::Text",
           "arg": 0
         }
@@ -11188,7 +11188,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9630,
+          "line": 9668,
           "callee": "ImGui::Text",
           "arg": 0
         }
@@ -11230,13 +11230,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10664,
+          "line": 10702,
           "callee": "StrFmt",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10686,
+          "line": 10724,
           "callee": "StrFmt",
           "arg": 0
         }
@@ -11250,7 +11250,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10678,
+          "line": 10716,
           "callee": "ImGui::TextDisabled",
           "arg": 0
         }
@@ -11271,7 +11271,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9654,
+          "line": 9692,
           "callee": "StrFmt",
           "arg": 0
         }
@@ -11285,7 +11285,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9662,
+          "line": 9700,
           "callee": "ImGui::BeginCombo",
           "arg": 0
         }
@@ -11299,7 +11299,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3716,
+          "line": 3718,
           "callee": "ImGui::TextWrapped",
           "arg": 0
         }
@@ -11313,7 +11313,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10928,
+          "line": 10966,
           "callee": "ImGui::Begin",
           "arg": 0
         }
@@ -11327,7 +11327,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10951,
+          "line": 10989,
           "callee": "ImGui::Text",
           "arg": 0
         }
@@ -11376,7 +11376,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6206,
+          "line": 6237,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -11390,7 +11390,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6211,
+          "line": 6242,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -11404,7 +11404,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6212,
+          "line": 6243,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -11418,7 +11418,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6221,
+          "line": 6252,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -11432,7 +11432,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6222,
+          "line": 6253,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -11446,7 +11446,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6223,
+          "line": 6254,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -11460,7 +11460,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6232,
+          "line": 6263,
           "callee": "PopulateCombo",
           "arg": 0
         }
@@ -11481,7 +11481,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6239,
+          "line": 6270,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -11495,7 +11495,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6241,
+          "line": 6272,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -11516,7 +11516,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6181,
+          "line": 6212,
           "callee": "ImGui::Text",
           "arg": 0
         }
@@ -11532,7 +11532,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6191,
+          "line": 6222,
           "callee": "ImGui::TextDisabled",
           "arg": 0
         }
@@ -11548,7 +11548,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6201,
+          "line": 6232,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -11562,7 +11562,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3803,
+          "line": 3805,
           "callee": "ImGui::Text",
           "arg": 0
         }
@@ -11578,7 +11578,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7458,
+          "line": 7489,
           "callee": "ImGui::TextDisabled",
           "arg": 0
         }
@@ -11592,7 +11592,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7460,
+          "line": 7491,
           "callee": "ImGui::TextDisabled",
           "arg": 0
         }
@@ -11606,7 +11606,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6462,
+          "line": 6493,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -11620,7 +11620,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6467,
+          "line": 6498,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -11760,7 +11760,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8502,
+          "line": 8533,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -11774,7 +11774,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9275,
+          "line": 9313,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -11788,7 +11788,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9280,
+          "line": 9318,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -11802,7 +11802,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3864,
+          "line": 3866,
           "callee": "ImGui::TextDisabled",
           "arg": 0
         }
@@ -11816,7 +11816,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7466,
+          "line": 7497,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -11830,7 +11830,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7497,
+          "line": 7528,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -11844,7 +11844,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7500,
+          "line": 7531,
           "callee": "ImGui::Combo",
           "arg": 0
         }
@@ -11865,7 +11865,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9195,
+          "line": 9233,
           "callee": "ImGui::TableSetupColumn",
           "arg": 0
         }
@@ -11879,7 +11879,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9196,
+          "line": 9234,
           "callee": "ImGui::TableSetupColumn",
           "arg": 0
         }
@@ -11893,7 +11893,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9205,
+          "line": 9243,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -11907,7 +11907,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9207,
+          "line": 9245,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -11921,7 +11921,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9209,
+          "line": 9247,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -11935,7 +11935,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9252,
+          "line": 9290,
           "callee": "ImGui::TextWrapped",
           "arg": 0
         }
@@ -11949,7 +11949,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9867,
+          "line": 9905,
           "callee": "ImGui::TextDisabled",
           "arg": 0
         }
@@ -11963,7 +11963,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9889,
+          "line": 9927,
           "callee": "StrFmt",
           "arg": 0
         }
@@ -11977,7 +11977,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9897,
+          "line": 9935,
           "callee": "StrFmt",
           "arg": 0
         }
@@ -11998,7 +11998,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9908,
+          "line": 9946,
           "callee": "StrFmt",
           "arg": 0
         }
@@ -12012,13 +12012,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9909,
+          "line": 9947,
           "callee": "StrFmt",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9911,
+          "line": 9949,
           "callee": "StrFmt",
           "arg": 0
         }
@@ -12032,7 +12032,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9939,
+          "line": 9977,
           "callee": "StrFmt",
           "arg": 0
         }
@@ -12046,7 +12046,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9993,
+          "line": 10031,
           "callee": "ImGui::TextDisabled",
           "arg": 0
         }
@@ -12060,7 +12060,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10178,
+          "line": 10216,
           "callee": "ImGui::TextDisabled",
           "arg": 0
         }
@@ -12074,7 +12074,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10180,
+          "line": 10218,
           "callee": "ImGui::TextDisabled",
           "arg": 0
         }
@@ -12088,7 +12088,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10212,
+          "line": 10250,
           "callee": "ScopedCollapsingHeader",
           "arg": 0
         }
@@ -12102,7 +12102,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10424,
+          "line": 10462,
           "callee": "ImGui::TextDisabled",
           "arg": 0
         }
@@ -12116,7 +12116,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10429,
+          "line": 10467,
           "callee": "ImGui::TextColored",
           "arg": 1
         }
@@ -12130,7 +12130,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10438,
+          "line": 10476,
           "callee": "ImGui::TextDisabled",
           "arg": 0
         }
@@ -12144,19 +12144,19 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9053,
+          "line": 9091,
           "callee": "c-string-array",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10453,
+          "line": 10491,
           "callee": "ImGui::TextDisabled",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10472,
+          "line": 10510,
           "callee": "ImGui::TextDisabled",
           "arg": 0
         }
@@ -12198,7 +12198,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6251,
+          "line": 6282,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -12212,7 +12212,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3761,
+          "line": 3763,
           "callee": "ImGui::Text",
           "arg": 0
         }
@@ -12228,7 +12228,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6255,
+          "line": 6286,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -12242,7 +12242,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6259,
+          "line": 6290,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -12256,7 +12256,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8643,
+          "line": 8674,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -12270,7 +12270,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10193,
+          "line": 10231,
           "callee": "ImGui::SmallButton",
           "arg": 0
         }
@@ -12284,7 +12284,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10577,
+          "line": 10615,
           "callee": "ImGui::SetTooltip",
           "arg": 0
         }
@@ -12298,7 +12298,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10587,
+          "line": 10625,
           "callee": "ImGui::Text",
           "arg": 0
         }
@@ -12312,7 +12312,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10605,
+          "line": 10643,
           "callee": "ImGui::Text",
           "arg": 0
         }
@@ -12333,7 +12333,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5471,
+          "line": 5473,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -12347,7 +12347,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5473,
+          "line": 5475,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -12361,7 +12361,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5507,
+          "line": 5509,
           "callee": "ImGui::BeginCombo",
           "arg": 0
         }
@@ -12375,7 +12375,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10998,
+          "line": 11036,
           "callee": "StrFmt",
           "arg": 0
         }
@@ -12403,7 +12403,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10435,
+          "line": 10473,
           "callee": "ImGui::TextColored",
           "arg": 1
         }
@@ -12424,7 +12424,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10469,
+          "line": 10507,
           "callee": "ImGui::TextColored",
           "arg": 1
         }
@@ -12438,7 +12438,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10478,
+          "line": 10516,
           "callee": "ImGui::TextDisabled",
           "arg": 0
         }
@@ -12452,7 +12452,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10493,
+          "line": 10531,
           "callee": "ImGui::TextDisabled",
           "arg": 0
         }
@@ -12473,13 +12473,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7230,
+          "line": 7261,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7241,
+          "line": 7272,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -12493,7 +12493,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7234,
+          "line": 6136,
+          "callee": "ImGui::TextColored:vararg",
+          "arg": 3
+        },
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 7265,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -12507,7 +12513,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7288,
+          "line": 7319,
           "callee": "assignment:.tooltip",
           "arg": 0
         }
@@ -12521,7 +12527,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7305,
+          "line": 7336,
           "callee": "ImGui::SetTooltip",
           "arg": 0
         }
@@ -12542,7 +12548,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7401,
+          "line": 7432,
           "callee": "ImGui::TextWrapped",
           "arg": 0
         }
@@ -12556,7 +12562,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7245,
+          "line": 7276,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -12570,7 +12576,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7245,
+          "line": 7276,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -12584,7 +12590,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7384,
+          "line": 7415,
           "callee": "ImGui::SetTooltip",
           "arg": 0
         }
@@ -12600,7 +12606,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7394,
+          "line": 7425,
           "callee": "ImGui::TextWrapped",
           "arg": 0
         }
@@ -12614,7 +12620,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10459,
+          "line": 10497,
           "callee": "ImGui::TextColored",
           "arg": 1
         }
@@ -12810,7 +12816,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9879,
+          "line": 9917,
           "callee": "ImGui::TextDisabled",
           "arg": 0
         }
@@ -12824,7 +12830,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6706,
+          "line": 6737,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -12838,7 +12844,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6709,
+          "line": 6740,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -12852,7 +12858,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6711,
+          "line": 6742,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -12866,7 +12872,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6718,
+          "line": 6749,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -12908,7 +12914,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6187,
+          "line": 6218,
           "callee": "ImGui::TextColored",
           "arg": 1
         }
@@ -12922,7 +12928,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6220,
+          "line": 6251,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -12936,7 +12942,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6233,
+          "line": 6264,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -12950,7 +12956,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6264,
+          "line": 6295,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -12964,7 +12970,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6268,
+          "line": 6299,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -12978,7 +12984,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6279,
+          "line": 6310,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -12992,7 +12998,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6281,
+          "line": 6312,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -13006,13 +13012,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6295,
+          "line": 6326,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6305,
+          "line": 6336,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -13026,7 +13032,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6311,
+          "line": 6342,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -13040,7 +13046,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6319,
+          "line": 6350,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -13054,7 +13060,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6323,
+          "line": 6354,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -13068,7 +13074,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6333,
+          "line": 6364,
           "callee": "ImGui::TextDisabled",
           "arg": 0
         }
@@ -13082,7 +13088,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6337,
+          "line": 6368,
           "callee": "ImGui::TextDisabled",
           "arg": 0
         }
@@ -13096,7 +13102,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6341,
+          "line": 6372,
           "callee": "ImGui::TextColored",
           "arg": 1
         }
@@ -13110,7 +13116,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6346,
+          "line": 6377,
           "callee": "ImGui::TextDisabled",
           "arg": 0
         }
@@ -13124,7 +13130,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4170,
+          "line": 4172,
           "callee": "ImGui::BeginCombo",
           "arg": 0
         }
@@ -13138,7 +13144,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4197,
+          "line": 4199,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -13152,7 +13158,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4202,
+          "line": 4204,
           "callee": "ImGui::TextDisabled",
           "arg": 0
         }
@@ -13182,7 +13188,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5829,
+          "line": 5831,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -13196,7 +13202,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5832,
+          "line": 5834,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -13210,7 +13216,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5845,
+          "line": 5847,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -13224,7 +13230,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5856,
+          "line": 5858,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -13238,7 +13244,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5866,
+          "line": 5868,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -13252,7 +13258,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5869,
+          "line": 5871,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -13266,7 +13272,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5876,
+          "line": 5878,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -13280,7 +13286,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5876,
+          "line": 5878,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -13294,7 +13300,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5876,
+          "line": 5878,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -13308,7 +13314,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5883,
+          "line": 5885,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -13322,7 +13328,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5892,
+          "line": 5894,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -13336,7 +13342,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5897,
+          "line": 5899,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -13350,7 +13356,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3889,
+          "line": 3891,
           "callee": "ImGui::TextDisabled",
           "arg": 0
         }
@@ -13364,7 +13370,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8096,
+          "line": 8127,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -13378,7 +13384,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8101,
+          "line": 8132,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -13399,7 +13405,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5549,
+          "line": 5551,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -13413,7 +13419,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5554,
+          "line": 5556,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -13427,7 +13433,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5559,
+          "line": 5561,
           "callee": "ImGui::TextDisabled",
           "arg": 0
         }
@@ -13441,7 +13447,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5561,
+          "line": 5563,
           "callee": "ImGui::TextDisabled",
           "arg": 0
         }
@@ -13455,7 +13461,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5563,
+          "line": 5565,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -13469,7 +13475,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5569,
+          "line": 5571,
           "callee": "ScopedCollapsingHeader",
           "arg": 0
         }
@@ -13532,7 +13538,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10269,
+          "line": 10307,
           "callee": "ImGui::Button",
           "arg": 0
         }
@@ -13546,7 +13552,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10712,
+          "line": 10750,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -13560,7 +13566,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 11079,
+          "line": 11117,
           "callee": "StrFmt",
           "arg": 0
         }
@@ -13805,7 +13811,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3109,
+          "line": 3111,
           "callee": "StrFmt",
           "arg": 0
         }
@@ -13821,7 +13827,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3167,
+          "line": 3169,
           "callee": "StrFmt",
           "arg": 0
         }
@@ -13837,19 +13843,19 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3168,
+          "line": 3170,
           "callee": "StrFmt",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3205,
+          "line": 3207,
           "callee": "StrFmt",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8744,
+          "line": 8775,
           "callee": "StrFmt",
           "arg": 0
         }
@@ -13863,31 +13869,31 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3202,
+          "line": 3204,
           "callee": "StrFmt",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3241,
+          "line": 3243,
           "callee": "StrFmt",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3246,
+          "line": 3248,
           "callee": "StrFmt",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3252,
+          "line": 3254,
           "callee": "StrFmt",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3257,
+          "line": 3259,
           "callee": "StrFmt",
           "arg": 0
         }
@@ -13903,7 +13909,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3222,
+          "line": 3224,
           "callee": "StrFmt",
           "arg": 0
         }
@@ -13917,13 +13923,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8629,
+          "line": 8660,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8959,
+          "line": 8997,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -13937,7 +13943,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8684,
+          "line": 8715,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -13951,7 +13957,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8684,
+          "line": 8715,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -13965,13 +13971,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8684,
+          "line": 8715,
           "callee": "c-string-array",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8711,
+          "line": 8742,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -13985,7 +13991,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8701,
+          "line": 8732,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -13999,7 +14005,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8705,
+          "line": 8736,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -14013,7 +14019,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8710,
+          "line": 8741,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -14027,7 +14033,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8736,
+          "line": 8767,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -14041,7 +14047,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8743,
+          "line": 8774,
           "callee": "StrFmt",
           "arg": 0
         }
@@ -14055,7 +14061,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8753,
+          "line": 8784,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -14069,7 +14075,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8772,
+          "line": 8803,
           "callee": "ImGui::TreeNode",
           "arg": 0
         }
@@ -14083,7 +14089,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8780,
+          "line": 8811,
           "callee": "StrFmt",
           "arg": 0
         }
@@ -14097,7 +14103,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8787,
+          "line": 8818,
           "callee": "ImGui::TableSetupColumn",
           "arg": 0
         }
@@ -14111,7 +14117,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8788,
+          "line": 8819,
           "callee": "ImGui::TableSetupColumn",
           "arg": 0
         }
@@ -14125,7 +14131,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8838,
+          "line": 8869,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -14139,7 +14145,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8838,
+          "line": 8869,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -14153,7 +14159,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8842,
+          "line": 8873,
           "callee": "ImGui::Combo",
           "arg": 0
         }
@@ -14167,7 +14173,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8845,
+          "line": 8876,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -14181,7 +14187,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8863,
+          "line": 8899,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -14195,7 +14201,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8885,
+          "line": 8923,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -14209,7 +14215,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8890,
+          "line": 8928,
           "callee": "ImGui::TreeNode",
           "arg": 0
         }
@@ -14223,7 +14229,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8955,
+          "line": 8993,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -14237,7 +14243,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8986,
+          "line": 9024,
           "callee": "ImGui::BeginCombo",
           "arg": 0
         }
@@ -14251,7 +14257,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8988,
+          "line": 9026,
           "callee": "ImGui::Selectable",
           "arg": 0
         }
@@ -14265,7 +14271,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9003,
+          "line": 9041,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -14279,7 +14285,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9007,
+          "line": 9045,
           "callee": "ImGui::InputText",
           "arg": 0
         }
@@ -14293,7 +14299,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9016,
+          "line": 9054,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -14307,7 +14313,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9020,
+          "line": 9058,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -14321,7 +14327,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9029,
+          "line": 9067,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -14335,7 +14341,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9032,
+          "line": 9070,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -14349,7 +14355,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9037,
+          "line": 9075,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -14363,7 +14369,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9040,
+          "line": 9078,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -14377,7 +14383,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9043,
+          "line": 9081,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -14391,7 +14397,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9046,
+          "line": 9084,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -14405,7 +14411,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9051,
+          "line": 9089,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -14419,7 +14425,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9053,
+          "line": 9091,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -14433,7 +14439,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9053,
+          "line": 9091,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -14447,7 +14453,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9055,
+          "line": 9093,
           "callee": "ImGui::Combo",
           "arg": 0
         }
@@ -14461,7 +14467,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9060,
+          "line": 9098,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -14475,7 +14481,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9065,
+          "line": 9103,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -14489,7 +14495,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9098,
+          "line": 9136,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -14503,7 +14509,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9101,
+          "line": 9139,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -14517,7 +14523,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9116,
+          "line": 9154,
           "callee": "ImGui::Button",
           "arg": 0
         }
@@ -14531,7 +14537,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9141,
+          "line": 9179,
           "callee": "ImGui::TreeNode",
           "arg": 0
         }
@@ -14545,7 +14551,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9145,
+          "line": 9183,
           "callee": "ImGui::Button",
           "arg": 0
         }
@@ -14559,7 +14565,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9151,
+          "line": 9189,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -14573,7 +14579,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9155,
+          "line": 9193,
           "callee": "ImGui::Button",
           "arg": 0
         }
@@ -14587,7 +14593,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9165,
+          "line": 9203,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -14601,7 +14607,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3513,
+          "line": 3515,
           "callee": "StrFmt",
           "arg": 0
         }
@@ -14631,7 +14637,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4856,
+          "line": 4858,
           "callee": "StrFmt",
           "arg": 0
         }
@@ -14645,7 +14651,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4902,
+          "line": 4904,
           "callee": ".set_disabled",
           "arg": 1
         }
@@ -14661,7 +14667,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6788,
+          "line": 6819,
           "callee": "StrFmt",
           "arg": 0
         }
@@ -14675,7 +14681,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6789,
+          "line": 6820,
           "callee": "SeparatorWithHelpMarker",
           "arg": 1
         }
@@ -14703,7 +14709,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5171,
+          "line": 5173,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -14719,7 +14725,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6720,
+          "line": 6751,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -14735,7 +14741,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7745,
+          "line": 7776,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -14749,7 +14755,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6443,
+          "line": 6474,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -14763,7 +14769,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6445,
+          "line": 6476,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -14777,7 +14783,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6813,
+          "line": 6844,
           "callee": "ImGui::Text",
           "arg": 0
         }
@@ -14791,7 +14797,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9392,
+          "line": 9430,
           "callee": "ImGui::BeginCombo",
           "arg": 0
         }
@@ -14805,7 +14811,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9394,
+          "line": 9432,
           "callee": "ImGui::Selectable",
           "arg": 0
         }
@@ -14819,7 +14825,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9417,
+          "line": 9455,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -14833,7 +14839,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 9427,
+          "line": 9465,
           "callee": "ImGui::Text",
           "arg": 0
         }
@@ -14959,7 +14965,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3873,
+          "line": 3875,
           "callee": "ImGui::TextWrapped",
           "arg": 0
         }
@@ -14973,7 +14979,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4801,
+          "line": 4803,
           "callee": ".set_disabled",
           "arg": 1
         }
@@ -14987,7 +14993,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4998,
+          "line": 5000,
           "callee": "ImGui::BeginCombo",
           "arg": 0
         }
@@ -15001,7 +15007,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5012,
+          "line": 5014,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -15022,7 +15028,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6114,
+          "line": 6145,
           "callee": "ImGui::TextColored:vararg",
           "arg": 2
         }
@@ -15036,7 +15042,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6115,
+          "line": 6146,
           "callee": "ImGui::TextColored:vararg",
           "arg": 2
         }
@@ -15050,7 +15056,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6116,
+          "line": 6147,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -15078,7 +15084,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6122,
+          "line": 6153,
           "callee": "ImGui::TextColored",
           "arg": 1
         }
@@ -15092,7 +15098,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6126,
+          "line": 6157,
           "callee": "ImGui::TextColored",
           "arg": 1
         }
@@ -15106,7 +15112,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6130,
+          "line": 6161,
           "callee": "ImGui::TextColored",
           "arg": 1
         }
@@ -15120,7 +15126,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6145,
+          "line": 6176,
           "callee": "ImGui::TextColored",
           "arg": 1
         }
@@ -15134,7 +15140,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6147,
+          "line": 6178,
           "callee": "ImGui::TextWrapped",
           "arg": 0
         }
@@ -15148,7 +15154,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6151,
+          "line": 6182,
           "callee": "ImGui::Button",
           "arg": 0
         }
@@ -15162,7 +15168,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6154,
+          "line": 6185,
           "callee": "nested:std::format",
           "arg": 0
         }
@@ -15176,7 +15182,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6162,
+          "line": 6193,
           "callee": "ImGui::TextColored",
           "arg": 1
         }
@@ -15190,7 +15196,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6163,
+          "line": 6194,
           "callee": "ImGui::TextWrapped",
           "arg": 0
         }
@@ -15204,7 +15210,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6168,
+          "line": 6199,
           "callee": "ImGui::TextColored",
           "arg": 1
         }
@@ -15218,7 +15224,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10481,
+          "line": 10519,
           "callee": "ImGui::TextColored",
           "arg": 1
         }
@@ -15232,7 +15238,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10483,
+          "line": 10521,
           "callee": "ImGui::TextColored",
           "arg": 1
         }
@@ -15246,7 +15252,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10485,
+          "line": 10523,
           "callee": "ImGui::TextColored",
           "arg": 1
         }
@@ -15260,7 +15266,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 10487,
+          "line": 10525,
           "callee": "ImGui::TextColored",
           "arg": 1
         }
@@ -15274,7 +15280,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4637,
+          "line": 4639,
           "callee": "ImGui::Text",
           "arg": 0
         }
@@ -15288,7 +15294,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4647,
+          "line": 4649,
           "callee": "ImGui::TextColored",
           "arg": 1
         }
@@ -15302,7 +15308,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4652,
+          "line": 4654,
           "callee": "ImGui::TextColored",
           "arg": 1
         }
@@ -15316,7 +15322,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4673,
+          "line": 4675,
           "callee": "ImGui::Text",
           "arg": 0
         }
@@ -15339,7 +15345,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5206,
+          "line": 5208,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -15353,7 +15359,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6113,
+          "line": 6144,
           "callee": "ImGui::TextColored",
           "arg": 1
         }
@@ -15369,7 +15375,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7498,
+          "line": 7529,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -15390,7 +15396,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7555,
+          "line": 7586,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -15404,7 +15410,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7570,
+          "line": 7601,
           "callee": "ScopedCollapsingHeader",
           "arg": 0
         }
@@ -15418,7 +15424,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7575,
+          "line": 7606,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -15432,7 +15438,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7575,
+          "line": 7606,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -15446,7 +15452,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7578,
+          "line": 7609,
           "callee": "ImGui::Combo",
           "arg": 0
         }
@@ -15460,7 +15466,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7581,
+          "line": 7612,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -15474,7 +15480,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7585,
+          "line": 7616,
           "callee": "ImGui::SliderFloat",
           "arg": 0
         }
@@ -15488,7 +15494,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7589,
+          "line": 7620,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -15502,13 +15508,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7594,
+          "line": 7625,
           "callee": "c-string-array",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7642,
+          "line": 7673,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -15522,13 +15528,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7594,
+          "line": 7625,
           "callee": "c-string-array",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7642,
+          "line": 7673,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -15542,7 +15548,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7594,
+          "line": 7625,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -15556,7 +15562,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7600,
+          "line": 7631,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -15570,7 +15576,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7606,
+          "line": 7637,
           "callee": "ImGui::Button",
           "arg": 0
         }
@@ -15584,7 +15590,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7498,
+          "line": 7529,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -15598,7 +15604,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7522,
+          "line": 7553,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -15614,7 +15620,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7623,
+          "line": 7654,
           "callee": "ScopedCollapsingHeader",
           "arg": 0
         }
@@ -15670,7 +15676,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7632,
+          "line": 7663,
           "callee": "ImGui::Combo",
           "arg": 0
         }
@@ -15691,7 +15697,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7642,
+          "line": 7673,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -15705,7 +15711,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7648,
+          "line": 7679,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -15719,7 +15725,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7654,
+          "line": 7685,
           "callee": "ImGui::Button",
           "arg": 0
         }
@@ -15761,7 +15767,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7628,
+          "line": 7659,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -15775,7 +15781,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7628,
+          "line": 7659,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -15789,7 +15795,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7628,
+          "line": 7659,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -15803,7 +15809,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7629,
+          "line": 7660,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -15817,7 +15823,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7635,
+          "line": 7666,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -15831,7 +15837,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6082,
+          "line": 6104,
           "callee": "ImGui::TextColored",
           "arg": 1
         }
@@ -15845,7 +15851,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6088,
+          "line": 6110,
           "callee": "ImGui::TextWrapped",
           "arg": 0
         }
@@ -15859,7 +15865,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6091,
+          "line": 6113,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -15873,7 +15879,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6097,
+          "line": 6119,
           "callee": "ImGui::TextWrapped",
           "arg": 0
         }
@@ -15887,7 +15893,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6098,
+          "line": 6120,
           "callee": "ShowTooltip",
           "arg": 0
         }
@@ -15901,7 +15907,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6103,
+          "line": 6125,
           "callee": "ImGui::TextWrapped",
           "arg": 0
         }
@@ -15915,8 +15921,92 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6107,
+          "line": 6129,
           "callee": "ImGui::TextWrapped",
+          "arg": 0
+        }
+      ],
+      "obsolete": false,
+      "previous_sources": []
+    },
+    "ui.auto.0881fd095222": {
+      "source": "Constant FPS##flipmeter",
+      "source_hash": "b3b8e175a0b2bd63b35c2e9a8cb5b347be3748deb0b642653e17e38767d3fb6b",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 6084,
+          "callee": "ImGui::SliderFloat",
+          "arg": 0
+        }
+      ],
+      "obsolete": false,
+      "previous_sources": []
+    },
+    "ui.auto.7ae90ced0aac": {
+      "source": "Fixed output frame rate: frame generation adds as many frames\nas needed, also while the game's frame rate changes.\nWorks best with DLSS Enabler as the FG replacement.\nNeeds VRR, set it a bit below the display's refresh rate.\nReplaces the Frame Gen multiplier while on.",
+      "source_hash": "95424ea076740b791d36e721b79e102cf78cb1670d46178583980f8dcbba251a",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 6091,
+          "callee": "ShowTooltip",
+          "arg": 0
+        }
+      ],
+      "obsolete": false,
+      "previous_sources": []
+    },
+    "ui.auto.3c3d13414908": {
+      "source": "Constant %.0f FPS, paced by %s",
+      "source_hash": "6f4dcafe1d0d490a34e302b2733748e3046d9704088f4c30cc782c3180e012eb",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 6135,
+          "callee": "ImGui::TextColored",
+          "arg": 1
+        }
+      ],
+      "obsolete": false,
+      "previous_sources": []
+    },
+    "ui.auto.7ba5c9b20b64": {
+      "source": "the driver",
+      "source_hash": "0736b0e16a553b36b8d0b8070af1258d8e0954f1db07d7fe8d4a4ed88c4a78d3",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 6136,
+          "callee": "ImGui::TextColored:vararg",
+          "arg": 3
+        }
+      ],
+      "obsolete": false,
+      "previous_sources": []
+    },
+    "ui.auto.1c2520638835": {
+      "source": "Latency: %.1f ms",
+      "source_hash": "7db4aaf2d9f92102f1a957c551ea5ac310cf71b238698ae0db6d2fb90622985e",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 6138,
+          "callee": "ImGui::Text",
+          "arg": 0
+        }
+      ],
+      "obsolete": false,
+      "previous_sources": []
+    },
+    "ui.auto.93f7bb6e075c": {
+      "source": "Time from when the game started a frame until it's shown.\nRises after a hitch and comes back down within seconds.",
+      "source_hash": "d1b90678fe18fe54640814281d770f1681afc246a6fd20c4e1b61809b30c2761",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 6139,
+          "callee": "ShowTooltip",
           "arg": 0
         }
       ],

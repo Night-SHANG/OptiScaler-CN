@@ -3709,6 +3709,30 @@
     "ui.auto.371f363fe1ab": {
       "text": "The driver hasn't reported on the flips yet.",
       "source_hash": "61d0d466d3201145577e21471edb3ee74e6c74e0d3214644c08701ced3bf5ee8"
+    },
+    "ui.auto.0881fd095222": {
+      "text": "Constant FPS##flipmeter",
+      "source_hash": "b3b8e175a0b2bd63b35c2e9a8cb5b347be3748deb0b642653e17e38767d3fb6b"
+    },
+    "ui.auto.7ae90ced0aac": {
+      "text": "Fixed output frame rate: frame generation adds as many frames\nas needed, also while the game's frame rate changes.\nWorks best with DLSS Enabler as the FG replacement.\nNeeds VRR, set it a bit below the display's refresh rate.\nReplaces the Frame Gen multiplier while on.",
+      "source_hash": "95424ea076740b791d36e721b79e102cf78cb1670d46178583980f8dcbba251a"
+    },
+    "ui.auto.3c3d13414908": {
+      "text": "Constant %.0f FPS, paced by %s",
+      "source_hash": "6f4dcafe1d0d490a34e302b2733748e3046d9704088f4c30cc782c3180e012eb"
+    },
+    "ui.auto.7ba5c9b20b64": {
+      "text": "the driver",
+      "source_hash": "0736b0e16a553b36b8d0b8070af1258d8e0954f1db07d7fe8d4a4ed88c4a78d3"
+    },
+    "ui.auto.1c2520638835": {
+      "text": "Latency: %.1f ms",
+      "source_hash": "7db4aaf2d9f92102f1a957c551ea5ac310cf71b238698ae0db6d2fb90622985e"
+    },
+    "ui.auto.93f7bb6e075c": {
+      "text": "Time from when the game started a frame until it's shown.\nRises after a hitch and comes back down within seconds.",
+      "source_hash": "d1b90678fe18fe54640814281d770f1681afc246a6fd20c4e1b61809b30c2761"
     }
   }
 }
