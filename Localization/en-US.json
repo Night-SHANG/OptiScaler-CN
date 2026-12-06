@@ -3733,6 +3733,42 @@
     "ui.auto.93f7bb6e075c": {
       "text": "Time from when the game started a frame until it's shown.\nRises after a hitch and comes back down within seconds.",
       "source_hash": "d1b90678fe18fe54640814281d770f1681afc246a6fd20c4e1b61809b30c2761"
+    },
+    "ui.auto.8765f0520aba": {
+      "text": "The Vulkan driver has no frame pacing",
+      "source_hash": "3759a4ff7f2cba339b5fc9a1dd5b3664fd2e3542184d2d4eb5eb2ce62b1b8077"
+    },
+    "ui.auto.9a4b758a60ba": {
+      "text": "Driver pacing: the driver doesn't pace the presents (%d)",
+      "source_hash": "c45c4f041b7dc5ee9466d825ea20c74d09e418609fb9c3003fcde1ee74458640"
+    },
+    "ui.auto.7f2ad9a7a125": {
+      "text": "Needs a window covering the whole display",
+      "source_hash": "ffca60eaeade1d9dfa409894e066c47f44834b85e1964b97c5fe276795c5a0f1"
+    },
+    "ui.auto.f790985eb547": {
+      "text": "V-Sync is on, the display paces the frames instead of the driver",
+      "source_hash": "51702a6ef2c8b6a883b9e17920b39c1bc6cd1886d9b476108b959ed1b3877738"
+    },
+    "ui.auto.425e29561210": {
+      "text": "The swapchain's present mode is FIFO, turn V-Sync off in the game",
+      "source_hash": "1f6243010a6a626c99a36259bd713e6997468fceab5b52ddeba93bddd1bd6215"
+    },
+    "ui.auto.21746c631eae": {
+      "text": "The driver rejected the config: %d, status %u",
+      "source_hash": "96870cdce30f75083f68b4997b661fccace8f829ad3485c8d6c823546918579f"
+    },
+    "ui.auto.63d073698c87": {
+      "text": "The driver allows up to %uX, see the DX12 output for the registry file",
+      "source_hash": "0f9148bb8dc2bace2af368f61c3babdbd61e0268f891f44732d7b5fd17db7497"
+    },
+    "ui.auto.95b79e95e0c2": {
+      "text": "The driver refuses to pace the flips. When this stays, VSync is likely forced in the driver.",
+      "source_hash": "539047fb22fed20ab78c276cef58c2b55d2e988a96d70f687ee56b7d9d178ee2"
+    },
+    "ui.auto.c8b9f2a20e8d": {
+      "text": "Status 11: the window is fine but the flips aren't eligible. The driver doesn't\npace flips it VSyncs itself unless Gmx_DriverFramePacingSupportedModes has bit 0x20.\nAlso what it reports right after a config change, before the first flip.",
+      "source_hash": "b7d61ea17abd888e9c8aa1bcbac2f607fc9d55892c4788bc19c8bfcbe7bc3e6b"
     }
   }
 }
