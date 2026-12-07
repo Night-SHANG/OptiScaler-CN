@@ -1,20 +1,8 @@
 {
   "locale": "zh-CN",
   "scan": {
-    "added": [
-      "ui.auto.8765f0520aba",
-      "ui.auto.9a4b758a60ba",
-      "ui.auto.7f2ad9a7a125",
-      "ui.auto.f790985eb547",
-      "ui.auto.425e29561210",
-      "ui.auto.21746c631eae",
-      "ui.auto.63d073698c87",
-      "ui.auto.95b79e95e0c2",
-      "ui.auto.c8b9f2a20e8d"
-    ],
-    "changed": [
-      "ui.auto.21746c631eae"
-    ],
+    "added": [],
+    "changed": [],
     "removed": []
   },
   "missing": [
