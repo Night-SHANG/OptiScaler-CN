@@ -1,7 +1,9 @@
 {
   "locale": "zh-CN",
   "scan": {
-    "added": [],
+    "added": [
+      "ui.auto.2d36ea4919ec"
+    ],
     "changed": [],
     "removed": []
   },
@@ -1505,6 +1507,11 @@
       "key": "ui.auto.c8b9f2a20e8d",
       "source": "Status 11: the window is fine but the flips aren't eligible. The driver doesn't\npace flips it VSyncs itself unless Gmx_DriverFramePacingSupportedModes has bit 0x20.\nAlso what it reports right after a config change, before the first flip.",
       "source_hash": "b7d61ea17abd888e9c8aa1bcbac2f607fc9d55892c4788bc19c8bfcbe7bc3e6b"
+    },
+    {
+      "key": "ui.auto.2d36ea4919ec",
+      "source": "LatencyFleX 2",
+      "source_hash": "d0009dfdf462eee0a7f90e6fcb536d58a0748d15cf8971bbe42c8b1ea27681bf"
     }
   ],
   "changed": []
