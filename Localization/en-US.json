@@ -2574,10 +2574,6 @@
       "text": "Show static elements",
       "source_hash": "f2b02450d58bb06aff50c456dfc4160e1692393a7036cfb8410623f624734f2a"
     },
-    "ui.auto.d7a9b9f8079f": {
-      "text": "For fine tuning the depth cutoff\nShows UI and depth cutoff areas\nAdjust depth cutoff so that only stuff like your gun and hands are marked",
-      "source_hash": "68a6e022893a903e1d487e2365b0559a7ad9941a2e496765fc12dd92edb14114"
-    },
     "ui.auto.41706e24b849": {
       "text": "Strech edge",
       "source_hash": "ddd5818c4b8fd8674ecc178f954c4ef67ee6b70e3a0fc4547b25f81ff7f874e4"
@@ -2597,18 +2593,6 @@
     "ui.auto.09f98e373168": {
       "text": "Depth cutoff",
       "source_hash": "1efae0d3541adaddee0feec028fc7a4ed35f73dccf4541a6bf5ab2326e1b9eb7"
-    },
-    "ui.auto.6f8b277addc5": {
-      "text": "Selects how many elements close to the camera\nshould be shown over the reprojected image.\nThis prevents your gun from being moved in weird ways.\n\nUse \"Show static elements\" to help you adjust it\nUnreal Engine games are usually around 0.10\nCyberpunk is around 0.02",
-      "source_hash": "837c2c20b4c6523e7da662007b2c4141f912b1e5e6803362c802288b61a7968b"
-    },
-    "ui.auto.650bdad8f79e": {
-      "text": "Updated camera rotation by: %.1fms",
-      "source_hash": "6e34658e5275cc6baab1e0b1af615da634f2d3c3a22e65eb228c71bfb15bf1f7"
-    },
-    "ui.auto.fb9419e9d7b3": {
-      "text": "Not updating camera rotation",
-      "source_hash": "36cd95bc231e3986f2c6c799c5e1eccb3c201b93c2ebf3203708ddded5a5c352"
     },
     "ui.auto.3559b5b3cf18": {
       "text": "Active##5",
@@ -2742,21 +2726,9 @@
       "text": "Off",
       "source_hash": "ca7981b46ecf2c1787b6d76d81d9fd7fa0ca95842e2fcc2a452869891a9334d1"
     },
-    "ui.auto.0bb5ad9ece59": {
-      "text": "Expands the cutoff area by this many depth pixels\nUse only when you see an outline left by the cutoff process",
-      "source_hash": "28f33783f6e06955ca28f7916e9237e4739b391ab19527c208c79f39223908a3"
-    },
     "ui.auto.919a5892be29": {
       "text": "Please select %s as upscaler from game options and load a save game to enable Opti settings.\nUpscalers don't always work in menus.",
       "source_hash": "06c9e5ad62215a2c12b21eae02c6d6dff2805bc969472fc234ba099f21f4ad8d"
-    },
-    "ui.auto.1b288c63d84d": {
-      "text": "Late latch mouse",
-      "source_hash": "580f42b69b45f64f8c0349eaee35bd337485def852c2c25ec711557dfe24add4"
-    },
-    "ui.auto.b0d5bab1138c": {
-      "text": "Reads the mouse right when the GPU starts the reprojection\ninstead of when the frame is presented on the CPU.\nLowers latency, especially when GPU bound",
-      "source_hash": "4f9697b8d313b9dae42ce84365f5d0f5bd7f167c0b237150a4da487bfd21cb8d"
     },
     "ui.auto.e28dd2248b84": {
       "text": "Blur Strength",
@@ -2926,65 +2898,13 @@
       "text": "%s %u.%u.%u",
       "source_hash": "1366b872f2c416283b353faf80438490431d604ff12e756851f9199b55bc5912"
     },
-    "ui.auto.dcf8c811cd7f": {
-      "text": "Paused, 3rd person detected",
-      "source_hash": "ac0a1a9da03300dcaeb313298cb3d570c12b10ca78aecf5ec2b00b16a3f8eb80"
-    },
     "ui.auto.38aaa7c4bcde": {
       "text": "Soft edge",
       "source_hash": "1ed6ba2a4d1f2c11f37814b4553d507cf415d5bf4853b366ac6f1cf52869583c"
     },
-    "ui.auto.d2e88823b44f": {
-      "text": "Soft edge and strech fill the screen edges with the edge pixels,\nsoft edge blurs them more the further out it goes\nDither and noise use the unprojected image as fill\nand then some blending on the edges to fool the eye",
-      "source_hash": "f311704be05847151ed480658238f8dfc4fccad945b4bfac7d94b5a7119be95e"
-    },
-    "ui.auto.db6ab358c74e": {
-      "text": "Direction cache",
-      "source_hash": "407757c2da9558118a28a8b699eab12ae7bd9589a9bf6c9a49fcba07216d358d"
-    },
-    "ui.auto.42f0911be9c8": {
-      "text": "Remembers what was around the camera in previous frames\nand uses it to fill the screen edges and the area under your hands.\nEdge fill mode is only used where the cache has nothing.\nShown with a blue tint in debug mode",
-      "source_hash": "6d3b1bb6fd8cd155348e948ca7b27cf109b789c151b68f80cfa4d82f0214b5a6"
-    },
     "ui.auto.7e964178426c": {
       "text": "Auto##parallax",
       "source_hash": "df276a4b5bd06a5c39684f8b08c475ea10877739708e47ec7c5369eb4d884fd7"
-    },
-    "ui.auto.a32145da88fa": {
-      "text": "Estimates the parallax scale from the game's motion vectors\nNeeds some walking around, until then the cache only follows rotation",
-      "source_hash": "c1741020faf5b376d7a59c9bfb3f1c94d8c564b9d216acc28b82caa22c77c432"
-    },
-    "ui.auto.751d7ce2959a": {
-      "text": "Cache parallax scale",
-      "source_hash": "530b837bced3b74eba35b39d0c8668209e1963d7e95f19cbf32cdd1a45f8c13b"
-    },
-    "ui.auto.e77144aa7f96": {
-      "text": "Converts depth distances into the units of the camera position\nso the cache can follow the camera when you walk.\n0 = only follow rotation\nWrong values make the cache fill wobble while walking\nAlso used by the 3rd person detection\nUnreal Engine is usually around 1000",
-      "source_hash": "e8e2e0e53ee971cd649076f5f395cdb60c9755c802adee8580a00b4771b3927b"
-    },
-    "ui.auto.68614e8d542b": {
-      "text": "Pause in 3rd person",
-      "source_hash": "91767f1d3c6ce879094dc3f2b788bddf39b237e491736342d9e2e15a9ed194c9"
-    },
-    "ui.auto.47fb9d6c7ae9": {
-      "text": "Reprojection would swing the character around with the camera,\nso it gets paused while something in the middle of the screen follows the camera.\nUses the game's motion vectors and the cache parallax scale.\nVehicle cockpits can count as 3rd person too.\nDisable to keep reprojection always active",
-      "source_hash": "a8f4b4cd7933ac17881a30a05c79228e4d034dd9d9ec4888300d659e6d95be1e"
-    },
-    "ui.auto.32eba959ed1c": {
-      "text": "(no usable motion vectors)",
-      "source_hash": "75943bb10f00b39f68ee7a58f0cad81bb2d477fc0812926b138bf2bea6546e77"
-    },
-    "ui.auto.357a5610b3cf": {
-      "text": "(needs the parallax scale)",
-      "source_hash": "931bba3e1b8333324bf186ed1b8f65f30d06ca72a01b5e5690dd8edcf0566cf6"
-    },
-    "ui.auto.799ddbd16915": {
-      "text": "3rd person detected (%.2f, orbit %.2f)",
-      "source_hash": "e1d0883bb079c0d1ab0be088e3794dceac1ed6f4ae0f71de964f0dff5a20fe8a"
-    },
-    "ui.auto.22e3838c920d": {
-      "text": "1st person (%.2f, orbit %.2f)",
-      "source_hash": "450bc9ddcb4f654e0ba47c8fbd11167f918fadd410284bac5558c195d3554278"
     },
     "ui.auto.683116b1a49c": {
       "text": "FSR4 Model",
@@ -3781,6 +3701,238 @@
     "ui.auto.95f1ab8b4968": {
       "text": "Can't switch to %s, %s.\nStaying on %s.",
       "source_hash": "4a7220c6f234550428493ddb35f9634d88ad504fa3556024774d6e6b3e995d85"
+    },
+    "ui.auto.b02e83beb569": {
+      "text": "Following the game camera",
+      "source_hash": "4c1e44b1c1c64729106ca0b7198d7e7ed3607ace322a7850ec41c95717a09f6d"
+    },
+    "ui.auto.a716d21bc5a1": {
+      "text": "Following the mouse, updated by: %.1fms",
+      "source_hash": "6b927e359e5f34e98b5dc1018e64fa85f308aa7afddcae6ca48698d1b62b88e6"
+    },
+    "ui.auto.0bae5d13ab06": {
+      "text": "Paused, third person detected",
+      "source_hash": "377f41a8b65c93cd86fb96c1e09fd434288a67a4b25ef872872774efdec41035"
+    },
+    "ui.auto.08edc7c4966c": {
+      "text": "Paused, the game camera doesn't come in time",
+      "source_hash": "befe7c81a0ce5b5e81ab05f2e81b1f1e03bd4951d808d9a4051eeeebca3f2a88"
+    },
+    "ui.auto.c1a5f9743bd4": {
+      "text": "Not active",
+      "source_hash": "4505af92e2834d733471602e2db33b715b778d2a8355ae20f41a02b7a8fcdf6a"
+    },
+    "ui.auto.1330b866e956": {
+      "text": "Mouse in first person, game camera in third person",
+      "source_hash": "40c978a77fd5b6567ca38ec8e780917da70d4432f421a44e3d9a4a5dbf2308e8"
+    },
+    "ui.auto.573dd2c2ed95": {
+      "text": "Mouse",
+      "source_hash": "55c1520824a84d75076a69c1a4c9dfe03ef400b649fe8c774f68754300946940"
+    },
+    "ui.auto.7e33d5dfd152": {
+      "text": "Lowest latency\nMouse only, pauses in third person",
+      "source_hash": "0316c8dbef9c58298c1bd13f6fa49dbd582e409919db661b91db5eb442066482"
+    },
+    "ui.auto.9215b9fee87b": {
+      "text": "Game camera",
+      "source_hash": "2997bca72edf2d62091327e0ad24474eae052654d64e04e1faae652889a7ce80"
+    },
+    "ui.auto.02ac1ac31be1": {
+      "text": "Works with controllers and in third person\nLowers latency less than Mouse\nNot available in every game",
+      "source_hash": "aa3f430a606a8707599d9523303adde3b590588dc73c4e4b3bbf0b0d05cbe763"
+    },
+    "ui.auto.66587a7a62a9": {
+      "text": "Follow",
+      "source_hash": "641d1ef657bdfd9fa2064ab5ae3f0e44186e5161dcd36b63839f3a76a79883bc"
+    },
+    "ui.auto.947184d0287b": {
+      "text": "What the image on screen keeps up with.\n\nMouse reacts the fastest, but only to the mouse\nand only in first person.\n\nGame camera also works with controllers and in third person,\nbut is expected to lower the latency less than Mouse.\nIt pauses in games that don't share their camera early enough.\n\nAuto picks between the two as you play",
+      "source_hash": "afdd3a4943d6a227ca8524f6bd4855056dda2fe6ae922467840ddbc4a43c9e10"
+    },
+    "ui.auto.6fcea0ac3825": {
+      "text": "How the gaps left by moving the image get filled.\nPick the one that bothers you the least.\nDebug paints the filled areas in colors",
+      "source_hash": "37b4f36ca0282c974598eb9a302cb19a0733f69fb2cb478800c93b301f97e439"
+    },
+    "ui.auto.5f409bb6c246": {
+      "text": "Advanced Reprojection Settings",
+      "source_hash": "025084a3a6af109e992cc9cea541ac929e2d19611de65e9922b999339e5909fe"
+    },
+    "ui.auto.89762b080d7c": {
+      "text": "Hands and weapon",
+      "source_hash": "390c2cbe8e3bd11f59aa3e7595b7a555dd5c473c2d856fc137db40a6f33a6cdb"
+    },
+    "ui.auto.f64e7a1dd9ca": {
+      "text": "Marks what is kept in place: the UI and everything\ncloser than the depth cutoff",
+      "source_hash": "8b5780f04f5b10706e9921c0ed9f62a064fae4b7e8e4f27ce0e17426683d27a4"
+    },
+    "ui.auto.d78e610c7030": {
+      "text": "Things this close to the camera, like your hands and weapon,\nare kept in place instead of being moved with the world.\nTurn on \"Show static elements\" and adjust until\nonly your hands and weapon are marked.\n\nUnreal Engine games are usually around 0.10\nCyberpunk is around 0.02",
+      "source_hash": "1a71e407669f7f731303e9539ce56c544ac97c4d79f3c1eb22f1337928a135c7"
+    },
+    "ui.auto.69df03347daa": {
+      "text": "Grows the kept area by a few pixels.\nRaise it when your hands or weapon leave an outline",
+      "source_hash": "6e1416b8e025954c18d8b7d03e60efd3ca7915d1795984ada29d830dfc5fbe96"
+    },
+    "ui.auto.9d09ed773786": {
+      "text": "Filling the gaps",
+      "source_hash": "ffb721018e4ad1945fd65e818e5bd08827b3a2c8177f7cec83e175335b8cdfd4"
+    },
+    "ui.auto.d4e1f0a38611": {
+      "text": "Remember surroundings",
+      "source_hash": "55ce9566ed8b60939521cf039f728fd4e4e2e627ea0e3017d640540455f8a4a6"
+    },
+    "ui.auto.5637de5335f2": {
+      "text": "Remembers what you have just looked at and uses it to fill\nthe gaps. The edge fill mode is used for the rest",
+      "source_hash": "3685e13a83e94cf0b112382725f89eddd46387eab5031d02ec590787e7b40285"
+    },
+    "ui.auto.e55ba45f3d56": {
+      "text": "Works the distance scale out on its own, needs some walking around first",
+      "source_hash": "49f0bd3352e18f2406989b9a0eb801ed0f4cbef214c0df981db8aec4f2fc2cae"
+    },
+    "ui.auto.6292dfb314bc": {
+      "text": "Distance scale",
+      "source_hash": "28e67368e25a9d5f708891cea0351879d455d9653fdf9629a60247ce074a59fc"
+    },
+    "ui.auto.a1c18e5f4edb": {
+      "text": "How far things are in the game's own units.\nNeeded to keep up with walking, not just with turning.\nA wrong value makes the image wobble while you walk.\nUnreal Engine is usually around 1000",
+      "source_hash": "4fd579e92aa62f452077cdb1fc2d72f3a4b9d910a9c37616137e2fb7ccd0dbe8"
+    },
+    "ui.auto.3d5907fa0d13": {
+      "text": "Read mouse as late as possible",
+      "source_hash": "93e93b2c7270b99ecbbfd4f81ae80de178befb48c38b03028fa7434e45b0c00a"
+    },
+    "ui.auto.bce997662e0b": {
+      "text": "Lowers latency a bit more, most of all when the GPU is the limit",
+      "source_hash": "4869e8e92664b7e69b55340c9a54a5fa5c702b5213625c8286d212c71a6e181e"
+    },
+    "ui.auto.8946b60acfe0": {
+      "text": "Detect third person",
+      "source_hash": "e3cd9d8cdbe149c4277ad2b171de61cf47e035d348060629e9bd15b07e9c37da"
+    },
+    "ui.auto.851b034d917f": {
+      "text": "Following the mouse looks wrong in third person,\nthe character would swing around with the camera.\nDisable to always follow the mouse",
+      "source_hash": "fcc66c760699a3ed6463cd9f1c42e072c0141ce0915ef4d85360d17f72520351"
+    },
+    "ui.auto.a877e36fbcdd": {
+      "text": "Sees: third person",
+      "source_hash": "3ea846bc603cf8df8a470ab210554da02ab9eb2c1acbcb2d97351ede490a4f80"
+    },
+    "ui.auto.9eee24f6c049": {
+      "text": "Sees: first person",
+      "source_hash": "b95fcc6d0f3676f5b3c48bd20b8797f41b1e69a4937e7b210b5b410989ed4bd6"
+    },
+    "ui.auto.8697d527349f": {
+      "text": "Sees: not sure yet",
+      "source_hash": "6d51836fee3238358540ced57709f34657405ce1b76428e9141531f78c2a512b"
+    },
+    "ui.auto.d701dc0ea6b4": {
+      "text": "Needs some turning and walking around to make up its mind",
+      "source_hash": "79c4dd2ae6237a79144dad3796a73590c814411c4c009685bf992c427554ff7e"
+    },
+    "ui.auto.2389432ae992": {
+      "text": "Turning and moving",
+      "source_hash": "8746138427346557f9d1b4f006e6cdd0e2a4f0792e7f0632004903a204ea2720"
+    },
+    "ui.auto.28a449c0e544": {
+      "text": "Everything the camera does",
+      "source_hash": "aa3f7aad906410c9df4d1891c29ddb59e9ec62af5961f61af559cb791a3361c8"
+    },
+    "ui.auto.5cb0a9aa51a6": {
+      "text": "Turning only, around the character",
+      "source_hash": "9cfc8c62e465d40a9b69e5b017203416414b0a3b3a478768780ae9e37c8a1754"
+    },
+    "ui.auto.1fe4b7b12b8d": {
+      "text": "Turning the camera around your character, but not walking",
+      "source_hash": "54a2ee55a19d6b59871652b05f79bd8253191ab4e493475e3cbe59fc3ab9495b"
+    },
+    "ui.auto.48b3cfc9adae": {
+      "text": "Turning only",
+      "source_hash": "1b6b6281f87a660715739efebf6034a34af9754976c2d5f8ddd2f151b2ce0fa0"
+    },
+    "ui.auto.bfcd2cd38cae": {
+      "text": "Only where the camera looks",
+      "source_hash": "15d02f1cec31855d7dc91f6155771063ccaa5f87c015ed5b42ef91e1343a6100"
+    },
+    "ui.auto.08359bedec40": {
+      "text": "Keep up with",
+      "source_hash": "054f3ab854c946f545fe0ec3e7802b83bd779f68d6bd8543817801bde4b2fce9"
+    },
+    "ui.auto.10a498dd0292": {
+      "text": "How much of the camera's motion the image keeps up with.\nLess can look cleaner when moving leaves visible gaps",
+      "source_hash": "5f6f0ae36bfdbb6bcce0f82f7eccbf92bf26640ec2bb368c50f3f2942efa40c8"
+    },
+    "ui.auto.4ab1e6ac1a4f": {
+      "text": "Auto##wait",
+      "source_hash": "15f875d4ef5eaf964a9bd0f7e24991415befe1f695beab47ba9c00391f834405"
+    },
+    "ui.auto.1cd850ded46c": {
+      "text": "Longest wait",
+      "source_hash": "0344209e8a455cc79ca3a832582378fa88b73433a91f6b14bf26d75be1055a65"
+    },
+    "ui.auto.3b50ad227010": {
+      "text": "The game's newest camera often comes a moment too late for the frame,\nso the frame can wait a little for it.\nLonger: it is there more often. Shorter: less time added to each frame.\nAuto keeps the wait from costing more than about a tenth of the frame time.\n0 = don't wait",
+      "source_hash": "67727f06217152ca13d425f275a252c124638c9ab6221fb51df81abf81a0f1a5"
+    },
+    "ui.auto.233fdefe9496": {
+      "text": "Camera in time for %.0f%% of frames, waiting paused",
+      "source_hash": "dd9620bbd6a95259bbdc915344345cd210a72495710b8585ecdef57859129308"
+    },
+    "ui.auto.e126bea2ec95": {
+      "text": "Camera in time for %.0f%% of frames, waiting %.1f ms per frame",
+      "source_hash": "197330142247f662310e6e91bcaa27e0e8c2b671eb7c045a02f1b09e4bf3e117"
+    },
+    "ui.auto.fedb4824ba8c": {
+      "text": "LatencyFleX 2 starts frames %.1f ms earlier for it",
+      "source_hash": "044be2e629c2eb4502d3c55108c693b656cb814a5fece67f7dff4d7e2639dc17"
+    },
+    "ui.auto.8bbc4d3b52fa": {
+      "text": "Close to 100% is what you want, the reprojection pauses while it stays low.\nA longer wait raises it, at the cost of the time waited per frame.\nWaiting pauses for a while when the camera keeps coming too late anyway",
+      "source_hash": "ebc5648eddb69cdde2bd65f5f34789559d1b1f7546e2b596d4833748c8d9a01f"
+    },
+    "ui.auto.f175f72d9b0b": {
+      "text": "Unreal Engine camera: looking for it",
+      "source_hash": "0f76247343b3aedb7ea8040deb59345ba600f87892eb11f7c197613b67c6842c"
+    },
+    "ui.auto.a7314233d02d": {
+      "text": "Unreal Engine camera: in use",
+      "source_hash": "1c72d0779a45fd4b692b67f0f4e85881efded4e21ca500bcd5cdab5bb1070013"
+    },
+    "ui.auto.10e095e86a91": {
+      "text": "Unreal Engine camera: not usable (%s)",
+      "source_hash": "fc1df24b4633ded6dcdac0921dc85ae5528105cee6d16a47dc44fce429e0f80f"
+    },
+    "ui.auto.546d923523eb": {
+      "text": "Unreal Engine camera: off (%s)",
+      "source_hash": "1904cc1ae7db017d5cf3c79e514c27a6446adc859c10d4ac32eb392bab95965d"
+    },
+    "ui.auto.93c3aa016d7b": {
+      "text": "In Unreal Engine games the camera can be read from the game early enough.\nWithout it most games share their camera too late and Game camera stays paused.\n[Reprojection] UeGameThreadCamera = auto / true / false",
+      "source_hash": "6f9b5d8587489c9cd67064fbd620d862b7e05ae74f2e3737e7b845ef1e5e76c3"
+    },
+    "ui.auto.eae33eac634c": {
+      "text": "Game camera search: looking (%s)",
+      "source_hash": "67413db2fda23ca74bab3a22ea1413bd21be6b30ee89b5414b7bb12130a338b0"
+    },
+    "ui.auto.cd55e3f7bc88": {
+      "text": "Game camera search: found, checking it",
+      "source_hash": "c14f795b8e5c1916055b1ca946c109be9df2b5c206e44fea0b09d4fc9b96b3d3"
+    },
+    "ui.auto.246862db41de": {
+      "text": "Game camera search: found, in use",
+      "source_hash": "85a6d176fadf25175c12f98c9fd2431891ddbd7fb6a6de7ae07a8e7358ec0017"
+    },
+    "ui.auto.8032f6ef01ef": {
+      "text": "Game camera search: not found (%s)",
+      "source_hash": "b82c0e94204cd73c9d4e3a0458d972522be30a11ea714beb40a5d318b6a4c478"
+    },
+    "ui.auto.9d23a59bc38d": {
+      "text": "Game camera search: off (%s)",
+      "source_hash": "e33ec05a66b0a1eecb27811cc3ae0947214cf919f4577dc87450af05e940fd13"
+    },
+    "ui.auto.c26db692de2e": {
+      "text": "In other games OptiScaler can look through the game's memory for its camera,\nwhich is often there a frame before the game shares it. The game is only read, never changed.\nAuto: while Game camera is needed and the game's camera comes too late.\nKeep moving and turning while it looks, a still camera tells it nothing.\n[Reprojection] CameraScan = auto / true / false",
+      "source_hash": "caaced8f66eb15a5d0a1f03373836d77e8439714e0925bbb1b6fe563baa22fbf"
     }
   }
 }
