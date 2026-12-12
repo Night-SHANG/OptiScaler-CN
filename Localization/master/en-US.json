@@ -2566,10 +2566,6 @@
       "text": "%08x, %s->%s, Count: %llu, %s",
       "source_hash": "fdaebff90637296791c6f95cfc854ababda58bcdc9cb68ca68e03fb61b5eb55d"
     },
-    "ui.auto.b356256367a6": {
-      "text": "Enable reprojection",
-      "source_hash": "a4da8d7d83b341373d0d604841ed19ecdd6362a2ad3370b130cdfe63441b9da8"
-    },
     "ui.auto.8c888bbba498": {
       "text": "Show static elements",
       "source_hash": "f2b02450d58bb06aff50c456dfc4160e1692393a7036cfb8410623f624734f2a"
@@ -2585,10 +2581,6 @@
     "ui.auto.15b378e93aa0": {
       "text": "Noise",
       "source_hash": "9ada8e83c1186cd632fb2ac8195abc11596b4a6cea30900c55d23a44c2724770"
-    },
-    "ui.auto.655830bfb7f1": {
-      "text": "Edge fill mode",
-      "source_hash": "f3ef34cecbd1bed27765286b00cf67ceb060f80cd5abfb085d543ad4be922304"
     },
     "ui.auto.09f98e373168": {
       "text": "Depth cutoff",
@@ -3342,10 +3334,6 @@
       "text": "Game's",
       "source_hash": "318ba508b7b84e7cc181b970fdccda5639fe38020f66d25fd9aeb9455b8913de"
     },
-    "ui.auto.d9c0c27efd79": {
-      "text": "Overrides the game's Vulkan present mode, the game recreates its swapchain to apply it.\n\nImmediate: no V-Sync, tears.\nMailbox: no tearing, newest frame replaces the queued one.\nFIFO: V-Sync.\nFIFO Relaxed: V-Sync, tears when below the refresh rate.\nFIFO Latest Ready: V-Sync, shows the newest ready frame at each refresh.\n\nMailbox and FIFO Latest Ready can drop generated frames above the refresh rate.\nOnly modes the display supports are listed.",
-      "source_hash": "985dd2eae5e9209602c314a4914c50bae7b2a2e19c75e4be3f8f865caf88b4cc"
-    },
     "ui.auto.3c27e842bb19": {
       "text": "Game's present mode: %s",
       "source_hash": "580f9fc9a1fdae91f6ba59056c46ee330fa52d9e395cfb226ec4e7a7dc3d3816"
@@ -3481,10 +3469,6 @@
     "ui.auto.6b5d2b02c6a4": {
       "text": "Please select %s Frame Generation in the game options\nYou might need to select %s first",
       "source_hash": "7600ee63aa8224bd022cb9c6047d5578de23c46d7aea8e0273b4032f18a52e08"
-    },
-    "ui.auto.d4978f912c54": {
-      "text": "For when the game sends a UI texture, but you want to disable it\nGreyed out while the game doesn't send one",
-      "source_hash": "b6d1290fa8a0b1142ec9d0eca3c33f8c1219da2dd126fcc1615b80e601b5e519"
     },
     "ui.auto.e942d107da61": {
       "text": "Driver pacing: %s",
@@ -3750,10 +3734,6 @@
       "text": "What the image on screen keeps up with.\n\nMouse reacts the fastest, but only to the mouse\nand only in first person.\n\nGame camera also works with controllers and in third person,\nbut is expected to lower the latency less than Mouse.\nIt pauses in games that don't share their camera early enough.\n\nAuto picks between the two as you play",
       "source_hash": "afdd3a4943d6a227ca8524f6bd4855056dda2fe6ae922467840ddbc4a43c9e10"
     },
-    "ui.auto.6fcea0ac3825": {
-      "text": "How the gaps left by moving the image get filled.\nPick the one that bothers you the least.\nDebug paints the filled areas in colors",
-      "source_hash": "37b4f36ca0282c974598eb9a302cb19a0733f69fb2cb478800c93b301f97e439"
-    },
     "ui.auto.5f409bb6c246": {
       "text": "Advanced Reprojection Settings",
       "source_hash": "025084a3a6af109e992cc9cea541ac929e2d19611de65e9922b999339e5909fe"
@@ -3933,6 +3913,46 @@
     "ui.auto.c26db692de2e": {
       "text": "In other games OptiScaler can look through the game's memory for its camera,\nwhich is often there a frame before the game shares it. The game is only read, never changed.\nAuto: while Game camera is needed and the game's camera comes too late.\nKeep moving and turning while it looks, a still camera tells it nothing.\n[Reprojection] CameraScan = auto / true / false",
       "source_hash": "caaced8f66eb15a5d0a1f03373836d77e8439714e0925bbb1b6fe563baa22fbf"
+    },
+    "ui.auto.71113ae8131f": {
+      "text": "Enable reprojection\n\nAlso moves the generated frames.\nNeeds a game that gives a hudless image",
+      "source_hash": "b94c92e01aa845ef35262a0c188543c7e6318571a9cbb5b69f334d74d8911a54"
+    },
+    "ui.auto.1650d3328a3c": {
+      "text": "Unmoved image",
+      "source_hash": "8396e0e0702623d3891f4c1ce9f09d5a762b97a8dcf68f9afa0b8911f44617c6"
+    },
+    "ui.auto.00acfce66b46": {
+      "text": "Crossfade",
+      "source_hash": "d5fe512ae45689593d6097a8bf6540586b54e05dbbe4609761bba4d290e5826e"
+    },
+    "ui.auto.b84fb1f1b423": {
+      "text": "Edge fill",
+      "source_hash": "b631cb7924f3a8ae5b16e0471511cdad08045acd56c7e645f0a0bb55e052e01e"
+    },
+    "ui.auto.63935cc7bde1": {
+      "text": "What fills the gaps left by moving the image\nwhere nothing better is known.\nPick the one that bothers you the least.\nDebug paints the filled areas in colors",
+      "source_hash": "ebaffe4e1dac259aa3be655977fa33b9c88646543dd6b1cd0c39d3052c42efaf"
+    },
+    "ui.auto.d87ff4d81813": {
+      "text": "Edge blend",
+      "source_hash": "01102d0fcef1d58d3824829701bdbee270cda7f83e2a618fa7a0bdda88ab3e48"
+    },
+    "ui.auto.9fcc63bca7ba": {
+      "text": "How the moved image, the fills from frame generation\nand from earlier frames, and the edge fill meet.\nNone leaves a hard line between them",
+      "source_hash": "1e765cdeab14c0b79f7c39c09550be280eed24063fb43a433108c9b062b4a764"
+    },
+    "ui.auto.0e00eedccd78": {
+      "text": "V-Sync Through",
+      "source_hash": "5a2f9d407d695dd2c5c89542344df1bd0afab2a5643dd489d7759af0218aa4bf"
+    },
+    "ui.auto.0965cab0584e": {
+      "text": "dxvk/vkd3d-proton present the game's frames through a Vulkan swapchain.\n\nVulkan: overrides that swapchain's present mode.\nDXGI: changes the game's DXGI present, as on native D3D.",
+      "source_hash": "8efb2d12d5e09b52a71e542465a9edb14d3502c06dc33388acb4bdb20db3acef"
+    },
+    "ui.auto.de71d0f7559b": {
+      "text": "Overrides the Vulkan swapchain's present mode, the swapchain is recreated to apply it.\n\nImmediate: no V-Sync, tears.\nMailbox: no tearing, newest frame replaces the queued one.\nFIFO: V-Sync.\nFIFO Relaxed: V-Sync, tears when below the refresh rate.\nFIFO Latest Ready: V-Sync, shows the newest ready frame at each refresh.\n\nMailbox and FIFO Latest Ready can drop generated frames above the refresh rate.\nOnly modes the display supports are listed.",
+      "source_hash": "4b2e3cd26b41f5b57c6f2252f7534a678f919f1bc0db534ca9d8cb00bc217c90"
     }
   }
 }

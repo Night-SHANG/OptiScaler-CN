@@ -2,97 +2,30 @@
   "locale": "zh-CN",
   "scan": {
     "added": [
-      "ui.auto.b02e83beb569",
-      "ui.auto.a716d21bc5a1",
-      "ui.auto.0bae5d13ab06",
-      "ui.auto.08edc7c4966c",
-      "ui.auto.c1a5f9743bd4",
-      "ui.auto.1330b866e956",
-      "ui.auto.573dd2c2ed95",
-      "ui.auto.7e33d5dfd152",
-      "ui.auto.9215b9fee87b",
-      "ui.auto.02ac1ac31be1",
-      "ui.auto.66587a7a62a9",
-      "ui.auto.947184d0287b",
-      "ui.auto.6fcea0ac3825",
-      "ui.auto.5f409bb6c246",
-      "ui.auto.89762b080d7c",
-      "ui.auto.f64e7a1dd9ca",
-      "ui.auto.d78e610c7030",
-      "ui.auto.69df03347daa",
-      "ui.auto.9d09ed773786",
-      "ui.auto.d4e1f0a38611",
-      "ui.auto.5637de5335f2",
-      "ui.auto.e55ba45f3d56",
-      "ui.auto.6292dfb314bc",
-      "ui.auto.a1c18e5f4edb",
-      "ui.auto.3d5907fa0d13",
-      "ui.auto.bce997662e0b",
-      "ui.auto.8946b60acfe0",
-      "ui.auto.851b034d917f",
-      "ui.auto.a877e36fbcdd",
-      "ui.auto.9eee24f6c049",
-      "ui.auto.8697d527349f",
-      "ui.auto.d701dc0ea6b4",
-      "ui.auto.2389432ae992",
-      "ui.auto.28a449c0e544",
-      "ui.auto.5cb0a9aa51a6",
-      "ui.auto.1fe4b7b12b8d",
-      "ui.auto.48b3cfc9adae",
-      "ui.auto.bfcd2cd38cae",
-      "ui.auto.08359bedec40",
-      "ui.auto.10a498dd0292",
-      "ui.auto.4ab1e6ac1a4f",
-      "ui.auto.1cd850ded46c",
-      "ui.auto.3b50ad227010",
-      "ui.auto.233fdefe9496",
-      "ui.auto.e126bea2ec95",
-      "ui.auto.fedb4824ba8c",
-      "ui.auto.8bbc4d3b52fa",
-      "ui.auto.f175f72d9b0b",
-      "ui.auto.a7314233d02d",
-      "ui.auto.10e095e86a91",
-      "ui.auto.546d923523eb",
-      "ui.auto.93c3aa016d7b",
-      "ui.auto.eae33eac634c",
-      "ui.auto.cd55e3f7bc88",
-      "ui.auto.246862db41de",
-      "ui.auto.8032f6ef01ef",
-      "ui.auto.9d23a59bc38d",
-      "ui.auto.c26db692de2e"
+      "ui.auto.71113ae8131f",
+      "ui.auto.1650d3328a3c",
+      "ui.auto.00acfce66b46",
+      "ui.auto.b84fb1f1b423",
+      "ui.auto.63935cc7bde1",
+      "ui.auto.d87ff4d81813",
+      "ui.auto.9fcc63bca7ba",
+      "ui.auto.0e00eedccd78",
+      "ui.auto.0965cab0584e",
+      "ui.auto.de71d0f7559b"
     ],
     "changed": [
-      "ui.auto.0bae5d13ab06"
+      "ui.auto.63935cc7bde1",
+      "ui.auto.de71d0f7559b"
     ],
     "removed": [
-      "ui.auto.d7a9b9f8079f",
-      "ui.auto.6f8b277addc5",
-      "ui.auto.650bdad8f79e",
-      "ui.auto.fb9419e9d7b3",
-      "ui.auto.0bb5ad9ece59",
-      "ui.auto.1b288c63d84d",
-      "ui.auto.b0d5bab1138c",
-      "ui.auto.dcf8c811cd7f",
-      "ui.auto.d2e88823b44f",
-      "ui.auto.db6ab358c74e",
-      "ui.auto.42f0911be9c8",
-      "ui.auto.a32145da88fa",
-      "ui.auto.751d7ce2959a",
-      "ui.auto.e77144aa7f96",
-      "ui.auto.68614e8d542b",
-      "ui.auto.47fb9d6c7ae9",
-      "ui.auto.32eba959ed1c",
-      "ui.auto.357a5610b3cf",
-      "ui.auto.799ddbd16915",
-      "ui.auto.22e3838c920d"
+      "ui.auto.b356256367a6",
+      "ui.auto.655830bfb7f1",
+      "ui.auto.d9c0c27efd79",
+      "ui.auto.d4978f912c54",
+      "ui.auto.6fcea0ac3825"
     ]
   },
   "missing": [
-    {
-      "key": "ui.auto.b356256367a6",
-      "source": "Enable reprojection",
-      "source_hash": "a4da8d7d83b341373d0d604841ed19ecdd6362a2ad3370b130cdfe63441b9da8"
-    },
     {
       "key": "ui.auto.8c888bbba498",
       "source": "Show static elements",
@@ -112,11 +45,6 @@
       "key": "ui.auto.15b378e93aa0",
       "source": "Noise",
       "source_hash": "9ada8e83c1186cd632fb2ac8195abc11596b4a6cea30900c55d23a44c2724770"
-    },
-    {
-      "key": "ui.auto.655830bfb7f1",
-      "source": "Edge fill mode",
-      "source_hash": "f3ef34cecbd1bed27765286b00cf67ceb060f80cd5abfb085d543ad4be922304"
     },
     {
       "key": "ui.auto.09f98e373168",
@@ -1054,11 +982,6 @@
       "source_hash": "318ba508b7b84e7cc181b970fdccda5639fe38020f66d25fd9aeb9455b8913de"
     },
     {
-      "key": "ui.auto.d9c0c27efd79",
-      "source": "Overrides the game's Vulkan present mode, the game recreates its swapchain to apply it.\n\nImmediate: no V-Sync, tears.\nMailbox: no tearing, newest frame replaces the queued one.\nFIFO: V-Sync.\nFIFO Relaxed: V-Sync, tears when below the refresh rate.\nFIFO Latest Ready: V-Sync, shows the newest ready frame at each refresh.\n\nMailbox and FIFO Latest Ready can drop generated frames above the refresh rate.\nOnly modes the display supports are listed.",
-      "source_hash": "985dd2eae5e9209602c314a4914c50bae7b2a2e19c75e4be3f8f865caf88b4cc"
-    },
-    {
       "key": "ui.auto.3c27e842bb19",
       "source": "Game's present mode: %s",
       "source_hash": "580f9fc9a1fdae91f6ba59056c46ee330fa52d9e395cfb226ec4e7a7dc3d3816"
@@ -1227,11 +1150,6 @@
       "key": "ui.auto.6b5d2b02c6a4",
       "source": "Please select %s Frame Generation in the game options\nYou might need to select %s first",
       "source_hash": "7600ee63aa8224bd022cb9c6047d5578de23c46d7aea8e0273b4032f18a52e08"
-    },
-    {
-      "key": "ui.auto.d4978f912c54",
-      "source": "For when the game sends a UI texture, but you want to disable it\nGreyed out while the game doesn't send one",
-      "source_hash": "b6d1290fa8a0b1142ec9d0eca3c33f8c1219da2dd126fcc1615b80e601b5e519"
     },
     {
       "key": "ui.auto.e942d107da61",
@@ -1564,11 +1482,6 @@
       "source_hash": "afdd3a4943d6a227ca8524f6bd4855056dda2fe6ae922467840ddbc4a43c9e10"
     },
     {
-      "key": "ui.auto.6fcea0ac3825",
-      "source": "How the gaps left by moving the image get filled.\nPick the one that bothers you the least.\nDebug paints the filled areas in colors",
-      "source_hash": "37b4f36ca0282c974598eb9a302cb19a0733f69fb2cb478800c93b301f97e439"
-    },
-    {
       "key": "ui.auto.5f409bb6c246",
       "source": "Advanced Reprojection Settings",
       "source_hash": "025084a3a6af109e992cc9cea541ac929e2d19611de65e9922b999339e5909fe"
@@ -1792,6 +1705,56 @@
       "key": "ui.auto.c26db692de2e",
       "source": "In other games OptiScaler can look through the game's memory for its camera,\nwhich is often there a frame before the game shares it. The game is only read, never changed.\nAuto: while Game camera is needed and the game's camera comes too late.\nKeep moving and turning while it looks, a still camera tells it nothing.\n[Reprojection] CameraScan = auto / true / false",
       "source_hash": "caaced8f66eb15a5d0a1f03373836d77e8439714e0925bbb1b6fe563baa22fbf"
+    },
+    {
+      "key": "ui.auto.71113ae8131f",
+      "source": "Enable reprojection\n\nAlso moves the generated frames.\nNeeds a game that gives a hudless image",
+      "source_hash": "b94c92e01aa845ef35262a0c188543c7e6318571a9cbb5b69f334d74d8911a54"
+    },
+    {
+      "key": "ui.auto.1650d3328a3c",
+      "source": "Unmoved image",
+      "source_hash": "8396e0e0702623d3891f4c1ce9f09d5a762b97a8dcf68f9afa0b8911f44617c6"
+    },
+    {
+      "key": "ui.auto.00acfce66b46",
+      "source": "Crossfade",
+      "source_hash": "d5fe512ae45689593d6097a8bf6540586b54e05dbbe4609761bba4d290e5826e"
+    },
+    {
+      "key": "ui.auto.b84fb1f1b423",
+      "source": "Edge fill",
+      "source_hash": "b631cb7924f3a8ae5b16e0471511cdad08045acd56c7e645f0a0bb55e052e01e"
+    },
+    {
+      "key": "ui.auto.63935cc7bde1",
+      "source": "What fills the gaps left by moving the image\nwhere nothing better is known.\nPick the one that bothers you the least.\nDebug paints the filled areas in colors",
+      "source_hash": "ebaffe4e1dac259aa3be655977fa33b9c88646543dd6b1cd0c39d3052c42efaf"
+    },
+    {
+      "key": "ui.auto.d87ff4d81813",
+      "source": "Edge blend",
+      "source_hash": "01102d0fcef1d58d3824829701bdbee270cda7f83e2a618fa7a0bdda88ab3e48"
+    },
+    {
+      "key": "ui.auto.9fcc63bca7ba",
+      "source": "How the moved image, the fills from frame generation\nand from earlier frames, and the edge fill meet.\nNone leaves a hard line between them",
+      "source_hash": "1e765cdeab14c0b79f7c39c09550be280eed24063fb43a433108c9b062b4a764"
+    },
+    {
+      "key": "ui.auto.0e00eedccd78",
+      "source": "V-Sync Through",
+      "source_hash": "5a2f9d407d695dd2c5c89542344df1bd0afab2a5643dd489d7759af0218aa4bf"
+    },
+    {
+      "key": "ui.auto.0965cab0584e",
+      "source": "dxvk/vkd3d-proton present the game's frames through a Vulkan swapchain.\n\nVulkan: overrides that swapchain's present mode.\nDXGI: changes the game's DXGI present, as on native D3D.",
+      "source_hash": "8efb2d12d5e09b52a71e542465a9edb14d3502c06dc33388acb4bdb20db3acef"
+    },
+    {
+      "key": "ui.auto.de71d0f7559b",
+      "source": "Overrides the Vulkan swapchain's present mode, the swapchain is recreated to apply it.\n\nImmediate: no V-Sync, tears.\nMailbox: no tearing, newest frame replaces the queued one.\nFIFO: V-Sync.\nFIFO Relaxed: V-Sync, tears when below the refresh rate.\nFIFO Latest Ready: V-Sync, shows the newest ready frame at each refresh.\n\nMailbox and FIFO Latest Ready can drop generated frames above the refresh rate.\nOnly modes the display supports are listed.",
+      "source_hash": "4b2e3cd26b41f5b57c6f2252f7534a678f919f1bc0db534ca9d8cb00bc217c90"
     }
   ],
   "changed": []
