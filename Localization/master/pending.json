@@ -1,9 +1,16 @@
 {
   "locale": "zh-CN",
   "scan": {
-    "added": [],
+    "added": [
+      "ui.auto.fcb56a6ddf80",
+      "ui.auto.c6d11f6f02a6"
+    ],
     "changed": [],
-    "removed": []
+    "removed": [
+      "ui.auto.3f6b997ceaa3",
+      "ui.auto.32bfc6e5eeaa",
+      "ui.auto.887c392619fb"
+    ]
   },
   "missing": [
     {
@@ -1262,21 +1269,6 @@
       "source_hash": "4657886ae92b369d46162a5d395c5775e0089f41278883d97c5f59c70debe5cf"
     },
     {
-      "key": "ui.auto.3f6b997ceaa3",
-      "source": "Natural D10 (fp16 packed)",
-      "source_hash": "87d53ce6c94ad0ff1675314af8edf62d7e9ed88ef48bea38d8de007ff429bd22"
-    },
-    {
-      "key": "ui.auto.32bfc6e5eeaa",
-      "source": "Crisp D10 p50 (fp16 packed)",
-      "source_hash": "009e26960372f01e3bcda5120ae592e36723c17c89cce7ef2fdff821011e0e0c"
-    },
-    {
-      "key": "ui.auto.887c392619fb",
-      "source": "Natural D10 (default): Natural sharpening.\nCrisp D10 p50: Stronger.\n(fp16 packed): The same networks in half precision, written for packed math.\nFaster on Dx12 / Vulkan, Dx11 runs them in fp32.\nAll use a 25 tap (5x5) window and overshoot the local range by up to 15%.\nEach model scales the strength, the top of the slider is its best point.",
-      "source_hash": "405f9f44ab7f3884e5cd506ea819d4ef0576a5518f1b5e677a0d1c698292545b"
-    },
-    {
       "key": "ui.auto.c6ad55b3c271",
       "source": "Driver pacing: the driver doesn't pace the flips (%08X, status %u)",
       "source_hash": "331b631bc3d6de4f03da7b7a744b80687e2fe0f619d9fa96df9ca055c7566609"
@@ -1735,6 +1727,16 @@
       "key": "ui.auto.de71d0f7559b",
       "source": "Overrides the Vulkan swapchain's present mode, the swapchain is recreated to apply it.\n\nImmediate: no V-Sync, tears.\nMailbox: no tearing, newest frame replaces the queued one.\nFIFO: V-Sync.\nFIFO Relaxed: V-Sync, tears when below the refresh rate.\nFIFO Latest Ready: V-Sync, shows the newest ready frame at each refresh.\n\nMailbox and FIFO Latest Ready can drop generated frames above the refresh rate.\nOnly modes the display supports are listed.",
       "source_hash": "4b2e3cd26b41f5b57c6f2252f7534a678f919f1bc0db534ca9d8cb00bc217c90"
+    },
+    {
+      "key": "ui.auto.fcb56a6ddf80",
+      "source": "B50-E1",
+      "source_hash": "566675925e07be2ed0abfd1f317f61bab03ac0e0f82d5b792aeec4f0c27e981d"
+    },
+    {
+      "key": "ui.auto.c6d11f6f02a6",
+      "source": "Natural D10 (default): Natural sharpening.\nB50-E1: Natural, blended with a model taught by DLSS M, fewer dark outlines.\nWeaker on XeSS / DLSS, reaches twice the usual strength at the top of the slider.\nCrisp D10 p50: Stronger.\nDx11 runs them in fp32, Dx12 / Vulkan in half precision written for packed math.\nAll use a 25 tap (5x5) window and overshoot the local range by up to 15%.\nEach model scales the strength (Natural x0.85, B50-E1 x2.0, Crisp x1.075).",
+      "source_hash": "0aaacd8a18819100113f5521b40f77da9b388dcd5331405a0cf929cbb758cb8e"
     }
   ],
   "changed": []

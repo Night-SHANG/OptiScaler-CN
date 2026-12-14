@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "channel": "master",
-  "upstream_commit": "d5d0bb91606815dd923fe9075b9a5bb01dd1187d",
+  "upstream_commit": "b5199adecf529b117dab241da3f50b31fc36552a",
   "entries": {
     "ui.auto.d01f6c691e27": {
       "source": "%s is active, but not currently used by the game\nPlease enter the game",
@@ -281,7 +281,7 @@
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7758,
+          "line": 7757,
           "callee": "assignment:.label",
           "arg": 0
         },
@@ -15544,7 +15544,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8053,
+          "line": 8052,
           "callee": "ImGui::Combo",
           "arg": 0
         }
@@ -15660,43 +15660,22 @@
     "ui.auto.3f6b997ceaa3": {
       "source": "Natural D10 (fp16 packed)",
       "source_hash": "87d53ce6c94ad0ff1675314af8edf62d7e9ed88ef48bea38d8de007ff429bd22",
-      "occurrences": [
-        {
-          "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8049,
-          "callee": "c-string-array",
-          "arg": 0
-        }
-      ],
-      "obsolete": false,
+      "occurrences": [],
+      "obsolete": true,
       "previous_sources": []
     },
     "ui.auto.32bfc6e5eeaa": {
       "source": "Crisp D10 p50 (fp16 packed)",
       "source_hash": "009e26960372f01e3bcda5120ae592e36723c17c89cce7ef2fdff821011e0e0c",
-      "occurrences": [
-        {
-          "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8050,
-          "callee": "c-string-array",
-          "arg": 0
-        }
-      ],
-      "obsolete": false,
+      "occurrences": [],
+      "obsolete": true,
       "previous_sources": []
     },
     "ui.auto.887c392619fb": {
       "source": "Natural D10 (default): Natural sharpening.\nCrisp D10 p50: Stronger.\n(fp16 packed): The same networks in half precision, written for packed math.\nFaster on Dx12 / Vulkan, Dx11 runs them in fp32.\nAll use a 25 tap (5x5) window and overshoot the local range by up to 15%.\nEach model scales the strength, the top of the slider is its best point.",
       "source_hash": "405f9f44ab7f3884e5cd506ea819d4ef0576a5518f1b5e677a0d1c698292545b",
-      "occurrences": [
-        {
-          "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8056,
-          "callee": "ShowTooltip",
-          "arg": 0
-        }
-      ],
-      "obsolete": false,
+      "occurrences": [],
+      "obsolete": true,
       "previous_sources": []
     },
     "ui.auto.c6ad55b3c271": {
@@ -17019,6 +16998,34 @@
       "previous_sources": [
         "Overrides the game's Vulkan present mode, the game recreates its swapchain to apply it.\n\nImmediate: no V-Sync, tears.\nMailbox: no tearing, newest frame replaces the queued one.\nFIFO: V-Sync.\nFIFO Relaxed: V-Sync, tears when below the refresh rate.\nFIFO Latest Ready: V-Sync, shows the newest ready frame at each refresh.\n\nMailbox and FIFO Latest Ready can drop generated frames above the refresh rate.\nOnly modes the display supports are listed."
       ]
+    },
+    "ui.auto.fcb56a6ddf80": {
+      "source": "B50-E1",
+      "source_hash": "566675925e07be2ed0abfd1f317f61bab03ac0e0f82d5b792aeec4f0c27e981d",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 8049,
+          "callee": "c-string-array",
+          "arg": 0
+        }
+      ],
+      "obsolete": false,
+      "previous_sources": []
+    },
+    "ui.auto.c6d11f6f02a6": {
+      "source": "Natural D10 (default): Natural sharpening.\nB50-E1: Natural, blended with a model taught by DLSS M, fewer dark outlines.\nWeaker on XeSS / DLSS, reaches twice the usual strength at the top of the slider.\nCrisp D10 p50: Stronger.\nDx11 runs them in fp32, Dx12 / Vulkan in half precision written for packed math.\nAll use a 25 tap (5x5) window and overshoot the local range by up to 15%.\nEach model scales the strength (Natural x0.85, B50-E1 x2.0, Crisp x1.075).",
+      "source_hash": "0aaacd8a18819100113f5521b40f77da9b388dcd5331405a0cf929cbb758cb8e",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 8055,
+          "callee": "ShowTooltip",
+          "arg": 0
+        }
+      ],
+      "obsolete": false,
+      "previous_sources": []
     }
   }
 }
