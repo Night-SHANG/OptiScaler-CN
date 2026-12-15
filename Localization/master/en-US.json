@@ -210,14 +210,6 @@
       "text": "FG Create List",
       "source_hash": "4ed954b95de561f6dfeb65fbb337eaaf0c4740468353e711fdc8873544d9cca7"
     },
-    "ui.auto.8b4b1c423274": {
-      "text": "FG Make Depth Copies",
-      "source_hash": "3d8eb009559a94ac70cb956c1a03b19334066a9450abfda13a2e082746cf35fb"
-    },
-    "ui.auto.1faba50558b4": {
-      "text": "FG Make MV Copies",
-      "source_hash": "fde94fe432be76c47bcc41d4c989050fbd067ceb1f167c829f694c5431878582"
-    },
     "ui.auto.b028cd3332f7": {
       "text": "FG Only Generated",
       "source_hash": "eebd18fa02276e0f97ac3efd172c66d101034ebad69682dc3daa98a53d290e9a"
@@ -310,10 +302,6 @@
       "text": "Late Streamline hook detected",
       "source_hash": "24cda0a48626b6e92a1eaf12c0ffe382d4681049191c67a527f23f32f135509d"
     },
-    "ui.auto.370e518fc5e1": {
-      "text": "LatencyFlex mode",
-      "source_hash": "732fa42b820bf93e4cb72beb0dea957f4b40ab4faf49219c639ab4533aeee9cd"
-    },
     "ui.auto.decd7ca80010": {
       "text": "Latest",
       "source_hash": "8730d3c2022abf1f9665e4ca1da43e4d068843482053675af19176b0f6f51a3e"
@@ -325,14 +313,6 @@
     "ui.auto.83b41287824c": {
       "text": "Latest Transformer model\nMust use if DoF guide is needed",
       "source_hash": "2c816fbd0d792379ce58cc1604bfe0ba09a88b39bb7ab115dc861f3107d66de0"
-    },
-    "ui.auto.04c5628a4639": {
-      "text": "Make a copy of depth to use with OptiFG\nFor preventing corruptions that might happen",
-      "source_hash": "3dfbe895808dd03d78c1c398e641555acf298187307249d3ecbc413a1e41ef23"
-    },
-    "ui.auto.e88f2b9c586e": {
-      "text": "Make a copy of motion vectors to use with OptiFG\nFor preventing corruptions that might happen",
-      "source_hash": "b92670cfadf596b336fe1bf4db68b0292e633966b375bd16dab587ad5d321d4c"
     },
     "ui.auto.473ba8dd3b5a": {
       "text": "Mipmap Bias",
@@ -1438,10 +1418,6 @@
       "text": "Missing amd_fidelityfx_framegeneration_dx12.dll",
       "source_hash": "2c6a30735b363ab888ae3ee8363606733d4326ba4f0905ee7ea806d033dd3468"
     },
-    "ui.auto.e11932193766": {
-      "text": "Missing amd_fidelityfx_framegeneration_dx12.dll\nor missing dlss-enabler-headless.dll",
-      "source_hash": "56bded79d9224e0df4d2b794023ddf84bbbad0a024d7f7694859cc27d702f0d9"
-    },
     "ui.auto.b9b0e321ad63": {
       "text": "FG Input",
       "source_hash": "1f8fcbb08e87cc68a36740ac72fc501d70ef52c50313739147a898ed1fb2113d"
@@ -1762,14 +1738,6 @@
       "text": "FFX using the DLSSG swapchain",
       "source_hash": "efcff643047bb0ff79253758e8ae96aab4efc17b502219329163c9519e200817"
     },
-    "ui.auto.4dba07b1ea15": {
-      "text": "Frame Generation (Enabler + FFX)",
-      "source_hash": "fd854cafe904d5aab58a0490c3f203a5fd226cff69acd4b72ba185b80639662f"
-    },
-    "ui.auto.81de85768e5a": {
-      "text": "FFX for middle fake frames, and Enabler for the rest\n\n2x - FFX\n3x - Enabler\n4x - FFX + Enabler\n5x - Enabler\n6x - FFX + Enabler",
-      "source_hash": "dcc5939cfa33b55f61eaacb81b25c04ff44b4730551387b1056e14b99930e9ff"
-    },
     "ui.auto.3d7352fdd6af": {
       "text": "DE Ver: %d.%d.%d.%d   GB Ver: %d.%d",
       "source_hash": "837a91843344f870f66e7054a06d14e59b4e21edabc670fdd5b30de11f1a5d4f"
@@ -2001,10 +1969,6 @@
     "ui.auto.190b5dfc58d0": {
       "text": "UeLowLatency",
       "source_hash": "2f40f08f06a789c2a6fe49944925981260dee401be341cb2db560f77c52f3bf7"
-    },
-    "ui.auto.f7aada4ef92b": {
-      "text": "LatencyFlex",
-      "source_hash": "ef58db2c5501e29d53c08687f09f44beeb10e064ae9787b3df5389703b7944ea"
     },
     "ui.auto.e135eb9de129": {
       "text": "AntiLag Vk",
@@ -3938,10 +3902,6 @@
       "text": "dxvk/vkd3d-proton present the game's frames through a Vulkan swapchain.\n\nVulkan: overrides that swapchain's present mode.\nDXGI: changes the game's DXGI present, as on native D3D.",
       "source_hash": "8efb2d12d5e09b52a71e542465a9edb14d3502c06dc33388acb4bdb20db3acef"
     },
-    "ui.auto.de71d0f7559b": {
-      "text": "Overrides the Vulkan swapchain's present mode, the swapchain is recreated to apply it.\n\nImmediate: no V-Sync, tears.\nMailbox: no tearing, newest frame replaces the queued one.\nFIFO: V-Sync.\nFIFO Relaxed: V-Sync, tears when below the refresh rate.\nFIFO Latest Ready: V-Sync, shows the newest ready frame at each refresh.\n\nMailbox and FIFO Latest Ready can drop generated frames above the refresh rate.\nOnly modes the display supports are listed.",
-      "source_hash": "4b2e3cd26b41f5b57c6f2252f7534a678f919f1bc0db534ca9d8cb00bc217c90"
-    },
     "ui.auto.fcb56a6ddf80": {
       "text": "B50-E1",
       "source_hash": "566675925e07be2ed0abfd1f317f61bab03ac0e0f82d5b792aeec4f0c27e981d"
@@ -3949,6 +3909,14 @@
     "ui.auto.c6d11f6f02a6": {
       "text": "Natural D10 (default): Natural sharpening.\nB50-E1: Natural, blended with a model taught by DLSS M, fewer dark outlines.\nWeaker on XeSS / DLSS, reaches twice the usual strength at the top of the slider.\nCrisp D10 p50: Stronger.\nDx11 runs them in fp32, Dx12 / Vulkan in half precision written for packed math.\nAll use a 25 tap (5x5) window and overshoot the local range by up to 15%.\nEach model scales the strength (Natural x0.85, B50-E1 x2.0, Crisp x1.075).",
       "source_hash": "0aaacd8a18819100113f5521b40f77da9b388dcd5331405a0cf929cbb758cb8e"
+    },
+    "ui.auto.2a8d145b8fa8": {
+      "text": "LatencyFleX 1",
+      "source_hash": "775b62eb655f866cd7617dbda9c0d4328b16379bbcb3a30db3ddefad30078f29"
+    },
+    "ui.auto.f1ab08939b32": {
+      "text": "LatencyFleX 1 mode",
+      "source_hash": "b396560cd6468cd601d999b4ebc82d42f7ffa2f0cc5c4efaeb573ba0f468be27"
     }
   }
 }

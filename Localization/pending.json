@@ -2,14 +2,24 @@
   "locale": "zh-CN",
   "scan": {
     "added": [
-      "ui.auto.fcb56a6ddf80",
-      "ui.auto.c6d11f6f02a6"
+      "ui.auto.2a8d145b8fa8",
+      "ui.auto.f1ab08939b32"
     ],
-    "changed": [],
+    "changed": [
+      "ui.auto.2a8d145b8fa8",
+      "ui.auto.f1ab08939b32"
+    ],
     "removed": [
-      "ui.auto.3f6b997ceaa3",
-      "ui.auto.32bfc6e5eeaa",
-      "ui.auto.887c392619fb"
+      "ui.auto.8b4b1c423274",
+      "ui.auto.1faba50558b4",
+      "ui.auto.370e518fc5e1",
+      "ui.auto.04c5628a4639",
+      "ui.auto.e88f2b9c586e",
+      "ui.auto.e11932193766",
+      "ui.auto.4dba07b1ea15",
+      "ui.auto.81de85768e5a",
+      "ui.auto.f7aada4ef92b",
+      "ui.auto.de71d0f7559b"
     ]
   },
   "missing": [
@@ -1724,11 +1734,6 @@
       "source_hash": "8efb2d12d5e09b52a71e542465a9edb14d3502c06dc33388acb4bdb20db3acef"
     },
     {
-      "key": "ui.auto.de71d0f7559b",
-      "source": "Overrides the Vulkan swapchain's present mode, the swapchain is recreated to apply it.\n\nImmediate: no V-Sync, tears.\nMailbox: no tearing, newest frame replaces the queued one.\nFIFO: V-Sync.\nFIFO Relaxed: V-Sync, tears when below the refresh rate.\nFIFO Latest Ready: V-Sync, shows the newest ready frame at each refresh.\n\nMailbox and FIFO Latest Ready can drop generated frames above the refresh rate.\nOnly modes the display supports are listed.",
-      "source_hash": "4b2e3cd26b41f5b57c6f2252f7534a678f919f1bc0db534ca9d8cb00bc217c90"
-    },
-    {
       "key": "ui.auto.fcb56a6ddf80",
       "source": "B50-E1",
       "source_hash": "566675925e07be2ed0abfd1f317f61bab03ac0e0f82d5b792aeec4f0c27e981d"
@@ -1737,6 +1742,16 @@
       "key": "ui.auto.c6d11f6f02a6",
       "source": "Natural D10 (default): Natural sharpening.\nB50-E1: Natural, blended with a model taught by DLSS M, fewer dark outlines.\nWeaker on XeSS / DLSS, reaches twice the usual strength at the top of the slider.\nCrisp D10 p50: Stronger.\nDx11 runs them in fp32, Dx12 / Vulkan in half precision written for packed math.\nAll use a 25 tap (5x5) window and overshoot the local range by up to 15%.\nEach model scales the strength (Natural x0.85, B50-E1 x2.0, Crisp x1.075).",
       "source_hash": "0aaacd8a18819100113f5521b40f77da9b388dcd5331405a0cf929cbb758cb8e"
+    },
+    {
+      "key": "ui.auto.2a8d145b8fa8",
+      "source": "LatencyFleX 1",
+      "source_hash": "775b62eb655f866cd7617dbda9c0d4328b16379bbcb3a30db3ddefad30078f29"
+    },
+    {
+      "key": "ui.auto.f1ab08939b32",
+      "source": "LatencyFleX 1 mode",
+      "source_hash": "b396560cd6468cd601d999b4ebc82d42f7ffa2f0cc5c4efaeb573ba0f468be27"
     }
   ],
   "changed": []
