@@ -136,6 +136,8 @@ def patch_dynamic_helpers(path: Path):
         # code. Resolve them where they are actually shown, not when stored.
         'ImGui::Text(tip);': 'ImGui::TextUnformatted(tip);',
         'ShowTooltip(name);': 'ShowTooltip(OptiScalerCN::Loc::TL(name).c_str());',
+        'provider.empty() ? "Default" : provider.c_str()':
+            'provider.empty() ? OptiScalerCN::Loc::T("' + key_for_source('Default') + '", "Default") : provider.c_str()',
         'ShowTooltip(fsr3DebugViewTooltip);':
             'ShowTooltip(OptiScalerCN::Loc::TL(fsr3DebugViewTooltip).c_str());',
         'opt.tooltip + "\\n\\n" + disabledReason':

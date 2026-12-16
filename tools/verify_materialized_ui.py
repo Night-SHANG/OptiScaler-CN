@@ -49,6 +49,7 @@ def verify(source: Path, channel: str):
             'OptiScalerCN::Loc::TL(cameraScan.reason).c_str()',
             'OptiScalerCN::Loc::TL(ueCamera.reason).c_str()',
             'OptiScalerCN::Loc::TL(optionLabel(selected)).c_str()',
+            'provider.empty() ? OptiScalerCN::Loc::T("ui.auto.808d7dca8a74", "Default") : provider.c_str()',
             'OptiScalerCN::Loc::TL(VulkanHooks::PresentModeName(state.vkGamePresentMode))',
             'strcmp(tabs[i].label, requestedMenuTab)',
         ]:
@@ -62,6 +63,8 @@ def verify(source: Path, channel: str):
             start = menu.index('static const '+name)
             end = menu.index('};',start)
             assert 'OptiScalerCN' not in menu[start:end], name
+        option_preview = re.search(r'std::string GetMenuOptionLabel\(.*?\n}', menu, re.S)
+        assert option_preview and '", "Unknown")' in option_preview[0], 'fallback preview should be localized'
     elif channel == 'stable':
         for text in ('Custom Accent Colour', 'FG Input', 'Frame Generation', 'Active Quirks'):
             assert text in active, f'uncatalogued stable probe: {text!r}'

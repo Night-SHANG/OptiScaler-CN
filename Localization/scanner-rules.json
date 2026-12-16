@@ -464,6 +464,7 @@
         "QuirksTabLabel(State&",
         "static const char* ApiName(API api)",
         "static std::string NvngxFgName(const State& state)",
+        "std::string GetMenuOptionLabel(",
         "auto nvngxTooltip ="
       ]
     }

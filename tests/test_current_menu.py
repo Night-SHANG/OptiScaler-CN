@@ -137,3 +137,29 @@ pair("Ratio override", ratioOverride, ratioOverride == "Off");
         self.assertEqual(generated.count('", "Auto")'),2)
         self.assertEqual(generated.count('", "Off")'),1)
         self.assertIn('ratioOverride == "Off"', generated)
+
+    def test_fsr_fg_provider_default_is_localized_in_both_preview_and_list(self):
+        _, generated = self.transform('''
+const auto provider = config->FSRFGProvider.value_or("");
+if (ImGui::BeginCombo("FSR FG Provider", provider.empty() ? "Default" : provider.c_str()))
+    ImGui::Selectable("Default", provider.empty());
+if (provider == "Default") config->FSRFGProvider.reset();
+''')
+        translated = 'OptiScalerCN::Loc::T("' + key_for_source('Default') + '", "Default")'
+        self.assertIn('provider.empty() ? ' + translated + ' : provider.c_str()', generated)
+        self.assertIn('ImGui::Selectable(' + translated + ', provider.empty())', generated)
+        self.assertIn('provider == "Default"', generated)
+        self.assertIn('config->FSRFGProvider.value_or("")', generated)
+
+    def test_invalid_low_latency_status_label_has_localized_fallback(self):
+        found, generated = self.transform('''
+template <typename T> std::string GetMenuOptionLabel(T targetValue) {
+    if (targetValue) return "Auto";
+    return "Unknown";
+}
+std::string InternalStatus() { return "Unknown"; }
+''')
+        self.assertEqual(found, {"Auto", "Unknown"})
+        translated = 'OptiScalerCN::Loc::T("' + key_for_source('Unknown') + '", "Unknown")'
+        self.assertIn('return ' + translated + ';', generated)
+        self.assertIn('std::string InternalStatus() { return "Unknown"; }', generated)

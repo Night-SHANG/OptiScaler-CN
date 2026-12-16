@@ -27,3 +27,11 @@
 4. Windows x64 按官方解决方案分别构建，并直接校验 ZIP 的 SHA-256、默认语言、x64 PE 标识和 DLL 中所有有效词条的键与译文。进入游戏后还需用 Insert 菜单检查各选项、悬停提示、切换语言、FPS 叠加层、设置保存与恢复。未实测的第三方插件、外部动态字符串及真机显示不能从扫描百分比推断。
 
 这里的“缺译 0”表示已扫描的有效词条均有匹配译文，不是每款游戏、每张显卡上的所有界面都已经过人工实测。
+
+## 发布后复查
+
+已从 [Windows 构建](https://github.com/Night-SHANG/OptiScaler-CN/actions/runs/49773101168) 下载并核对两个安装包。公开发布页的 ZIP 摘要与校验过的文件一致。
+
+- [正式版 v0.9.5 汉化修订版 2](https://github.com/Night-SHANG/OptiScaler-CN/releases/tag/cn-v0.9.5-90d9568d-r2)：复查 18 个下拉框的预览及同类显示路径，未发现新的漏译。
+- [开发预发布 master dc0e2a1f](https://github.com/Night-SHANG/OptiScaler-CN/releases/tag/cn-master-dc0e2a1f-20261216)：复查 21 个下拉框的预览及同类显示路径，发现两处已有译文但未调用：FSR FG 提供程序未选择时显示 Default，低延迟状态遇到未知值时显示 Unknown。维护分支补齐显示调用和回归用例；已发布的两个 ZIP 未被替换。
+- 原版安装脚本、产品与技术标识，以及外部插件自带文字不在内置菜单翻译范围内。未进行真实游戏/GPU 菜单测试。
