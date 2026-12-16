@@ -1,26 +1,9 @@
 {
   "locale": "zh-CN",
   "scan": {
-    "added": [
-      "ui.auto.2a8d145b8fa8",
-      "ui.auto.f1ab08939b32"
-    ],
-    "changed": [
-      "ui.auto.2a8d145b8fa8",
-      "ui.auto.f1ab08939b32"
-    ],
-    "removed": [
-      "ui.auto.8b4b1c423274",
-      "ui.auto.1faba50558b4",
-      "ui.auto.370e518fc5e1",
-      "ui.auto.04c5628a4639",
-      "ui.auto.e88f2b9c586e",
-      "ui.auto.e11932193766",
-      "ui.auto.4dba07b1ea15",
-      "ui.auto.81de85768e5a",
-      "ui.auto.f7aada4ef92b",
-      "ui.auto.de71d0f7559b"
-    ]
+    "added": [],
+    "changed": [],
+    "removed": []
   },
   "missing": [
     {
