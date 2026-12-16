@@ -3,6 +3,7 @@ from __future__ import annotations
 import argparse, re, shutil, subprocess, sys
 from pathlib import Path
 from loclib import *
+from generate_cpp import c_bytes
 
 INCLUDE_LINE = '#include "localization/Localization.h"\n'
 
@@ -88,12 +89,90 @@ def patch_font_and_init(path: Path):
     write_source_text(path, text, source_encoding)
 
 
+def patch_overlay_font(path: Path):
+    """The newer FPS overlay owns a second font; reuse the validated CJK path."""
+    text, encoding = read_source_text(path)
+    if 'static void UpdateOverlayFont()' not in text:
+        return  # Older stable source has no independent FPS font.
+    marker = '// CN FPS overlay: preserve the validated menu-font fallback.'
+    if marker in text:
+        return
+    start = text.index('static void UpdateOverlayFont()')
+    brace = text.index('{', start)
+    end = find_matching(text, brace, '{', '}')
+    anchor = 'fontConfig.GlyphExtraAdvanceX = letterSpacing;'
+    where = text.find(anchor, brace, end)
+    if end < 0 or where < 0:
+        raise RuntimeError('integration conflict: FPS overlay font anchor changed')
+    insertion = '''
+
+    // CN FPS overlay: preserve the validated menu-font fallback.
+    if (OptiScalerCN::Loc::IsChineseActive())
+    {
+        const auto requestedFont = wanted.empty() ? std::filesystem::path {} : OverlayFontPath(wanted);
+        const auto cnFont = OptiScalerCN::Loc::ResolveChineseFont(requestedFont);
+        if (!cnFont.empty())
+        {
+            const auto cnFontUtf8 = OptiScalerCN::Loc::PathUtf8(cnFont);
+            gOverlayFont = io.Fonts->AddFontFromFileTTF(cnFontUtf8.c_str(), fontSize, &fontConfig,
+                                                       OptiScalerCN::Loc::BuildGlyphRanges(io.Fonts));
+        }
+        // If no separate font is available, gOverlayFont stays null and the
+        // overlay uses the menu's already-validated font instead of Latin Hack.
+        return;
+    }'''
+    point = where + len(anchor)
+    text = text[:point] + insertion + text[point:]
+    write_source_text(path, text, encoding)
+
+
 def patch_dynamic_helpers(path: Path):
     text, source_encoding = read_source_text(path)
     # Central translation for labels/tooltips stored in MenuOption vectors and
     # for the rotating splash string container. These are not direct literal
     # arguments, so the literal scanner cannot rewrite their call sites itself.
     replacements={
+        # These data can also be read by plugins, the logger, or configuration
+        # code. Resolve them where they are actually shown, not when stored.
+        'ImGui::Text(tip);': 'ImGui::TextUnformatted(tip);',
+        'ShowTooltip(name);': 'ShowTooltip(OptiScalerCN::Loc::TL(name).c_str());',
+        'provider.empty() ? "Default" : provider.c_str()':
+            'provider.empty() ? OptiScalerCN::Loc::T("' + key_for_source('Default') + '", "Default") : provider.c_str()',
+        'ShowTooltip(fsr3DebugViewTooltip);':
+            'ShowTooltip(OptiScalerCN::Loc::TL(fsr3DebugViewTooltip).c_str());',
+        'opt.tooltip + "\\n\\n" + disabledReason':
+            'OptiScalerCN::Loc::TL(opt.tooltip) + "\\n\\n" + disabledReason',
+        ', ratioOverride, ratioOverride == "Off"':
+            ', OptiScalerCN::Loc::TL(ratioOverride), ratioOverride == "Off"',
+        'optionLabel(selected).c_str(), reason,':
+            'OptiScalerCN::Loc::TL(optionLabel(selected)).c_str(), OptiScalerCN::Loc::TL(reason).c_str(),',
+        'optionLabel(current).c_str());': 'OptiScalerCN::Loc::TL(optionLabel(current)).c_str());',
+        ', quirk.c_str());': ', OptiScalerCN::Loc::TL(quirk).c_str());',
+        'quirks += quirks.empty() ? quirk : ", " + quirk;':
+            'quirks += (quirks.empty() ? "" : ", ") + OptiScalerCN::Loc::TL(quirk);',
+        'ImGui::Selectable(entry.name, forced.has_value()':
+            'ImGui::Selectable(OptiScalerCN::Loc::TL(entry.name).c_str(), forced.has_value()',
+        ', VulkanHooks::PresentModeName(state.vkGamePresentMode));':
+            ', OptiScalerCN::Loc::TL(VulkanHooks::PresentModeName(state.vkGamePresentMode)).c_str());',
+        ', cameraScan.reason.c_str());': ', OptiScalerCN::Loc::TL(cameraScan.reason).c_str());',
+        ', ueCamera.reason.c_str());': ', OptiScalerCN::Loc::TL(ueCamera.reason).c_str());',
+        '"Incompatible: %s"), reason);': '"Incompatible: %s"), OptiScalerCN::Loc::TL(reason).c_str());',
+        # Global arrays initialize before font validation; resolve at draw time.
+        'ImGui::Checkbox(overlayRowNames[row], &rowOn)':
+            'ImGui::Checkbox(OptiScalerCN::Loc::TL(overlayRowNames[row]).c_str(), &rowOn)',
+        'ShowTooltip(overlayRowTips[row])':
+            'ShowTooltip(OptiScalerCN::Loc::TL(overlayRowTips[row]).c_str())',
+        'ImGui::Button(name.c_str())': 'ImGui::Button((OptiScalerCN::Loc::TL(name) + "###" + name).c_str())',
+        # These tables contain persistence keys and settings code: translate only
+        # display uses, not initializers. Keep original widget IDs with ###.
+        'ImGui::Button(presets[i].name,':
+            'ImGui::Button((OptiScalerCN::Loc::TL(presets[i].name) + "###" + presets[i].name).c_str(),',
+        'ShowTooltip(presets[i].tip)': 'ShowTooltip(OptiScalerCN::Loc::TL(presets[i].tip).c_str())',
+        'ImGui::TextDisabled("%s", box.tab)': 'ImGui::TextDisabled("%s", OptiScalerCN::Loc::TL(box.tab).c_str())',
+        'ImGui::Checkbox(box.name, &on)':
+            'ImGui::Checkbox((OptiScalerCN::Loc::TL(box.name) + "###" + box.name).c_str(), &on)',
+        'tabs[i].displayLabel != nullptr ? tabs[i].displayLabel(ctx) : tabs[i].label);':
+            'OptiScalerCN::Loc::TL(tabs[i].displayLabel != nullptr ? tabs[i].displayLabel(ctx) : tabs[i].label).c_str());',
         'preview = opt.label;':'preview = OptiScalerCN::Loc::TL(opt.label);',
         'ImGui::Selectable(opt.label.c_str(), isSelected)':'ImGui::Selectable(OptiScalerCN::Loc::TL(opt.label).c_str(), isSelected)',
         'ImGui::SetTooltip("%s", opt.tooltip.c_str())':'ImGui::SetTooltip("%s", OptiScalerCN::Loc::TL(opt.tooltip).c_str())',
@@ -107,6 +186,17 @@ def patch_dynamic_helpers(path: Path):
         if a in text and b not in text:
             text=text.replace(a,b)
 
+    # Newer versions render the built-in sidebar by hand. Plugin titles come
+    # from external code and must pass through verbatim. Never bind c_str()
+    # from a temporary translation to a pointer used on the following line.
+    if 'const char* label = pluginTab' in text:
+        pattern = r'(drawList->AddText\([^;]+?ImGui::GetColorU32\(ImGuiCol_Text\),\s*)label(\);)'
+        text = re.sub(pattern,r'\1pluginTab ? label : OptiScalerCN::Loc::TL(label).c_str()\2',text)
+        if 'pluginTab ? label : OptiScalerCN::Loc::TL(label).c_str()' not in text:
+            raise RuntimeError('integration conflict: sidebar draw call changed')
+    # The present-mode preview can be a pointer into a static Vulkan table.
+    text = re.sub(r'(ImGui::BeginCombo\([^\n]*"Present Mode"\)?,\s*)preview(\))',
+                  r'\1OptiScalerCN::Loc::TL(preview).c_str()\2',text)
     # The Mipmap Bias utility keeps quality names in a local C string array.
     # Translate both the preview and the Selectable rows without changing the
     # upstream data model.
@@ -117,6 +207,21 @@ def patch_dynamic_helpers(path: Path):
                           'ImGui::BeginCombo("Upscaler Quality", selectedQ.c_str())',1)
         # If the first argument was already instrumented, patch the second argument instead.
         text=re.sub(r'(ImGui::BeginCombo\(OptiScalerCN::Loc::T\([^\n]+?\),\s*)selectedQ(\))',r'\1selectedQ.c_str()\2',text,count=1)
+    # The literal pass may have wrapped "%s" already. Match the dynamic
+    # argument rather than requiring an untranslated formatting argument.
+    for raw, localized in {
+        ', box.tab);': ', OptiScalerCN::Loc::TL(box.tab).c_str());',
+        ', opt.tooltip.c_str())': ', OptiScalerCN::Loc::TL(opt.tooltip).c_str())',
+        ', flag.description.c_str())': ', OptiScalerCN::Loc::TL(flag.description).c_str())',
+    }.items():
+        text = text.replace(raw, localized)
+    # Catalog-only arrays must not silently lose their draw-time adapter.
+    for array, use in {
+        'overlayRowNames': 'OptiScalerCN::Loc::TL(overlayRowNames[row]).c_str()',
+        'overlayRowTips': 'OptiScalerCN::Loc::TL(overlayRowTips[row]).c_str()',
+    }.items():
+        if re.search(r'const\s+char\s*\*\s*' + array + r'\s*\[', text) and use not in text:
+            raise RuntimeError('integration conflict: missing draw-time adapter for ' + array)
     write_source_text(path, text, source_encoding)
 
 def instrument_file(path: Path, rel: str, rules: dict, source_to_key: dict):
@@ -128,7 +233,11 @@ def instrument_file(path: Path, rel: str, rules: dict, source_to_key: dict):
         key=source_to_key.get(c.source)
         if not key: continue
         if 'OptiScalerCN::Loc::T(' in c.original_expr or 'OptiScalerCN::Loc::F(' in c.original_expr: continue
-        if c.callee == 'nested:std::format':
+        if c.callee == 'MessageBoxW':
+            # SysUtils.h provides UTF-8 -> UTF-16. These two temporaries live
+            # until the synchronous dialog call returns; do not store them.
+            repl=f'string_to_wstring(OptiScalerCN::Loc::T("{key}", "{c_bytes(c.source)}")).c_str()'
+        elif c.callee == 'nested:std::format':
             expr=c.original_expr
             p=expr.find('(')
             q=find_matching(expr,p) if p >= 0 else -1
@@ -146,10 +255,18 @@ def instrument_file(path: Path, rel: str, rules: dict, source_to_key: dict):
         changes.append((c.start,c.end,repl))
     if not changes: return 0
     for a,b,repl in reversed(changes): text=text[:a]+repl+text[b:]
+    if rel == 'OptiScaler/framegen/nvngx/Nvngx_FG.cpp':
+        # RollBack logs the original reason separately; only localize its toast.
+        text = text.replace('failed->Name(), reason, to->Name()).c_str()',
+                            'failed->Name(), OptiScalerCN::Loc::TL(reason), to->Name()).c_str()')
     if INCLUDE_LINE.strip() not in text:
         pch='#include "pch.h"\n'
         if pch in text: text=text.replace(pch,pch+INCLUDE_LINE,1)
-        else: text=INCLUDE_LINE+text
+        else:
+            # camera_scan_core.cpp is built without the Windows PCH and uses
+            # std::min/std::max. Keep the Windows SDK macros out of this TU.
+            prefix = '#ifndef NOMINMAX\n#define NOMINMAX\n#endif\n' if rel.endswith('/camera_scan_core.cpp') else ''
+            text=prefix+INCLUDE_LINE+text
     write_source_text(path, text, source_encoding)
     return len(changes)
 
@@ -177,6 +294,7 @@ def main():
     menu=args.source/'OptiScaler'/'menu'/'menu_common.cpp'
     if not menu.exists(): raise RuntimeError('integration conflict: OptiScaler/menu/menu_common.cpp missing')
     patch_font_and_init(menu)
+    patch_overlay_font(menu)
     patch_dynamic_helpers(menu)
     print(f'instrumented {total} literal UI arguments')
 

@@ -3,6 +3,7 @@
     "OptiScaler/**/*.cpp",
     "OptiScaler/**/*.h"
   ],
+  "display_only_headers": ["OptiScaler/include/imgui/ImGuiNotify.hpp"],
   "exclude_globs": [
     "OptiScaler/localization/**",
     "**/external/**",
@@ -161,7 +162,10 @@
     "std::vector<MenuOption",
     "std::vector<MenuOption<",
     "const char* q[]",
-    "std::vector<FlagDefinition>"
+    "std::vector<FlagDefinition>",
+    "inputOptions =",
+    "outputOptions =",
+    "nvngxOptions ="
   ],
   "exclude_exact": [
     "",
@@ -199,12 +203,147 @@
   ],
   "scoped_calls": [
     {
+      "glob": "OptiScaler/proxies/Streamline_Proxy.h",
+      "calls": {"MessageBoxW": [1, 2]}
+    },
+    {
       "glob": "OptiScaler/menu/*.cpp",
       "calls": {
         "StrFmt": [
           0
         ]
       }
+    },
+    {
+      "glob": "OptiScaler/menu/menu_common.cpp",
+      "calls": {
+        "L": [
+          0,
+          1
+        ],
+        ".Label": [
+          0
+        ],
+        "drawTiming": [
+          1
+        ],
+        "ConfigCheckbox": [
+          0,
+          2
+        ],
+        "SectionTitle": [
+          0
+        ],
+        "optionCheckbox": [
+          0,
+          2
+        ],
+        "scaleSlider": [
+          0
+        ],
+        "colorEdit": [
+          0
+        ],
+        "pair": [
+          0,
+          1
+        ],
+        "flag": [
+          0
+        ],
+        "StatusFlag": [
+          0
+        ],
+        "addBarrier": [
+          0
+        ],
+        "nvngxCombo": [
+          0
+        ],
+        "SliderUInt": [
+          0
+        ],
+        "AddResourceBarrier": [
+          0
+        ],
+        "AddDLSSRenderPreset": [
+          0
+        ],
+        "AddDLSSDRenderPreset": [
+          0
+        ],
+        "row": [
+          0
+        ],
+        "Keybind": [
+          0
+        ],
+        "RenderRatioOverrideSlider": [
+          0
+        ],
+        "RenderFGModeSlider": [1, 4],
+        "RenderRRUpscalerCombo": [2],
+        "nvngxTooltip": [0],
+        "disable": [2],
+        "ImGui::CalcTextSize": [
+          0
+        ]
+      },
+      "display_expressions": {
+        "ImGui::Button": [0],
+        "ImGui::TextColored": [1],
+        "ImGui::SliderFloat": [4],
+        "ImGui::SliderInt": [4],
+        "ShowTooltip": [0],
+        "pair": [1]
+      },
+      "ui_initializers": [
+        "settingsCodeStatus", "autoTooltip", "saveLabel", "closeLabel", "selectedName",
+        "selectedFont", "preview", "tip", "tag", "disabledReason", "currentMethod",
+        "spoofingText", "autoText", "fgText", "selectedAF"
+      ]
+    },
+    {
+      "glob": "OptiScaler/menu/menu_common.cpp",
+      "ui_initializers": ["fsr3DebugViewTooltip", "ratioOverride", "reason"],
+      "rewrite_initializers": false
+    },
+    {
+      "glob": "OptiScaler/dllmain.cpp",
+      "calls": {"detectedQuirks.push_back": [0]},
+      "catalog_only_calls": ["detectedQuirks.push_back"]
+    },
+    {
+      "glob": "OptiScaler/framegen/nvngx/Nvngx_FG.cpp",
+      "calls": {"RollBack": [2]},
+      "catalog_only_calls": ["RollBack"]
+    },
+    {
+      "glob": "OptiScaler/framegen/flipmeter/FlipMeterSwapChain.cpp",
+      "calls": {"std::unexpected": [0]}
+    },
+    {
+      "glob": "OptiScaler/low_latency/input/ue_camera.cpp",
+      "display_expressions": {"Disable": [0]},
+      "ui_initializers": ["status.reason"]
+    },
+    {
+      "glob": "OptiScaler/low_latency/input/camera_scan.cpp",
+      "calls": {"SetState": [1]},
+      "catalog_only_calls": ["SetState"],
+      "ui_initializers": ["status.reason", "offReason"],
+      "rewrite_initializers": false
+    },
+    {
+      "glob": "OptiScaler/low_latency/input/camera_scan_core.cpp",
+      "display_expressions": {"Failure": [0], "Lost": [0]},
+      "ui_initializers": ["status.detail"]
+    },
+    {
+      "glob": "OptiScaler/hooks/Streamline_Hooks.cpp",
+      "ui_initializers": [
+        "toastMsg"
+      ]
     }
   ],
   "vararg_literal_calls": {
@@ -229,9 +368,109 @@
     "OptiScaler/menu/*.cpp"
   ],
   "conditional_literal_calls": [
-    "ScopedCollapsingHeader"
+    "ScopedCollapsingHeader",
+    ".setContent"
   ],
   "c_string_array_exclude_regex": [
     "^[A-Z][A-Z0-9]+(?:_[A-Z0-9]+)+$"
+  ],
+  "c_string_array_exclude_names": [
+    "overlayRowKeys"
+  ],
+  "display_initializers": [
+    {
+      "glob": "OptiScaler/menu/menu_common.cpp",
+      "type": "std::pair<const char*, ImVec4>",
+      "array": true,
+      "fields": [0],
+      "rewrite": false
+    },
+    {
+      "glob": "OptiScaler/hooks/Vulkan_Hooks.h",
+      "type": "PresentModeEntry",
+      "array": true,
+      "fields": [1],
+      "rewrite": false
+    },
+    {
+      "glob": "OptiScaler/menu/menu_common.cpp",
+      "type": "OverlayPreset",
+      "array": true,
+      "fields": [
+        0,
+        1
+      ],
+      "rewrite": false
+    },
+    {
+      "glob": "OptiScaler/menu/menu_common.cpp",
+      "type": "Tab",
+      "array": true,
+      "fields": [
+        1
+      ],
+      "rewrite": false
+    },
+    {
+      "glob": "OptiScaler/menu/menu_common.cpp",
+      "type": "MenuBox",
+      "array": true,
+      "fields": [
+        1,
+        2
+      ],
+      "rewrite": false
+    },
+    {
+      "glob": "OptiScaler/menu/menu_common.cpp",
+      "type": "ScopedCard",
+      "array": false,
+      "fields": [
+        0
+      ],
+      "rewrite": true
+    }
+  ],
+  "scan_imgui_toasts": true,
+  "catalog_only_calls": [
+    "Keybind"
+  ],
+  "display_return_scopes": [
+    {
+      "glob": "OptiScaler/include/imgui/ImGuiNotify.hpp",
+      "anchors": ["const char* getDefaultTitle()"]
+    },
+    {
+      "glob": "OptiScaler/low_latency/input/input_common.cpp",
+      "anchors": ["InputCommon::output_unavailable(", "InputCommon::incompatibility("],
+      "rewrite": false
+    },
+    {
+      "glob": "OptiScaler/low_latency/input/camera_scan.cpp",
+      "anchors": ["std::string GateReason("],
+      "rewrite": false
+    },
+    {
+      "glob": "OptiScaler/low_latency/input/camera_scan_core.cpp",
+      "anchors": ["std::string NotEarly("]
+    },
+    {
+      "glob": "OptiScaler/menu/menu_common.cpp",
+      "anchors": [
+        "auto modeName =",
+        "auto stepName =",
+        "auto formatFg =",
+        "KeyNameFromVirtualKeyCode(USHORT",
+        "QuirksTabLabel(State&",
+        "static const char* ApiName(API api)",
+        "static std::string NvngxFgName(const State& state)",
+        "std::string GetMenuOptionLabel(",
+        "auto nvngxTooltip ="
+      ]
+    }
+  ],
+  "c_string_array_catalog_only_names": [
+    "overlayRowNames",
+    "overlayRowTips"
   ]
 }

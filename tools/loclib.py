@@ -2,6 +2,7 @@
 from __future__ import annotations
 import ast, fnmatch, hashlib, json, re
 from dataclasses import dataclass
+from functools import lru_cache
 from pathlib import Path
 from typing import Iterable
 
@@ -114,6 +115,11 @@ def extract_string_expression(expr: str) -> str | None:
     if not parts or expr[pos:].strip(): return None
     return ''.join(parts)
 
+def _digit_separator(text: str, i: int) -> bool:
+    # C++ 1'000 must not turn the rest of a file into a character literal.
+    return i > 0 and i+1 < len(text) and text[i-1].isdigit() and text[i+1].isdigit()
+
+@lru_cache(maxsize=8)
 def mask_cpp(text: str) -> str:
     out=list(text); i=0; n=len(text); state='code'
     while i<n:
@@ -121,7 +127,7 @@ def mask_cpp(text: str) -> str:
             if text.startswith('//',i): out[i]=out[i+1]=' '; i+=2; state='line'; continue
             if text.startswith('/*',i): out[i]=out[i+1]=' '; i+=2; state='block'; continue
             if text[i]=='"': out[i]=' '; i+=1; state='str'; continue
-            if text[i]=="'": out[i]=' '; i+=1; state='char'; continue
+            if text[i]=="'" and not _digit_separator(text,i): out[i]=' '; i+=1; state='char'; continue
             i+=1
         elif state=='line':
             if text[i]=='\n': state='code'
@@ -149,7 +155,7 @@ def find_matching(text: str, start: int, open_c='(', close_c=')') -> int:
             if text.startswith('//',i): i+=2; state='line'; continue
             if text.startswith('/*',i): i+=2; state='block'; continue
             if c=='"': i+=1; state='str'; continue
-            if c=="'": i+=1; state='char'; continue
+            if c=="'" and not _digit_separator(text,i): i+=1; state='char'; continue
             if c==open_c: depth+=1
             elif c==close_c:
                 depth-=1
@@ -177,7 +183,7 @@ def split_args(text: str, start: int, end: int):
             if text.startswith('//',i): i+=2; state='line'; continue
             if text.startswith('/*',i): i+=2; state='block'; continue
             if c=='"': i+=1; state='str'; continue
-            if c=="'": i+=1; state='char'; continue
+            if c=="'" and not _digit_separator(text,i): i+=1; state='char'; continue
             if c in depths: depths[c]+=1
             elif c in pairs and depths[pairs[c]]>0: depths[pairs[c]]-=1
             elif c==',' and all(v==0 for v in depths.values()):
@@ -224,13 +230,27 @@ def should_exclude(source: str, rules: dict) -> bool:
 
 
 def _string_literals_in_region(text: str, start: int, end: int):
+    """Keep adjacent C++ literals together: separate runtime calls cannot concatenate."""
+    pending = None
+    for left, right, source, expr in _individual_string_literals_in_region(text, start, end):
+        if pending is not None and not mask_cpp(text[pending[1]:left]).strip():
+            pending = (pending[0], right, pending[2] + source, text[pending[0]:right])
+        else:
+            if pending is not None:
+                yield pending
+            pending = (left, right, source, expr)
+    if pending is not None:
+        yield pending
+
+
+def _individual_string_literals_in_region(text: str, start: int, end: int):
     """Yield string literals in a C++ region, excluding comments/chars."""
     i=start; state='code'
     while i < end:
         if state=='code':
             if text.startswith('//', i): i += 2; state='line'; continue
             if text.startswith('/*', i): i += 2; state='block'; continue
-            if text[i]=="'": i += 1; state='char'; continue
+            if text[i]=="'" and not _digit_separator(text,i): i += 1; state='char'; continue
             prefix_start=i; quote=-1
             if text.startswith('u8\"', i): quote=i+2
             elif i+1<end and text[i] in 'uUL' and text[i+1]=='\"': quote=i+1
@@ -288,13 +308,19 @@ def find_member_assignment_candidates(text: str, rel: str, rules: dict) -> list[
     """Catalog direct assignments to known user-visible string members such as MenuOption.label."""
     masked=mask_cpp(text); out=[]
     for member in rules.get('member_assignments',[]):
-        pattern=re.compile(r'\.'+re.escape(member)+r'\s*=')
+        pattern=re.compile(r'\.'+re.escape(member)+r'\s*=(?!=)')
         for m in pattern.finditer(masked):
             eq=masked.find('=',m.start(),m.end()+1)
             if eq < 0: continue
             semi=masked.find(';',eq+1)
             if semi < 0: continue
             expr=text[eq+1:semi]
+            if '?' in masked[eq+1:semi]:
+                for left,right,source,token in _string_literals_in_region(text,eq+1,semi):
+                    if should_exclude(source,rules): continue
+                    out.append(Candidate(rel,f'assignment:.{member}',0,source,left,right,
+                                         text.count('\n',0,left)+1,token,True))
+                continue
             source=extract_string_expression(expr.strip())
             if source is None or should_exclude(source,rules): continue
             left=eq+1+(len(expr)-len(expr.lstrip()))
@@ -342,8 +368,8 @@ def find_nested_ui_call_candidates(text: str, rel: str, rules: dict) -> list[Can
             outer_calls.update(scoped.get('calls',{}))
     nested_rules=rules.get('nested_ui_calls',{})
     for outer,indexes in outer_calls.items():
-        if outer.startswith('.'): continue
-        pattern=re.compile(r'(?<![\w:])'+re.escape(outer)+r'\s*\(')
+        if outer not in masked: continue
+        pattern=re.compile(('' if outer.startswith('.') else r'(?<![\w:])') + re.escape(outer)+r'\s*\(')
         for m in pattern.finditer(masked):
             p=masked.find('(',m.start(),m.end()+2)
             if p < 0: continue
@@ -385,8 +411,11 @@ def find_scoped_c_string_array_candidates(text: str, rel: str, rules: dict) -> l
     if not any(fnmatch.fnmatch(rel, glob) for glob in rules.get('c_string_array_globs', [])):
         return []
     masked=mask_cpp(text); out=[]
-    pattern=re.compile(r'(?:(?:static|constexpr)\s+)*const\s+char\s*\*\s*(?:const\s+)?[A-Za-z_]\w*\s*\[\s*\]\s*=')
+    pattern=re.compile(r'(?:(?:static|constexpr)\s+)*const\s+char\s*\*\s*(?:const\s+)?(?P<name>[A-Za-z_]\w*)\s*\[\s*\]\s*=')
     for m in pattern.finditer(masked):
+        # Persistence keys are data contracts, not display labels.
+        if m.group('name') in rules.get('c_string_array_exclude_names', []):
+            continue
         brace=masked.find('{',m.end())
         semi=masked.find(';',m.end())
         if brace < 0 or (semi >= 0 and brace > semi): continue
@@ -398,7 +427,8 @@ def find_scoped_c_string_array_candidates(text: str, rel: str, rules: dict) -> l
             if any(re.fullmatch(rx, visible) for rx in rules.get('c_string_array_exclude_regex', [])):
                 continue
             out.append(Candidate(rel,'c-string-array',0,source,left,right,
-                                 text.count('\n',0,left)+1,expr,True))
+                                 text.count('\n',0,left)+1,expr,
+                                 m.group('name') not in rules.get('c_string_array_catalog_only_names', [])))
     return out
 
 
@@ -410,7 +440,7 @@ def find_conditional_arg_literal_candidates(text: str, rel: str, rules: dict) ->
     """
     masked=mask_cpp(text); out=[]
     for name in rules.get('conditional_literal_calls', []):
-        pattern=re.compile(r'(?<![\w:])'+re.escape(name)+r'\s*\(')
+        pattern=re.compile(('' if name.startswith('.') else r'(?<![\w:])')+re.escape(name)+r'\s*\(')
         for m in pattern.finditer(masked):
             p=masked.find('(',m.start(),m.end()+2)
             if p < 0: continue
@@ -428,10 +458,161 @@ def find_conditional_arg_literal_candidates(text: str, rel: str, rules: dict) ->
                                          text.count('\n',0,left)+1,expr,True))
     return out
 
+def find_display_initializer_candidates(text: str, rel: str, rules: dict) -> list[Candidate]:
+    """Read only configured display fields, retaining raw keys/settings in tables."""
+    masked = mask_cpp(text)
+    out = []
+    for spec in rules.get('display_initializers', []):
+        if not fnmatch.fnmatch(rel, spec['glob']):
+            continue
+        typename = re.escape(spec['type'])
+        if spec.get('array'):
+            pattern = re.compile(r'\b' + typename + r'\s+\w+\s*\[\s*\]\s*=\s*\{')
+        else:
+            pattern = re.compile(r'\b' + typename + r'\s+\w+\s*\{')
+        for match in pattern.finditer(masked):
+            outer = masked.rfind('{', match.start(), match.end())
+            end = find_matching(text, outer, '{', '}')
+            if end < 0:
+                continue
+            regions = [(outer + 1, end)]
+            if spec.get('array'):
+                regions = []
+                for a, b in split_args(text, outer + 1, end):
+                    brace = masked.find('{', a, b)
+                    if brace < 0:
+                        continue
+                    close = find_matching(text, brace, '{', '}')
+                    if close >= 0 and close <= b:
+                        regions.append((brace + 1, close))
+            for a, b in regions:
+                fields = split_args(text, a, b)
+                for index in spec['fields']:
+                    if index >= len(fields):
+                        continue
+                    left, right = fields[index]
+                    expr = text[left:right]
+                    source = extract_string_expression(expr.strip())
+                    if source is None or should_exclude(source, rules):
+                        continue
+                    left += len(expr) - len(expr.lstrip())
+                    right -= len(expr) - len(expr.rstrip())
+                    out.append(Candidate(rel, 'display-initializer:' + spec['type'], index,
+                                         source, left, right, text.count('\n', 0, left) + 1,
+                                         text[left:right], spec.get('rewrite', False)))
+    return out
+
+
+def find_toast_candidates(text: str, rel: str, rules: dict) -> list[Candidate]:
+    """ImGuiToast's third aggregate field is display content, not a log/API value."""
+    if not rules.get('scan_imgui_toasts', False):
+        return []
+    masked=mask_cpp(text); out=[]
+    pattern=re.compile(r'\b(?:ImGui::InsertNotification\s*\(\s*|ImGuiToast\s+\w+\s*(?:\(\s*)?)\{')
+    for match in pattern.finditer(masked):
+        brace=match.end()-1
+        end=find_matching(text,brace,'{','}')
+        if end < 0: continue
+        args=split_args(text,brace+1,end)
+        if len(args)<3: continue
+        a,b=args[2]
+        # std::format requires its entire call to become Loc::F; wrapping only
+        # its literal in Loc::T would break compile-time format validation.
+        fmt=re.search(r'\bstd::format\s*\(',masked[a:b])
+        if fmt:
+            start=a+fmt.start(); p=masked.find('(',start)
+            q=find_matching(text,p)
+            if q < 0 or q>b: continue
+            fargs=split_args(text,p+1,q)
+            if not fargs: continue
+            fa,fb=fargs[0]; source=extract_string_expression(text[fa:fb].strip())
+            if source is None or should_exclude(source,rules): continue
+            out.append(Candidate(rel,'nested:std::format',0,source,start,q+1,
+                                 text.count('\n',0,start)+1,text[start:q+1],True))
+        else:
+            source=extract_string_expression(text[a:b].strip())
+            if source is None or should_exclude(source,rules): continue
+            left=a+len(text[a:b])-len(text[a:b].lstrip())
+            right=b-len(text[a:b])+len(text[a:b].rstrip())
+            out.append(Candidate(rel,'ImGuiToast:content',2,source,left,right,
+                                 text.count('\n',0,left)+1,text[left:right],True))
+    return out
+
+
+def find_scoped_initializer_candidates(text: str, rel: str, rules: dict) -> list[Candidate]:
+    """Only explicitly named UI variables; never collect arbitrary core strings."""
+    masked=mask_cpp(text); out=[]
+    for scoped in rules.get('scoped_calls', []):
+        if not fnmatch.fnmatch(rel, scoped.get('glob', '')):
+            continue
+        for name in scoped.get('ui_initializers', []):
+            pattern=re.compile(r'(?<![\w.])'+re.escape(name)+r'\s*\+?=(?!=)([^;]*);')
+            for match in pattern.finditer(masked):
+                if match.group(1).count('(') != match.group(1).count(')'):
+                    # e.g. if (auto reason = foo()) { ... } is not an initializer statement
+                    continue
+                out.extend(_display_expression(text, masked, rel, *match.span(1),
+                            'ui-initializer:'+name, rules, scoped.get('rewrite_initializers',True)))
+    return out
+
+
+def _display_expression(text, masked, rel, a, b, callee, rules, rewrite):
+    """A localized std::format must replace the call, not its constexpr argument."""
+    formatted=[]
+    for m in re.finditer(r'\bstd::format\s*\(',masked[a:b]):
+        start=a+m.start(); opening=a+m.end()-1
+        end=find_matching(text,opening)
+        if end < 0 or end >= b or any(l<=start<r for l,r in formatted):
+            continue
+        formatted.append((start,end+1))
+        first=split_args(text,opening+1,end)[0]
+        source=extract_string_expression(text[slice(*first)].strip())
+        if source is not None and not should_exclude(source,rules):
+            yield Candidate(rel,'nested:std::format',0,source,start,end+1,
+                            text.count('\n',0,start)+1,text[start:end+1],rewrite)
+    for left,right,source,expr in _string_literals_in_region(text,a,b):
+        if any(l<=left<r for l,r in formatted) or should_exclude(source,rules): continue
+        yield Candidate(rel,callee,0,source,left,right,text.count('\n',0,left)+1,expr,rewrite)
+
+
+def find_display_return_candidates(text: str, rel: str, rules: dict) -> list[Candidate]:
+    """Scan return values of explicitly audited display-only helpers, not general code."""
+    masked = mask_cpp(text)
+    out = []
+    for spec in rules.get('display_return_scopes', []):
+        if not fnmatch.fnmatch(rel, spec['glob']):
+            continue
+        for anchor in spec['anchors']:
+            pos = 0
+            while True:
+                start = masked.find(anchor, pos)
+                if start < 0:
+                    break
+                brace = masked.find('{', start + len(anchor))
+                semi = masked.find(';', start + len(anchor))
+                pos = start + len(anchor)
+                if brace < 0 or (semi >= 0 and semi < brace):
+                    continue
+                end = find_matching(text, brace, '{', '}')
+                if end < 0:
+                    continue
+                pos = end + 1
+                for m in re.finditer(r'\breturn\b([^;]+);', masked[brace+1:end]):
+                    a, b = (brace+1+m.start(1), brace+1+m.end(1))
+                    out.extend(_display_expression(text,masked,rel,a,b,'display-return',rules,spec.get('rewrite',True)))
+    return out
+
+
 def find_candidates(text: str, rel: str, rules: dict) -> list[Candidate]:
+    # Narrow exception for user-visible title fallbacks. No other ImGui code
+    # or log strings from a vendor header should enter the catalog.
+    if rel in rules.get('display_only_headers', []):
+        return find_display_return_candidates(text, rel, rules)
     masked=mask_cpp(text)
     results=[]
     calls=dict(rules['calls'])
+    expression_calls={}
+    catalog_only=set(rules.get('catalog_only_calls', []))
     # Additional calls can be enabled only for narrow source scopes. This is
     # useful for formatting helpers such as StrFmt that are UI-facing inside
     # menu code but also used for internal diagnostics elsewhere.
@@ -439,9 +620,27 @@ def find_candidates(text: str, rel: str, rules: dict) -> list[Candidate]:
         if fnmatch.fnmatch(rel, scoped.get('glob', '')):
             for callee, indexes in scoped.get('calls', {}).items():
                 calls[callee] = indexes
+            expression_calls.update(scoped.get('display_expressions',{}))
+            catalog_only.update(scoped.get('catalog_only_calls',[]))
+    for name,indexes in expression_calls.items():
+        if name not in masked: continue
+        pattern=re.compile(('' if name.startswith('.') else r'(?<![\w:])')+re.escape(name)+r'\s*\(')
+        for m in pattern.finditer(masked):
+            p=m.end()-1; q=find_matching(text,p)
+            if q<0: continue
+            args=split_args(text,p+1,q)
+            for idx in indexes:
+                if idx >= len(args): continue
+                a,b=args[idx]
+                for c in _display_expression(text,masked,rel,a,b,name+':expression',rules,name not in catalog_only):
+                    # Slider precision specifiers are not captions.
+                    if name.startswith('ImGui::Slider') and not re.search('[a-zA-Z]{3}', c.source): continue
+                    c.arg_index=idx
+                    results.append(c)
     # Longest first avoids matching Text inside TextColored.
     names=sorted(calls, key=len, reverse=True)
     for name in names:
+        if name not in masked: continue
         # Method pseudo-name begins with dot.
         if name.startswith('.'):
             pattern=re.compile(re.escape(name)+r'\s*\(')
@@ -461,7 +660,11 @@ def find_candidates(text: str, rel: str, rules: dict) -> list[Candidate]:
                 # Preserve leading/trailing whitespace boundaries for rewrite.
                 left=a + (len(expr)-len(expr.lstrip()))
                 right=b - (len(expr)-len(expr.rstrip()))
-                results.append(Candidate(rel,name,idx,src,left,right,text.count('\n',0,left)+1,text[left:right]))
+                results.append(Candidate(rel,name,idx,src,left,right,text.count('\n',0,left)+1,text[left:right], name not in catalog_only))
+    results.extend(find_scoped_initializer_candidates(text, rel, rules))
+    results.extend(find_display_return_candidates(text, rel, rules))
+    results.extend(find_toast_candidates(text, rel, rules))
+    results.extend(find_display_initializer_candidates(text, rel, rules))
     results.extend(find_container_candidates(text, rel, rules))
     results.extend(find_member_assignment_candidates(text, rel, rules))
     results.extend(find_vararg_literal_candidates(text, rel, rules))
@@ -474,10 +677,24 @@ def find_candidates(text: str, rel: str, rules: dict) -> list[Candidate]:
         k=(c.start,c.end)
         if k not in uniq or c.rewrite:
             uniq[k]=c
-    return sorted(uniq.values(), key=lambda c:c.start)
+    # A nested formatter owns its complete range, including its format literal.
+    # Never apply two edits at overlapping byte offsets.
+    selected=[]
+    for c in sorted(uniq.values(), key=lambda c:(c.start,-c.end)):
+        if selected and c.start < selected[-1].end:
+            if c.end <= selected[-1].end and selected[-1].callee == 'nested:std::format':
+                continue
+            raise ValueError(f'overlapping localization spans at {rel}:{c.line}')
+        selected.append(c)
+    return selected
 
 def iter_source_files(source_root: Path, rules: dict) -> Iterable[Path]:
     seen=set()
+    for rel in rules.get('display_only_headers', []):
+        path=source_root/rel
+        if path.is_file() and path not in seen:
+            seen.add(path)
+            yield path
     for pat in rules.get('include_globs',[]):
         for p in source_root.glob(pat):
             if not p.is_file(): continue
@@ -488,7 +705,8 @@ def iter_source_files(source_root: Path, rules: dict) -> Iterable[Path]:
 
 def printf_tokens(s: str):
     # Preserve %% and positional/width modifiers sufficiently for validation.
-    return re.findall(r'%(?:\d+\$)?[-+#0 \'I]*(?:\d+|\*)?(?:\.\d+|\.\*)?(?:hh|h|ll|l|j|z|t|L)?[diuoxXfFeEgGaAcspn%]', s)
+    # Plain prose such as "100% is" is not a signed integer conversion.
+    return re.findall(r'(?!(?<=\d)%\s+[A-Za-z]{2})%(?:\d+\$)?[-+#0 \'I]*(?:\d+|\*)?(?:\.\d+|\.\*)?(?:hh|h|ll|l|j|z|t|L)?[diuoxXfFeEgGaAcspn%]', s)
 
 def format_tokens(s: str):
     # std::format/fmt supports automatic fields (`{}` / `{:.2f}`), indexed

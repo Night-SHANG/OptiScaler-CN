@@ -81,9 +81,11 @@ jobs:
           TRANSLATION_MODEL: ${{ secrets.TRANSLATION_MODEL }}
         run: python tools/translate_missing.py --channel all
 
-      - name: Validate both localization channels
+      # Persist pending strings even if the translation service is unavailable.
+      # Build, PR and release workflows separately enforce --strict.
+      - name: Validate both localization channels (structural)
         if: steps.upstream.outputs.branch_changed == 'true' || steps.upstream.outputs.stable_release_changed == 'true' || github.event_name == 'workflow_dispatch' || steps.catalog_state.outputs.bootstrap_needed == 'true'
-        run: python tools/check_localization.py --channel all --strict
+        run: python tools/check_localization.py --channel all
 
       - name: Verify master source integration anchors
         if: steps.upstream.outputs.branch_changed == 'true' || steps.upstream.outputs.stable_release_changed == 'true' || github.event_name == 'workflow_dispatch' || steps.catalog_state.outputs.bootstrap_needed == 'true'
