@@ -5521,6 +5521,22 @@
     "ui.auto.d03d686cbe21": {
       "text": "FIFO Latest Ready",
       "source_hash": "60ec450aef1bb0f4d79e633224f620d30b229408130f5c0bc076271ed3d39ea2"
+    },
+    "ui.auto.42a8f651d79f": {
+      "text": "Success",
+      "source_hash": "c88a0b907419a70c27ab7c1f8e5fb54441a4d9c3567e4c928fa7b2091194aecf"
+    },
+    "ui.auto.4b631f698425": {
+      "text": "Info",
+      "source_hash": "170322a32f3c35b2c61576a5553d352d7b3c8ae7086dab78f15fc891a28c067c"
+    },
+    "ui.auto.b20fed2f65c6": {
+      "text": "You've tried to use real DLSSG, but it's not supported\nOpti will try to use a replacement, restart the game",
+      "source_hash": "4ade2f2ee520a01e99cc67098087ca7b0e636a8405948c3962718a62e9d0d7b9"
+    },
+    "ui.auto.b48d425b663d": {
+      "text": "No DLSSG Support",
+      "source_hash": "6966bae1f25aa6c65938b8b3812bd609857eb9a578df9c064c4d69b573f77a9d"
     }
   }
 }

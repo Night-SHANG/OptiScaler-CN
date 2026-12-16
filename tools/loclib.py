@@ -604,6 +604,10 @@ def find_display_return_candidates(text: str, rel: str, rules: dict) -> list[Can
 
 
 def find_candidates(text: str, rel: str, rules: dict) -> list[Candidate]:
+    # Narrow exception for user-visible title fallbacks. No other ImGui code
+    # or log strings from a vendor header should enter the catalog.
+    if rel in rules.get('display_only_headers', []):
+        return find_display_return_candidates(text, rel, rules)
     masked=mask_cpp(text)
     results=[]
     calls=dict(rules['calls'])
@@ -686,6 +690,11 @@ def find_candidates(text: str, rel: str, rules: dict) -> list[Candidate]:
 
 def iter_source_files(source_root: Path, rules: dict) -> Iterable[Path]:
     seen=set()
+    for rel in rules.get('display_only_headers', []):
+        path=source_root/rel
+        if path.is_file() and path not in seen:
+            seen.add(path)
+            yield path
     for pat in rules.get('include_globs',[]):
         for p in source_root.glob(pat):
             if not p.is_file(): continue

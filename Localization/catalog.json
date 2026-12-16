@@ -10963,6 +10963,12 @@
       "source_hash": "e981ddae45d8f4ca53f1ccbe613ad254a041dacf65a06026099a6302d332113b",
       "occurrences": [
         {
+          "file": "OptiScaler/include/imgui/ImGuiNotify.hpp",
+          "line": 244,
+          "callee": "display-return",
+          "arg": 0
+        },
+        {
           "file": "OptiScaler/menu/menu_common.cpp",
           "line": 8863,
           "callee": "c-string-array",
@@ -10976,6 +10982,12 @@
       "source": "Error",
       "source_hash": "54a0e8c17ebb21a11f8a25b8042786ef7efe52441e6cc87e92c67e0c4c0c6e78",
       "occurrences": [
+        {
+          "file": "OptiScaler/include/imgui/ImGuiNotify.hpp",
+          "line": 246,
+          "callee": "display-return",
+          "arg": 0
+        },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
           "line": 8863,
@@ -23390,6 +23402,62 @@
           "line": 51,
           "callee": "display-initializer:PresentModeEntry",
           "arg": 1
+        }
+      ],
+      "obsolete": false,
+      "previous_sources": []
+    },
+    "ui.auto.42a8f651d79f": {
+      "source": "Success",
+      "source_hash": "c88a0b907419a70c27ab7c1f8e5fb54441a4d9c3567e4c928fa7b2091194aecf",
+      "occurrences": [
+        {
+          "file": "OptiScaler/include/imgui/ImGuiNotify.hpp",
+          "line": 242,
+          "callee": "display-return",
+          "arg": 0
+        }
+      ],
+      "obsolete": false,
+      "previous_sources": []
+    },
+    "ui.auto.4b631f698425": {
+      "source": "Info",
+      "source_hash": "170322a32f3c35b2c61576a5553d352d7b3c8ae7086dab78f15fc891a28c067c",
+      "occurrences": [
+        {
+          "file": "OptiScaler/include/imgui/ImGuiNotify.hpp",
+          "line": 248,
+          "callee": "display-return",
+          "arg": 0
+        }
+      ],
+      "obsolete": false,
+      "previous_sources": []
+    },
+    "ui.auto.b20fed2f65c6": {
+      "source": "You've tried to use real DLSSG, but it's not supported\nOpti will try to use a replacement, restart the game",
+      "source_hash": "4ade2f2ee520a01e99cc67098087ca7b0e636a8405948c3962718a62e9d0d7b9",
+      "occurrences": [
+        {
+          "file": "OptiScaler/proxies/Streamline_Proxy.h",
+          "line": 468,
+          "callee": "MessageBoxW",
+          "arg": 1
+        }
+      ],
+      "obsolete": false,
+      "previous_sources": []
+    },
+    "ui.auto.b48d425b663d": {
+      "source": "No DLSSG Support",
+      "source_hash": "6966bae1f25aa6c65938b8b3812bd609857eb9a578df9c064c4d69b573f77a9d",
+      "occurrences": [
+        {
+          "file": "OptiScaler/proxies/Streamline_Proxy.h",
+          "line": 470,
+          "callee": "MessageBoxW",
+          "arg": 2
         }
       ],
       "obsolete": false,

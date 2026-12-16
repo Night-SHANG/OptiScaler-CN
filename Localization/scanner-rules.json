@@ -3,6 +3,7 @@
     "OptiScaler/**/*.cpp",
     "OptiScaler/**/*.h"
   ],
+  "display_only_headers": ["OptiScaler/include/imgui/ImGuiNotify.hpp"],
   "exclude_globs": [
     "OptiScaler/localization/**",
     "**/external/**",
@@ -201,6 +202,10 @@
     "^https?://.*$"
   ],
   "scoped_calls": [
+    {
+      "glob": "OptiScaler/proxies/Streamline_Proxy.h",
+      "calls": {"MessageBoxW": [1, 2]}
+    },
     {
       "glob": "OptiScaler/menu/*.cpp",
       "calls": {
@@ -431,6 +436,10 @@
     "Keybind"
   ],
   "display_return_scopes": [
+    {
+      "glob": "OptiScaler/include/imgui/ImGuiNotify.hpp",
+      "anchors": ["const char* getDefaultTitle()"]
+    },
     {
       "glob": "OptiScaler/low_latency/input/input_common.cpp",
       "anchors": ["InputCommon::output_unavailable(", "InputCommon::incompatibility("],

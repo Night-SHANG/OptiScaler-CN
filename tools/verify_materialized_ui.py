@@ -7,7 +7,7 @@ import argparse
 import json
 import re
 from pathlib import Path
-from loclib import LOC
+from loclib import LOC, load_json, read_source_text
 
 MASTER_PROBES = [
     'Reprojection##mode', 'Hide Averages', 'Only the current values, without the averages of FPS, frame time and upscaler time',
@@ -23,11 +23,15 @@ MASTER_PROBES = [
 ]
 
 def verify(source: Path, channel: str):
-    catalog = json.loads((LOC/channel/'catalog.json').read_text())['entries']
+    catalog = load_json(LOC/channel/'catalog.json')['entries']
     active = {e['source']: (k,e) for k,e in catalog.items() if not e.get('obsolete')}
-    zh = json.loads((LOC/'zh-CN.json').read_text())['entries']
-    menu = (source/'OptiScaler/menu/menu_common.cpp').read_text()
+    zh = load_json(LOC/'zh-CN.json')['entries']
+    menu, _ = read_source_text(source/'OptiScaler/menu/menu_common.cpp')
     if channel == 'master':
+        native, _ = read_source_text(source/'OptiScaler/proxies/Streamline_Proxy.h')
+        assert native.count('string_to_wstring(OptiScalerCN::Loc::T(') >= 2
+        toast, _ = read_source_text(source/'OptiScaler/include/imgui/ImGuiNotify.hpp')
+        assert toast.count('return OptiScalerCN::Loc::T(') == 4
         for text in MASTER_PROBES:
             assert text in active, f'uncatalogued probe: {text!r}'
             key, entry = active[text]
@@ -66,7 +70,7 @@ def verify(source: Path, channel: str):
         assert marker in menu, marker
     assert 'std::format(OptiScalerCN::Loc::T' not in menu
     assert re.search(r'auto selectedAF\s*=[^;]+OptiScalerCN::Loc::T\("[^"]+", "Auto"\)',menu)
-    generated = (source/'OptiScaler/localization/generated/Strings.generated.h').read_text()
+    generated = (source/'OptiScaler/localization/generated/Strings.generated.h').read_text(encoding='ascii')
     for key,entry in catalog.items():
         if not entry.get('obsolete'):
             assert f'"{key}"' in generated, key

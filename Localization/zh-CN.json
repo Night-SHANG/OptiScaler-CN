@@ -10697,6 +10697,30 @@
       "state": "machine_translated",
       "source_hash": "235024dbc74a8114a01bdf76778093b703dabebdcbc971eec91f9aaccc484aa7",
       "note": "2026-12 UI audit; untranslated technical identifiers retained."
+    },
+    "ui.auto.b20fed2f65c6": {
+      "text": "当前环境不支持原生 DLSSG。\nOptiScaler 将尝试使用替代方案。请重启游戏。",
+      "state": "machine_translated",
+      "source_hash": "4ade2f2ee520a01e99cc67098087ca7b0e636a8405948c3962718a62e9d0d7b9",
+      "note": "Windows dialog and default notification titles."
+    },
+    "ui.auto.b48d425b663d": {
+      "text": "不支持原生 DLSSG",
+      "state": "machine_translated",
+      "source_hash": "6966bae1f25aa6c65938b8b3812bd609857eb9a578df9c064c4d69b573f77a9d",
+      "note": "Windows dialog and default notification titles."
+    },
+    "ui.auto.42a8f651d79f": {
+      "text": "成功",
+      "state": "machine_translated",
+      "source_hash": "c88a0b907419a70c27ab7c1f8e5fb54441a4d9c3567e4c928fa7b2091194aecf",
+      "note": "Windows dialog and default notification titles."
+    },
+    "ui.auto.4b631f698425": {
+      "text": "提示",
+      "state": "machine_translated",
+      "source_hash": "170322a32f3c35b2c61576a5553d352d7b3c8ae7086dab78f15fc891a28c067c",
+      "note": "Windows dialog and default notification titles."
     }
   }
 }

@@ -90,6 +90,9 @@ jobs:
         shell: pwsh
         run: .\tools\package.ps1 -SourceRoot "$env:GITHUB_WORKSPACE\_upstream" -OutputDir "$env:GITHUB_WORKSPACE\dist" -UpstreamRef "${{ steps.ref.outputs.ref }}"
 
+      - name: Validate packaged x64 DLL and embedded translations
+        run: python tools/verify_package.py --dist dist --channel ${{ matrix.channel }}
+
       - name: Upload package and scan report
         uses: actions/upload-artifact@v7.0.0
         with:

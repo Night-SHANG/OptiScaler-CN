@@ -7,7 +7,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT/'tools'))
-from loclib import find_candidates, key_for_source, printf_tokens
+from loclib import find_candidates, key_for_source, printf_tokens, iter_source_files
 from localize_source import instrument_file, patch_dynamic_helpers
 
 
@@ -88,6 +88,42 @@ pair("Ratio override", ratioOverride, ratioOverride == "Off");
     def test_nonformat_percent_in_tooltip(self):
         self.assertEqual(printf_tokens("Close to 100% is what you want"), [])
         self.assertEqual(printf_tokens("Progress: %.1f%% (x %d)"), ["%.1f","%%","%d"])
+
+    def test_native_dialog_preserves_wide_string_api_and_only_translates_caption_and_body(self):
+        source = r'''MessageBoxW(NULL,
+                           L"No support\n" "Please restart", L"No DLSSG Support", MB_ICONWARNING | MB_OK);
+LOG_WARN(L"Keep diagnostics in English");'''
+        found, output = self.transform(source, 'OptiScaler/proxies/Streamline_Proxy.h')
+        self.assertEqual(found, {"No support\nPlease restart", "No DLSSG Support"})
+        self.assertEqual(output.count('string_to_wstring(OptiScalerCN::Loc::T('), 2)
+        self.assertIn(r'"No support\nPlease restart")).c_str()', output)
+        self.assertIn('MB_ICONWARNING | MB_OK', output)
+        self.assertIn('LOG_WARN(L"Keep diagnostics in English");', output)
+
+    def test_only_the_four_fallback_titles_are_in_scope_in_imgui_notify(self):
+        header = 'OptiScaler/include/imgui/ImGuiNotify.hpp'
+        source = '''
+inline const char* getDefaultTitle() {
+    switch (type) {
+        case Ok: return "Success";
+        case Warn: return "Warning";
+        case Failure: return "Error";
+        case Note: return "Info";
+    }
+    return title;
+}
+void Demo() { ImGui::Text("Not an OptiScaler caption"); }
+'''
+        with tempfile.TemporaryDirectory() as temp:
+            p = Path(temp) / header
+            p.parent.mkdir(parents=True)
+            p.write_text(source)
+            (p.parent/'imgui_demo.cpp').write_text(source)
+            self.assertEqual(list(iter_source_files(Path(temp),self.rules)),[p])
+        found, output = self.transform(source, header)
+        self.assertEqual(found, {"Success","Warning","Error","Info"})
+        self.assertEqual(output.count("OptiScalerCN::Loc::T("),4)
+        self.assertIn('ImGui::Text("Not an OptiScaler caption")', output)
 
     def test_selected_anisotropy_and_status_value_are_localized_not_compared_ids(self):
         found, generated = self.transform('''

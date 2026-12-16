@@ -3,6 +3,7 @@ from __future__ import annotations
 import argparse, re, shutil, subprocess, sys
 from pathlib import Path
 from loclib import *
+from generate_cpp import c_bytes
 
 INCLUDE_LINE = '#include "localization/Localization.h"\n'
 
@@ -230,7 +231,11 @@ def instrument_file(path: Path, rel: str, rules: dict, source_to_key: dict):
         key=source_to_key.get(c.source)
         if not key: continue
         if 'OptiScalerCN::Loc::T(' in c.original_expr or 'OptiScalerCN::Loc::F(' in c.original_expr: continue
-        if c.callee == 'nested:std::format':
+        if c.callee == 'MessageBoxW':
+            # SysUtils.h provides UTF-8 -> UTF-16. These two temporaries live
+            # until the synchronous dialog call returns; do not store them.
+            repl=f'string_to_wstring(OptiScalerCN::Loc::T("{key}", "{c_bytes(c.source)}")).c_str()'
+        elif c.callee == 'nested:std::format':
             expr=c.original_expr
             p=expr.find('(')
             q=find_matching(expr,p) if p >= 0 else -1
