@@ -97,7 +97,11 @@ class DualLocalizationRepositoryContractTests(unittest.TestCase):
     def test_build_and_release_use_matching_channel(self):
         build=(ROOT/'.github/workflows/build.yml').read_text(encoding='utf-8')
         release=(ROOT/'.github/workflows/release.yml').read_text(encoding='utf-8')
-        self.assertIn('--channel master',build)
+        self.assertIn('["master","stable"]',build)
+        self.assertIn('Localization/$env:CHANNEL/meta.json',build)
+        self.assertIn('--channel ${{ matrix.channel }} --strict',build)
+        self.assertIn('verify_materialized_ui.py',build)
+        self.assertIn('OptiScaler-CN-${{ matrix.channel }}',build)
         self.assertIn('--channel stable',release)
 
 class ReleaseRefreshContractTests(unittest.TestCase):

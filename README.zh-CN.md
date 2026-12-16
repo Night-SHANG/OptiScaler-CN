@@ -57,7 +57,7 @@ FontPath=C:\Windows\Fonts\msyh.ttc
 1. 打开 `Settings → Actions → General`，确认允许 GitHub Actions 运行；仓库/组织策略不能禁止工作流所需的 `contents: write` 与 `actions: write` 权限。
 2. 在 `Actions` 页面先手动运行一次 `Localization Check`，再运行一次 `Build CN`。
 3. 确认两者正常后，手动运行一次 `Upstream Sync`。以后它会按计划每天检查上游。
-4. 如果希望自动翻译新增文字，在 `Settings → Secrets and variables → Actions` 增加 `TRANSLATION_API_URL`、`TRANSLATION_API_KEY`、`TRANSLATION_MODEL`。不配置也可以正常同步和构建，缺失中文会显示英文；API 临时失败时也会保留待翻译项并继续使用英文 fallback。
+4. 可选翻译服务未配置或暂时失败时，自动同步仍会保存待翻译项，供手动补译。构建、PR 和发布前会严格检查，发现缺译或过期译文就停止打包。
 
 首次启用或升级到双通道结构时，如果 `master/` 或 `stable/` 清单为空，`Upstream Sync` 会自动执行一次 bootstrap，即使官方当天没有新提交也会补齐两套 UI 清单。之后只处理新的上游变化。
 
@@ -67,7 +67,7 @@ FontPath=C:\Windows\Fonts\msyh.ttc
 
 这通常表示官方刚新增或修改了 UI，而对应中文仍处于待翻译/待审核状态。英文是设计好的安全 fallback，不代表菜单损坏。
 
-无翻译 API 时，新文本会进入 `Localization/master/pending.json` 或 `Localization/stable/pending.json`，构建仍可继续；配置翻译 API 后，只会处理两套清单中的新增、变化或缺失文本，不会覆盖 `reviewed` 人工翻译。
+若要自动翻译新增文字，可在 `Settings → Secrets and variables → Actions` 增加 `TRANSLATION_API_URL`、`TRANSLATION_API_KEY`、`TRANSLATION_MODEL`，已有 `reviewed` 译文不会被自动翻译覆盖。提交补译前请检查 `Localization/master/pending.json` 和 `Localization/stable/pending.json`，运行 `python tools/check_localization.py --channel all --strict`。严格检查只涵盖扫描到的文本；菜单改版后，还需检查控件实际显示路径。
 
 ## 手动同步/构建
 

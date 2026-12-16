@@ -48,7 +48,8 @@ def analyze(cat: dict, en: dict, zh: dict) -> dict:
 
 def main():
     ap=argparse.ArgumentParser()
-    ap.add_argument('--strict',action='store_true')
+    ap.add_argument('--strict',action='store_true',
+                    help='Fail for missing or stale active translations as well as structural errors')
     ap.add_argument('--channel',choices=(*CHANNELS,'all'),default='all')
     args=ap.parse_args()
     zh=load_json(LOC/'zh-CN.json',{})
@@ -60,6 +61,9 @@ def main():
         en=load_json(paths['en'],{'locale':'en-US','entries':{}})
         result=analyze(cat,en,zh); st=result['stats']
         print(f"[{channel}] total={st['total']} reviewed={st['reviewed']} machine={st['machine']} missing={st['missing']} stale={st['stale']} coverage={st['coverage']:.2f}%")
+        if args.strict and (st['missing'] or st['stale']):
+            print(f"ERROR [{channel}]: incomplete translations; run scan_ui.py and inspect Localization/{channel}/pending.json", file=sys.stderr)
+            failed=True
         for w in result['warnings'][:50]: print(f'WARN [{channel}]:',w)
         for e in result['errors']:
             print(f'ERROR [{channel}]: {e}',file=sys.stderr)

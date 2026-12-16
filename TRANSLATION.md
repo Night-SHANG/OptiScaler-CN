@@ -55,7 +55,7 @@ Keys are immutable and derived from the exact English source. Exact existing sou
 - `std::format` placeholders (`{0}`, `{name:...}`);
 - exact preservation of ImGui `##hidden-id` suffixes.
 
-A missing translation is not a build error: English fallback is required behavior. A structurally invalid translation is a build error.
+The inventory check records missing and stale entries so they can be translated, but a strict build, pull request or release check also fails on those entries. Structural errors fail both checks. English fallback remains available at runtime for missing glyphs or unrecognized text.
 
 ## Glossary
 
@@ -85,7 +85,7 @@ python tools/translate_missing.py
 
 The tool sends only current missing/changed source strings plus the glossary. It never sends the whole language pack for retranslation and never overwrites a `reviewed` translation. Secrets are read only from environment variables and are never written to the repository.
 
-Without these secrets, the command exits successfully, keeps entries in each channel's `pending.json`, and runtime falls back to English.
+Without these secrets, the translation command keeps entries in each channel's `pending.json`. Translate those entries before the strict build or release check.
 
 ## Reviewing a changed string
 

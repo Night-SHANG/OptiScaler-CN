@@ -27,8 +27,13 @@ permissions:
 jobs:
   build:
     runs-on: windows-2022
+    strategy:
+      fail-fast: false
+      matrix:
+        channel: ${{ fromJSON(github.event_name == 'pull_request' && '["master","stable"]' || '["master"]') }}
     env:
       FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
+      CHANNEL: ${{ matrix.channel }}
     steps:
       - uses: actions/checkout@v6
         with:
@@ -37,29 +42,40 @@ jobs:
       - name: Resolve upstream ref
         id: ref
         shell: pwsh
+        env:
+          REQUESTED_REF: ${{ inputs.upstream_ref }}
         run: |
           $cfg = Get-Content upstream.json -Raw | ConvertFrom-Json
-          $requested = "${{ inputs.upstream_ref }}"
-          if ($requested) { $ref = $requested }
+          if ($env:GITHUB_EVENT_NAME -eq 'pull_request') {
+            $meta = Get-Content "Localization/$env:CHANNEL/meta.json" -Raw | ConvertFrom-Json
+            $ref = $meta.upstream_commit
+            if ($ref -notmatch '^[0-9a-f]{40}$') { throw "Missing scanned commit for $env:CHANNEL" }
+          }
+          elseif ($env:REQUESTED_REF) { $ref = $env:REQUESTED_REF }
           elseif ($cfg.commit -and $cfg.commit -ne "auto") { $ref = $cfg.commit }
           else { $ref = $cfg.branch }
+          if ($ref -notmatch '^[a-zA-Z0-9][a-zA-Z0-9_./-]*$') { throw "Invalid upstream ref" }
           "ref=$ref" >> $env:GITHUB_OUTPUT
 
       - name: Materialize official upstream with submodules
         run: python tools/prepare_tree.py --worktree _upstream --ref "${{ steps.ref.outputs.ref }}"
 
       - name: Scan UI into ephemeral build catalog
-        run: python tools/scan_ui.py --source _upstream --channel master --upstream-ref "${{ steps.ref.outputs.ref }}" --update --report reports/master-localization-scan.md
+        run: python tools/scan_ui.py --source _upstream --channel ${{ matrix.channel }} --upstream-ref "${{ steps.ref.outputs.ref }}" --update --report reports/${{ matrix.channel }}-localization-scan.md
 
       - name: Validate localization
-        run: python tools/check_localization.py --channel master --strict
+        run: python tools/check_localization.py --channel ${{ matrix.channel }} --strict
 
       - name: Instrument localized build tree
         shell: pwsh
         run: |
           New-Item -ItemType Directory -Force -Path reports | Out-Null
-          python tools/localize_source.py --source _upstream --channel master 2>&1 | Tee-Object -FilePath reports\integration.log
+          python tools/localize_source.py --source _upstream --channel $env:CHANNEL 2>&1 | Tee-Object -FilePath reports\integration.log
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
+      - name: Check actual translated menu and unmodified settings IDs
+        if: github.event_name == 'pull_request'
+        run: python tools/verify_materialized_ui.py --source _upstream --channel ${{ matrix.channel }}
 
       - name: Setup MSBuild
         uses: microsoft/setup-msbuild@v2
@@ -77,18 +93,18 @@ jobs:
       - name: Upload package and scan report
         uses: actions/upload-artifact@v7.0.0
         with:
-          name: OptiScaler-CN
+          name: OptiScaler-CN-${{ matrix.channel }}
           path: |
             dist/*.zip
             dist/build-metadata.json
-            reports/master-localization-scan.md
+            reports/${{ matrix.channel }}-localization-scan.md
           if-no-files-found: error
 
       - name: Upload build diagnostics
         if: always()
         uses: actions/upload-artifact@v7.0.0
         with:
-          name: build-diagnostics
+          name: build-diagnostics-${{ matrix.channel }}
           path: reports/
           if-no-files-found: ignore
           retention-days: 30
