@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "channel": "master",
-  "upstream_commit": "dc0e2a1fd339e009c32719690fe2ace31d894938",
+  "upstream_commit": "ce7aba6e9f4404689314e3dffe866806b3f44e5d",
   "entries": {
     "ui.auto.d01f6c691e27": {
       "source": "%s is active, but not currently used by the game\nPlease enter the game",
@@ -5293,6 +5293,24 @@
       "source_hash": "f684c73cba75b2ba0b6833f62a8fa8af6b8a2d3711b775d52596105f4917e38d",
       "occurrences": [
         {
+          "file": "OptiScaler/plugins/PluginApi.cpp",
+          "line": 99,
+          "callee": "ImGui::TextWrapped",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/plugins/PluginApi.cpp",
+          "line": 263,
+          "callee": "ImGui::TextWrapped",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/plugins/PluginApi.cpp",
+          "line": 623,
+          "callee": "ImGui::TextColored",
+          "arg": 1
+        },
+        {
           "file": "OptiScaler/menu/menu_common.cpp",
           "line": 1800,
           "callee": "ImGui::SetTooltip",
@@ -5405,24 +5423,6 @@
           "line": 11445,
           "callee": "ImGui::TextWrapped",
           "arg": 0
-        },
-        {
-          "file": "OptiScaler/plugins/PluginApi.cpp",
-          "line": 99,
-          "callee": "ImGui::TextWrapped",
-          "arg": 0
-        },
-        {
-          "file": "OptiScaler/plugins/PluginApi.cpp",
-          "line": 263,
-          "callee": "ImGui::TextWrapped",
-          "arg": 0
-        },
-        {
-          "file": "OptiScaler/plugins/PluginApi.cpp",
-          "line": 623,
-          "callee": "ImGui::TextColored",
-          "arg": 1
         }
       ],
       "obsolete": false,
