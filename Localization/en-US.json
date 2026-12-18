@@ -318,10 +318,6 @@
       "text": "Mipmap Bias",
       "source_hash": "8b043590cd4bf35df9d07dc7087d872dd258bbca2011c07a9a49bb1a5321ee07"
     },
-    "ui.auto.816c52fd2bdd": {
-      "text": "No",
-      "source_hash": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d"
-    },
     "ui.auto.f45461efe4d4": {
       "text": "Open release page",
       "source_hash": "cd6c9851e91ad7b624b689182b8c8059166c1f9e49eada45a45f5c077233ade0"
@@ -509,10 +505,6 @@
     "ui.auto.bf32f391c628": {
       "text": "XeFG only supports HDR10",
       "source_hash": "342277a4776c85860090cc317a6af3bcfb336f7dc8daf9404907840071a5e779"
-    },
-    "ui.auto.5397e0583f14": {
-      "text": "Yes",
-      "source_hash": "85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e"
     },
     "ui.auto.a7aa54650b1c": {
       "text": "You shouldn't need to change it",
@@ -2318,10 +2310,6 @@
       "text": "Menu Theme and Color",
       "source_hash": "a590aa6ad9a26d9e3b5229c004b2896fd13498c3dc911441221e135a8f91c6c5"
     },
-    "ui.auto.54c33e70709f": {
-      "text": "Light Theme",
-      "source_hash": "ceab50a6f7f453f7e142d161f1dfbf5a8211913882c38a08950e433ee3462919"
-    },
     "ui.auto.071680a7dad5": {
       "text": "Custom BG Colour",
       "source_hash": "80807d56913e7c45096e4b950d3a2cb4576615d749fc2525abe4d65d265a0b8b"
@@ -2666,18 +2654,6 @@
       "text": "Boxes to show",
       "source_hash": "bbc6898a8cabec2eb8997f435d8fdac9ba28cbad22ce040349798ba8c3909fdb"
     },
-    "ui.auto.cd7216b44ce3": {
-      "text": "SR",
-      "source_hash": "4418ba61334db484dbac70718aa91d59d8e47334fbcd739a260f0fb51b9a0f57"
-    },
-    "ui.auto.cc1ebdd04e76": {
-      "text": "Idle",
-      "source_hash": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
-    },
-    "ui.auto.9913cdf871cb": {
-      "text": "FG",
-      "source_hash": "2097d9edbebf7ccc834ac87b2bf4f2b871908a7f8ef80b35a8608cbb08e0ce07"
-    },
     "ui.auto.e3de5ab0ca4c": {
       "text": "Off",
       "source_hash": "ca7981b46ecf2c1787b6d76d81d9fd7fa0ca95842e2fcc2a452869891a9334d1"
@@ -2729,14 +2705,6 @@
     "ui.auto.10064ee6dc19": {
       "text": "%s %ux",
       "source_hash": "4133dbc700c0710524401fe0c855c16d455e6e7d033c3e4d13b1aefb4ca80aee"
-    },
-    "ui.auto.ac6aaf62c596": {
-      "text": "Spoof",
-      "source_hash": "1f2c2a78aea4cb3fe62495d433633ae42c0e0ab726321a82e77e6c802bc52a69"
-    },
-    "ui.auto.f9aca9fb84ce": {
-      "text": "OP",
-      "source_hash": "9a526bb7420e1c78eab1106a3238449735c3510cbf1d60bd1de8a3ee5358dd06"
     },
     "ui.auto.c3f7e9501822": {
       "text": "FSR Anti-Lag 2.0",
@@ -2966,10 +2934,6 @@
       "text": "Reset Custom Tab",
       "source_hash": "13b381f7c7f7d064850493d008946162fa41c88f7755c6246862cef919da60a5"
     },
-    "ui.auto.5f5f1ef2bcf6": {
-      "text": "Compatibility list, known issues and FG options explained",
-      "source_hash": "62e9fb8af2caf93015c84adedcca6c1b75f8a71a269449df89d43b045545c9ed"
-    },
     "ui.auto.9c2e7cd677e3": {
       "text": "%s - %s###OptiScalerMenu",
       "source_hash": "03a71360569942d518f2ae707ca4a3029d4248bb92e0ae376f57cbceb86fde11"
@@ -3157,10 +3121,6 @@
     "ui.auto.b456f452a115": {
       "text": "Font Size",
       "source_hash": "4dd6ff92e0d9d761b43f497e2b9b1fc3b6251a9f631186cacac737e5d8182c4d"
-    },
-    "ui.auto.0e352c79c264": {
-      "text": "Before the overlay's scale, the far left is the menu's font size",
-      "source_hash": "acfb0f684622ab5d948bb45378ee37df7276ff8ca86e7b1f72ad05c4d1bd724c"
     },
     "ui.auto.65346ea759aa": {
       "text": "Letter Spacing",
@@ -3401,18 +3361,6 @@
     "ui.auto.70d5aa858afa": {
       "text": "Couldn't create it: %s",
       "source_hash": "14110a1bcc42ca650a2d3c06deae67fe977f9d3fe67385bfd796498e83e65d7b"
-    },
-    "ui.auto.290fdad91b60": {
-      "text": "VLK + Ext",
-      "source_hash": "2cef5ab36890046b8be4e94735d2e762b3a78cdc91b01d2e159c605342b404b1"
-    },
-    "ui.auto.36ca85205da8": {
-      "text": "VLK",
-      "source_hash": "49cd6195fdcc106ff3e52d0403c725faa37ded2e6f45d0aa7a4b2b8946bfb80b"
-    },
-    "ui.auto.a30a2dc7b07b": {
-      "text": "VLK Ext",
-      "source_hash": "7f81370e3730d4ab55a1e642d2b1ed8cc979464092add753fe9a2827b5a434ff"
     },
     "ui.auto.42f3d1814c8a": {
       "text": "DXGI",
@@ -3906,10 +3854,6 @@
       "text": "B50-E1",
       "source_hash": "566675925e07be2ed0abfd1f317f61bab03ac0e0f82d5b792aeec4f0c27e981d"
     },
-    "ui.auto.c6d11f6f02a6": {
-      "text": "Natural D10 (default): Natural sharpening.\nB50-E1: Natural, blended with a model taught by DLSS M, fewer dark outlines.\nWeaker on XeSS / DLSS, reaches twice the usual strength at the top of the slider.\nCrisp D10 p50: Stronger.\nDx11 runs them in fp32, Dx12 / Vulkan in half precision written for packed math.\nAll use a 25 tap (5x5) window and overshoot the local range by up to 15%.\nEach model scales the strength (Natural x0.85, B50-E1 x2.0, Crisp x1.075).",
-      "source_hash": "0aaacd8a18819100113f5521b40f77da9b388dcd5331405a0cf929cbb758cb8e"
-    },
     "ui.auto.2a8d145b8fa8": {
       "text": "LatencyFleX 1",
       "source_hash": "775b62eb655f866cd7617dbda9c0d4328b16379bbcb3a30db3ddefad30078f29"
@@ -3917,6 +3861,50 @@
     "ui.auto.f1ab08939b32": {
       "text": "LatencyFleX 1 mode",
       "source_hash": "b396560cd6468cd601d999b4ebc82d42f7ffa2f0cc5c4efaeb573ba0f468be27"
+    },
+    "ui.auto.c28f25904c8b": {
+      "text": "GT-16-Rich",
+      "source_hash": "c3874dc3d69cbadbaf6c7a22e5a15be62ca47a1993796790dbe1aa8ed9fe972a"
+    },
+    "ui.auto.6ad91fe0ba73": {
+      "text": "Natural D10\nBalanced sharpening with a natural look.\nTrained on HDR photos and synthetic scenes with simulated TAA.\n\nB50-E1\nFewer dark outlines and a higher strength range.\nTrained using a blend of Natural-V4p2 and a DLSS M teacher.\n\nCrisp D10 p50\nStronger sharpening for a crisper image.\nTrained on the same data as Natural, with sharper targets.\n\nGT-16-Rich\nEnhanced fine detail and texture recovery.\nTrained on rendered scenes including Sponza and Bistro,\nusing supersampled reference images.",
+      "source_hash": "f76dfbb0f6df1a84f947b4de0bbeacfca81fccd38ddc1eb316bc2dddb9444e93"
+    },
+    "ui.auto.ae1ef0143294": {
+      "text": "Dark",
+      "source_hash": "60acc53f13a5d1bf115878c4a785e9a43e8286c4139a8402a6ac7d23966f9153"
+    },
+    "ui.auto.a36ef8aba229": {
+      "text": "Light",
+      "source_hash": "dbcd5e7bb7a0f538810de44c3efbd813037ee3fa358747bb71fa58e157af45f7"
+    },
+    "ui.auto.3a4e447e8963": {
+      "text": "Modern",
+      "source_hash": "eef6c7f6ddd4067eb8afcea1a2104116ed5c09287b11433ed96a2b3c47cbb55c"
+    },
+    "ui.auto.a797e30923ac": {
+      "text": "Theme",
+      "source_hash": "efb52e7172b77731d996ff4f51cd7b3dcfd55fc6f07392994619418d58d170dd"
+    },
+    "ui.auto.dc0773a0f05f": {
+      "text": "%.0f px",
+      "source_hash": "66bb41a51bd97a4d00061022de493b94a0cb209e731329d7f4c40b87603bdd1c"
+    },
+    "ui.auto.23712cb89d55": {
+      "text": "Auto (%dx)",
+      "source_hash": "bd3c4fc94a93bde5aaceb08ec8170f070bf262679378d1731b8f42e1bf7a8a05"
+    },
+    "ui.auto.6fe62d0dd7db": {
+      "text": "1x",
+      "source_hash": "a048e640908046be06e00eab37742b5d5ff80964af58cfd22f7cb2de4dfe375f"
+    },
+    "ui.auto.8b48f47fb234": {
+      "text": "2x",
+      "source_hash": "b595b214b5d4865e79bd091744879680590d80e7656edd099474752aa09703de"
+    },
+    "ui.auto.cc1b51ea1386": {
+      "text": "Open Wiki\n%s",
+      "source_hash": "cf8b6889257de0c546308b06a4e7d365f5fb38ab404fac07bd15db651e04bcff"
     }
   }
 }
