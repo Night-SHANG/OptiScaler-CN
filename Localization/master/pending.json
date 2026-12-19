@@ -1,36 +1,9 @@
 {
   "locale": "zh-CN",
   "scan": {
-    "added": [
-      "ui.auto.c28f25904c8b",
-      "ui.auto.6ad91fe0ba73",
-      "ui.auto.ae1ef0143294",
-      "ui.auto.a36ef8aba229",
-      "ui.auto.3a4e447e8963",
-      "ui.auto.a797e30923ac",
-      "ui.auto.dc0773a0f05f",
-      "ui.auto.23712cb89d55",
-      "ui.auto.6fe62d0dd7db",
-      "ui.auto.8b48f47fb234",
-      "ui.auto.cc1b51ea1386"
-    ],
+    "added": [],
     "changed": [],
-    "removed": [
-      "ui.auto.816c52fd2bdd",
-      "ui.auto.5397e0583f14",
-      "ui.auto.54c33e70709f",
-      "ui.auto.cd7216b44ce3",
-      "ui.auto.cc1ebdd04e76",
-      "ui.auto.9913cdf871cb",
-      "ui.auto.ac6aaf62c596",
-      "ui.auto.f9aca9fb84ce",
-      "ui.auto.5f5f1ef2bcf6",
-      "ui.auto.0e352c79c264",
-      "ui.auto.290fdad91b60",
-      "ui.auto.36ca85205da8",
-      "ui.auto.a30a2dc7b07b",
-      "ui.auto.c6d11f6f02a6"
-    ]
+    "removed": []
   },
   "missing": [
     {
