@@ -1,7 +1,14 @@
 {
   "locale": "zh-CN",
   "scan": {
-    "added": [],
+    "added": [
+      "ui.auto.4702e2afbdda",
+      "ui.auto.86b5bfa21ad7",
+      "ui.auto.dddeced0c1e7",
+      "ui.auto.14bbd3e2727d",
+      "ui.auto.d371dabc00ac",
+      "ui.auto.f0199422ba96"
+    ],
     "changed": [],
     "removed": []
   },
@@ -1735,6 +1742,36 @@
       "key": "ui.auto.cc1b51ea1386",
       "source": "Open Wiki\n%s",
       "source_hash": "cf8b6889257de0c546308b06a4e7d365f5fb38ab404fac07bd15db651e04bcff"
+    },
+    {
+      "key": "ui.auto.4702e2afbdda",
+      "source": "FG Overlap (experimental)",
+      "source_hash": "971803dfdc6461741c86efeaa49913797b0224e5987469ea744b999b165ae67a"
+    },
+    {
+      "key": "ui.auto.86b5bfa21ad7",
+      "source": "Overlap",
+      "source_hash": "38b163f9be7c4f3be3d8ef89a23beff832e8dd9ed0a28308a47cefabca0e1c00"
+    },
+    {
+      "key": "ui.auto.dddeced0c1e7",
+      "source": "Safe (3X and up)",
+      "source_hash": "20b5c4c22d3b1100b0b3ebf3dac760e54c5a15a62ba9d9320d8b725a56381e63"
+    },
+    {
+      "key": "ui.auto.14bbd3e2727d",
+      "source": "Aggressive (2X too)",
+      "source_hash": "4a586fd0f3b290a44b37484e6e24851b8d35f9cd9370d97c039a2e302370b5aa"
+    },
+    {
+      "key": "ui.auto.d371dabc00ac",
+      "source": "Max overlapped frames",
+      "source_hash": "db02d2c55e34ce1b4510b282b228159c4abda87c30e01ab1c485473236af7b76"
+    },
+    {
+      "key": "ui.auto.f0199422ba96",
+      "source": "Turned on while the game runs: frame pacing is off.\nSave the settings and restart the game.",
+      "source_hash": "402021c012f31bc6eec442bdecc01272f4228f442c2df28c92829dc96c323b6f"
     }
   ],
   "changed": []
