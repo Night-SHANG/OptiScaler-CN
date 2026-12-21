@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "channel": "master",
-  "upstream_commit": "badcda70a11422fbfdfb67febd44600f3f643c82",
+  "upstream_commit": "08d1e649d61a0445cf79b5b8ccb8b01b51961ea9",
   "entries": {
     "ui.auto.d01f6c691e27": {
       "source": "%s is active, but not currently used by the game\nPlease enter the game",
@@ -3606,7 +3606,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/dllmain.cpp",
-          "line": 2244,
+          "line": 2247,
           "callee": ".setTitle",
           "arg": 0
         }
