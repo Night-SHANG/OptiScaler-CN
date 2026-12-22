@@ -2698,10 +2698,6 @@
       "text": "%s%s | %s | Input: %s",
       "source_hash": "16b1291e3828912de7b342721e76e48c7e80f2d83aaf5dca1fe09f9ca9445d0a"
     },
-    "ui.auto.61ae81e67bcb": {
-      "text": "%s (%.2f)",
-      "source_hash": "df2d705420554fcb068404668fc1b83c3121e4fdbac99ffc8bc8b93176deda28"
-    },
     "ui.auto.10064ee6dc19": {
       "text": "%s %ux",
       "source_hash": "4133dbc700c0710524401fe0c855c16d455e6e7d033c3e4d13b1aefb4ca80aee"
@@ -3929,6 +3925,34 @@
     "ui.auto.f0199422ba96": {
       "text": "Turned on while the game runs: frame pacing is off.\nSave the settings and restart the game.",
       "source_hash": "402021c012f31bc6eec442bdecc01272f4228f442c2df28c92829dc96c323b6f"
+    },
+    "ui.auto.b449203c05f6": {
+      "text": " +%zu",
+      "source_hash": "a9a2dd6748cafb05d4b92885a180b52dc7a9146cfe3e7ff66e87f4c6419073bb"
+    },
+    "ui.auto.31f1d9b1429d": {
+      "text": "\n#%zu %s, %ux%u -> %ux%u",
+      "source_hash": "12e9321002add950afdeef4043b71488092c74ea9361ce258f978246c5bb87c7"
+    },
+    "ui.auto.3cc233d78978": {
+      "text": ", %.2f ms",
+      "source_hash": "cd5c9efd02b63dfa69ece3ebadccdb085abbe6dc468f6e4bb7474278f5c5a4bf"
+    },
+    "ui.auto.81d4f7382698": {
+      "text": "%s%s (%.2f)",
+      "source_hash": "e0a0cfb9b5c8d8962b4bd2fb29ca466aad233836b05dcf7200b793d11b8dff5a"
+    },
+    "ui.auto.e6be15067c88": {
+      "text": "Upscalers (%zu): %.2fms (avg: %.2fms)",
+      "source_hash": "6532e975d6647a2cca5ed9624d9c3c6eb9118c46ef0719541753d6b46469062e"
+    },
+    "ui.auto.958b729b2200": {
+      "text": "Upscaler #%u, %ux%u",
+      "source_hash": "42935ce7769f75440cbbf26ab3c36d2dbc88c40828514b8d1cf13189c3e12275"
+    },
+    "ui.auto.e3cc49b36f2c": {
+      "text": "Upscaler #%u",
+      "source_hash": "6613b141350fd6184ea971e288d1638200a4c9be5a657071a328f9914e83174a"
     }
   }
 }
