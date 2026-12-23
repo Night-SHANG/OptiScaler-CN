@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "channel": "master",
-  "upstream_commit": "b1efe62b1736bd00707a8c732ef145335a3da62a",
+  "upstream_commit": "95629fa34af53e10cc58e9c0938a55693dcff9e5",
   "entries": {
     "ui.auto.d01f6c691e27": {
       "source": "%s is active, but not currently used by the game\nPlease enter the game",
