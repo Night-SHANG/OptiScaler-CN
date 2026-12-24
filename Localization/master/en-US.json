@@ -2106,65 +2106,17 @@
       "text": "FSR1",
       "source_hash": "b3290cbc23e03f4af8bf9212d3c6652e81400bbd7161a6936da77fb41ffd2d7a"
     },
-    "ui.auto.fa1bce5c639d": {
-      "text": "Default option.\nGood enough image quality and very fast.",
-      "source_hash": "34f16fe07bd413a72d96b5ca609e658f53c8a86ef69a38ce8e44e630ea4a9606"
-    },
     "ui.auto.25d7c9453148": {
       "text": "Bicubic",
       "source_hash": "d64f696cc3e423a3ca30562e3360b2c0ef98fe15b2fede9ccbda73ae46eb219e"
-    },
-    "ui.auto.d8689887cea4": {
-      "text": "Fastest traditional option.\nProduces a very soft/blurry image, but might be okay for downscaling.",
-      "source_hash": "4c5d0b521984faefc8be0d1c712bb731a6a5759aeca614b1bd42251015d34e65"
-    },
-    "ui.auto.3279107a24ea": {
-      "text": "Catmull-Rom",
-      "source_hash": "e817551fdce462530f3a943bbce204200a5032ad126f4c5acab904c269a13cc4"
-    },
-    "ui.auto.1ad6c092f61d": {
-      "text": "Designed primarily for downscaling.\nRetains good contrast with minimal artefacts, but softer than Lanczos.",
-      "source_hash": "28cb4281c606f4ffe3a1d5e034d4231b4848ad5d1ef0168d6aeecb81a279a81d"
-    },
-    "ui.auto.e7e9ce58d787": {
-      "text": "Lanczos2",
-      "source_hash": "4143056699ee8b7e5bcf938cc2825421098160dca2426485f072c2514e7f3752"
-    },
-    "ui.auto.6837e597f45a": {
-      "text": "Lighter and faster than Lanczos3.\nLess prone to ringing artefacts, but slightly blurrier.",
-      "source_hash": "c971b241d0a21bdc2a7151a0766ad14002598333104f6b1b71835b73e80c3270"
     },
     "ui.auto.e2297fd7b3ee": {
       "text": "Lanczos3",
       "source_hash": "9feb40edb86bc9d0ce4c0c54f783d6879560aa4ee2c9832a1686cf3d4830144b"
     },
-    "ui.auto.b6d4b021baae": {
-      "text": "Heavier version of Lanczos2.\nOffers the sharpest image, but is the most prone to ringing.\nConsidered the best along with Kaiser3.",
-      "source_hash": "1859e1a0b8a2431da10bd54deaf69267417663c83c123bfd289c6ffc20a2c848"
-    },
-    "ui.auto.4f6d0008aeb1": {
-      "text": "Kaiser2",
-      "source_hash": "6de2fa3781854eb3b9dd03c011ce30a2113aba42efdf44b0a42c073a4ba22ca1"
-    },
-    "ui.auto.52a26ab1a7ae": {
-      "text": "Similar to Lanczos2.\nSmoother and less prone to artefacts than Lanczos, but slightly blurrier.",
-      "source_hash": "18e20825c0cca6170182c76bb5026e700d8ea80e36ed8e0a7022a02df81e25bf"
-    },
-    "ui.auto.94eaa27055f0": {
-      "text": "Kaiser3",
-      "source_hash": "592782aa7dcbfa25aebd0bb6a25197235471bb860e8761118132aa0b892a0a28"
-    },
-    "ui.auto.093d05889ead": {
-      "text": "Similar to Lanczos3.\nFar less prone to artefacting than Lanczos3, but much heavier on the GPU.\nConsidered the best along with Lanczos3.",
-      "source_hash": "67f7a1c6f892d387d6dce99d8193b1200fc2153dcb558d177ede56d2c6a7648f"
-    },
     "ui.auto.c716084845f6": {
       "text": "MAGIC",
       "source_hash": "e7b0c01604266fd889ba808bb54be0932fabdbae6c8347ed940b81c0a6a89e66"
-    },
-    "ui.auto.c870da649cf0": {
-      "text": "Specialised to prevent artifacts.\nEliminates harsh halos for a natural look, but can appear slightly soft.",
-      "source_hash": "6a004b09d5e21ce08afd47070c329c245ffad9089e893be75c78abb6db4c339d"
     },
     "ui.auto.012e8762e3ea": {
       "text": "Downscaler",
@@ -3953,6 +3905,22 @@
     "ui.auto.e3cc49b36f2c": {
       "text": "Upscaler #%u",
       "source_hash": "6613b141350fd6184ea971e288d1638200a4c9be5a657071a328f9914e83174a"
+    },
+    "ui.auto.c206ce890b3b": {
+      "text": "Default option.\nThe fastest one, good enough up to a ratio of 2.0.\nBicubic is used above that.",
+      "source_hash": "0ce840283c8265c5602e7ad67ca98aa0857c2e6227f247f9ca2334ccf1d30a55"
+    },
+    "ui.auto.68e207914d19": {
+      "text": "Smooth, without halos around edges.\nSofter than Lanczos3, but cheaper.",
+      "source_hash": "c7fc511937ec32b123c3988587cf02d3f3dbc3b840adf9a6aed71f3f96100250"
+    },
+    "ui.auto.b6ccfece717f": {
+      "text": "The sharpest image, but also the heaviest on the GPU.\nCan have slight halos around edges.",
+      "source_hash": "7a5f225e67b4b93dc16762eaf385c7d694386d1bd75b44da6217f70505e0376b"
+    },
+    "ui.auto.41ba4fb0585c": {
+      "text": "The softest image, but with the least moire.\nCheaper than Bicubic.",
+      "source_hash": "77977ff59e95d32e78a829b05f93b2c96ec59a7d6dac2be49cd74ff0b9ba9073"
     }
   }
 }

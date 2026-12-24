@@ -1,9 +1,27 @@
 {
   "locale": "zh-CN",
   "scan": {
-    "added": [],
+    "added": [
+      "ui.auto.c206ce890b3b",
+      "ui.auto.68e207914d19",
+      "ui.auto.b6ccfece717f",
+      "ui.auto.41ba4fb0585c"
+    ],
     "changed": [],
-    "removed": []
+    "removed": [
+      "ui.auto.fa1bce5c639d",
+      "ui.auto.d8689887cea4",
+      "ui.auto.3279107a24ea",
+      "ui.auto.1ad6c092f61d",
+      "ui.auto.e7e9ce58d787",
+      "ui.auto.6837e597f45a",
+      "ui.auto.b6d4b021baae",
+      "ui.auto.4f6d0008aeb1",
+      "ui.auto.52a26ab1a7ae",
+      "ui.auto.94eaa27055f0",
+      "ui.auto.093d05889ead",
+      "ui.auto.c870da649cf0"
+    ]
   },
   "missing": [
     {
@@ -1795,6 +1813,26 @@
       "key": "ui.auto.e3cc49b36f2c",
       "source": "Upscaler #%u",
       "source_hash": "6613b141350fd6184ea971e288d1638200a4c9be5a657071a328f9914e83174a"
+    },
+    {
+      "key": "ui.auto.c206ce890b3b",
+      "source": "Default option.\nThe fastest one, good enough up to a ratio of 2.0.\nBicubic is used above that.",
+      "source_hash": "0ce840283c8265c5602e7ad67ca98aa0857c2e6227f247f9ca2334ccf1d30a55"
+    },
+    {
+      "key": "ui.auto.68e207914d19",
+      "source": "Smooth, without halos around edges.\nSofter than Lanczos3, but cheaper.",
+      "source_hash": "c7fc511937ec32b123c3988587cf02d3f3dbc3b840adf9a6aed71f3f96100250"
+    },
+    {
+      "key": "ui.auto.b6ccfece717f",
+      "source": "The sharpest image, but also the heaviest on the GPU.\nCan have slight halos around edges.",
+      "source_hash": "7a5f225e67b4b93dc16762eaf385c7d694386d1bd75b44da6217f70505e0376b"
+    },
+    {
+      "key": "ui.auto.41ba4fb0585c",
+      "source": "The softest image, but with the least moire.\nCheaper than Bicubic.",
+      "source_hash": "77977ff59e95d32e78a829b05f93b2c96ec59a7d6dac2be49cd74ff0b9ba9073"
     }
   ],
   "changed": []
