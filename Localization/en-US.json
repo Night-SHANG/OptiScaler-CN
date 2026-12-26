@@ -3266,10 +3266,6 @@
       "text": "adaptive mode",
       "source_hash": "e4d99bc5cebf59e43bb6dcc336a1c38b905e2def18305abffedef0641d29ad28"
     },
-    "ui.auto.91d73eeec9f0": {
-      "text": "AMD driver flip metering holds the flips of the generated frames\nAdaptive mode is FSR's and paces one generated frame,\nframe index mode paces more",
-      "source_hash": "8729835f4d81e1c9e0fd8243b1ecc76e3edc2c729495b8cb584f17c91afc0b81"
-    },
     "ui.auto.c9fc5e865df4": {
       "text": "Driver pacing: off, only the game's frames are shown",
       "source_hash": "4bd1531c1995362ac174a0762ab77527515df5be2bdef151794fd606947c52c2"
@@ -3329,10 +3325,6 @@
     "ui.auto.6b5d2b02c6a4": {
       "text": "Please select %s Frame Generation in the game options\nYou might need to select %s first",
       "source_hash": "7600ee63aa8224bd022cb9c6047d5578de23c46d7aea8e0273b4032f18a52e08"
-    },
-    "ui.auto.e942d107da61": {
-      "text": "Driver pacing: %s",
-      "source_hash": "7628018f775b349013d4291a822a74ce39aa7d9569aa2d9d5ec0b20a15163c49"
     },
     "ui.auto.11e7a7424479": {
       "text": "Neural (BaBa)",
@@ -3434,25 +3426,13 @@
       "text": "Crisp D10 p50",
       "source_hash": "4657886ae92b369d46162a5d395c5775e0089f41278883d97c5f59c70debe5cf"
     },
-    "ui.auto.c6ad55b3c271": {
-      "text": "Driver pacing: the driver doesn't pace the flips (%08X, status %u)",
-      "source_hash": "331b631bc3d6de4f03da7b7a744b80687e2fe0f619d9fa96df9ca055c7566609"
-    },
     "ui.auto.0239fa6eee7a": {
       "text": "The driver doesn't see the game as a fullscreen app flipped straight to the display. Try exclusive fullscreen and closing overlays (Discord, Steam, Game Bar, RTSS) and windows on top of the game.",
       "source_hash": "00346696a6717d15af0bf0dd15fdd30525b2a6c43ce7780ae6b23f5f9afce1c9"
     },
-    "ui.auto.128e5548add0": {
-      "text": "Status 7: the driver's window manager doesn't report the swapchain's window\nin its fullscreen state, the window is likely composed by DWM\nor shown on an overlay plane",
-      "source_hash": "01b52d6cf6b8c29bc3f93a564ccf44f0caabe038d5788035d7b10a24d69799aa"
-    },
     "ui.auto.7e2d2cfc5ee2": {
       "text": "The driver got flips without usable pacing info.",
       "source_hash": "0b889cf35a373effb06441fc64631a57159df75aa84dd01ef3842424473f06c0"
-    },
-    "ui.auto.f9b371fd10f3": {
-      "text": "Status 8: a flip came without a flip meter Present, with a target time of 0\nor with more generated frames than configured",
-      "source_hash": "6299eaf7100a7c9afbdc9d6d54a3988692dc98ba3b3fc339324288952d69b35e"
     },
     "ui.auto.78cf90c403af": {
       "text": "The driver has no pacing config for the swapchain.",
@@ -3490,10 +3470,6 @@
       "text": "The Vulkan driver has no frame pacing",
       "source_hash": "3759a4ff7f2cba339b5fc9a1dd5b3664fd2e3542184d2d4eb5eb2ce62b1b8077"
     },
-    "ui.auto.9a4b758a60ba": {
-      "text": "Driver pacing: the driver doesn't pace the presents (%d)",
-      "source_hash": "c45c4f041b7dc5ee9466d825ea20c74d09e418609fb9c3003fcde1ee74458640"
-    },
     "ui.auto.7f2ad9a7a125": {
       "text": "Needs a window covering the whole display",
       "source_hash": "ffca60eaeade1d9dfa409894e066c47f44834b85e1964b97c5fe276795c5a0f1"
@@ -3517,10 +3493,6 @@
     "ui.auto.95b79e95e0c2": {
       "text": "The driver refuses to pace the flips. When this stays, VSync is likely forced in the driver.",
       "source_hash": "539047fb22fed20ab78c276cef58c2b55d2e988a96d70f687ee56b7d9d178ee2"
-    },
-    "ui.auto.c8b9f2a20e8d": {
-      "text": "Status 11: the window is fine but the flips aren't eligible. The driver doesn't\npace flips it VSyncs itself unless Gmx_DriverFramePacingSupportedModes has bit 0x20.\nAlso what it reports right after a config change, before the first flip.",
-      "source_hash": "b7d61ea17abd888e9c8aa1bcbac2f607fc9d55892c4788bc19c8bfcbe7bc3e6b"
     },
     "ui.auto.2d36ea4919ec": {
       "text": "LatencyFleX 2",
@@ -3810,14 +3782,6 @@
       "text": "LatencyFleX 1 mode",
       "source_hash": "b396560cd6468cd601d999b4ebc82d42f7ffa2f0cc5c4efaeb573ba0f468be27"
     },
-    "ui.auto.c28f25904c8b": {
-      "text": "GT-16-Rich",
-      "source_hash": "c3874dc3d69cbadbaf6c7a22e5a15be62ca47a1993796790dbe1aa8ed9fe972a"
-    },
-    "ui.auto.6ad91fe0ba73": {
-      "text": "Natural D10\nBalanced sharpening with a natural look.\nTrained on HDR photos and synthetic scenes with simulated TAA.\n\nB50-E1\nFewer dark outlines and a higher strength range.\nTrained using a blend of Natural-V4p2 and a DLSS M teacher.\n\nCrisp D10 p50\nStronger sharpening for a crisper image.\nTrained on the same data as Natural, with sharper targets.\n\nGT-16-Rich\nEnhanced fine detail and texture recovery.\nTrained on rendered scenes including Sponza and Bistro,\nusing supersampled reference images.",
-      "source_hash": "f76dfbb0f6df1a84f947b4de0bbeacfca81fccd38ddc1eb316bc2dddb9444e93"
-    },
     "ui.auto.ae1ef0143294": {
       "text": "Dark",
       "source_hash": "60acc53f13a5d1bf115878c4a785e9a43e8286c4139a8402a6ac7d23966f9153"
@@ -3921,6 +3885,134 @@
     "ui.auto.41ba4fb0585c": {
       "text": "The softest image, but with the least moire.\nCheaper than Bicubic.",
       "source_hash": "77977ff59e95d32e78a829b05f93b2c96ec59a7d6dac2be49cd74ff0b9ba9073"
+    },
+    "ui.auto.9d50afaa9a4f": {
+      "text": "Limiters: %s",
+      "source_hash": "5e1833d37cc02a2b3704488b496bd377f4a6d50054757985e5b6a118d4e5b638"
+    },
+    "ui.auto.1f3397a93ae8": {
+      "text": "vkd3d-proton pacing: %s, %s",
+      "source_hash": "dc0f58eedb974cf68360ca34f9adde32796728c1911bab5b582ad30c7d9a21aa"
+    },
+    "ui.auto.3bbdb6a1fe5b": {
+      "text": "fixed rate",
+      "source_hash": "6ddadc7cd5176b62810ee319a57d589ecda35dd820a809a7390bf7553fd7426f"
+    },
+    "ui.auto.0e94cc9f0ec1": {
+      "text": "smoothed frame time",
+      "source_hash": "49a605edb420722c41026163f77b64a8aa51955739497f81cfc51b3021304d12"
+    },
+    "ui.auto.bbc17ae30f27": {
+      "text": "held by the compositor",
+      "source_hash": "ed33aa2465afe897df6ce7ff0bd3241cf9e78e0de517e5f7ad3e40b9859adca4"
+    },
+    "ui.auto.99d2f571a507": {
+      "text": "held by vkd3d-proton",
+      "source_hash": "eb80ed21a86b1f7cee19ce7292192800b3171b302a3b74a0f4c315983ead69cf"
+    },
+    "ui.auto.3f48813cf442": {
+      "text": "Fixed rate: shows every frame at the time OptiScaler gives it\nSmoothed frame time: used for the multipliers\n\nThe compositor holds the frames with Wine's Wayland driver,\nwith Xwayland vkd3d-proton does",
+      "source_hash": "3620999fe8b91ffd4be057febce57753aa9a3ba4a0e326b12c7557c268d2d8a4"
+    },
+    "ui.auto.ef97dc13c474": {
+      "text": "Driver pacing: %s, %s",
+      "source_hash": "d2b5a2e27c6a98817ced2fef9738247c5eb76faf92d1b2b9736e5ab42deb7593"
+    },
+    "ui.auto.6d114b418e8f": {
+      "text": "hardware flip queue",
+      "source_hash": "ef7af6ae004c0133b0b7f0b2258da5fc0187061fe4d7ee7def4693a2d587c8ce"
+    },
+    "ui.auto.d2fffa0c1688": {
+      "text": "driver timer",
+      "source_hash": "f0eb724fbe708d9397cb7e1b86e76b0a82f190d5850f26662a90b5d0ddc7810c"
+    },
+    "ui.auto.01b6cdec017b": {
+      "text": "Adaptive mode: smooths the frame time, used for the multipliers\non DX12 below the display's refresh rate\nFrame index mode: follows the last frame time, used for the rest\n\nHardware flip queue: the display hardware holds the frames\nDriver timer: the driver holds them, the hardware flip queue\nneeds Windows 11 22H2 or later",
+      "source_hash": "039bbf9422902d572971a4804409d8b791337889e4a1bee138f630331617e90a"
+    },
+    "ui.auto.f050e0354689": {
+      "text": "Uneven by %.2f ms",
+      "source_hash": "b3cd3323fd96e80ce3e712cfcc4a40d6c06feec3d3c3c07fa70b81a4f2686df0"
+    },
+    "ui.auto.437184e46fda": {
+      "text": "How much the time between two shown frames differs\nfrom the usual one on average, as the driver reports it",
+      "source_hash": "d9999f8cc7d923ce927fbbc3ac44e67b94d6ce59fdcf80cc2bc4383e92a26875"
+    },
+    "ui.auto.7f1934039273": {
+      "text": "Driver pacing: refused, paced by OptiScaler (%d)",
+      "source_hash": "ab91865cb6971ffc44962bc965e960121aeb48a95750753a79e60ccc0ff2210e"
+    },
+    "ui.auto.f1f5f87a7efa": {
+      "text": "Frame pacing is disabled in the driver or not supported.",
+      "source_hash": "3862179599a4bdd1e36c13525e9ac877c59c3f31c473f0a7aa507b9b2bebdcb5"
+    },
+    "ui.auto.864f39a42b73": {
+      "text": "Too many generated frames for the driver.",
+      "source_hash": "2c8bbfc6027740d807a3a49b7f8671032b8dbf909a2030f3d064b9ecce8cc70d"
+    },
+    "ui.auto.1c3e204a3576": {
+      "text": "The driver doesn't support the pacing mode.",
+      "source_hash": "4fa646dda5003d6d665b765d95c84a9806d95343e4bc62d55d476377f0f887e9"
+    },
+    "ui.auto.eb3bc8c01f62": {
+      "text": "The window is composed by Windows. Try closing overlays and windows on top of the game.",
+      "source_hash": "6453fa8c12d9cdf80468063d2fd76c00785b839ec19069f7665382533a1b9f89"
+    },
+    "ui.auto.932cab8b006c": {
+      "text": "Another app is using the driver's pacing, only one per GPU can.",
+      "source_hash": "de998628abb1e6b7a0e62544ee33b88fc6aec2d1910147f8e4495689e1b434d1"
+    },
+    "ui.auto.7fe91e57745d": {
+      "text": "Driver pacing: refused, paced by OptiScaler (%08X, status %u)",
+      "source_hash": "b3b634a30a44b3e042e8521c94f2f067473ab483b4d6351d716cb5bf60fbfd1f"
+    },
+    "ui.auto.2c9403d9932c": {
+      "text": "Also shows for a moment after the settings change",
+      "source_hash": "7775f7cf86cfa24d176863cdfb5d6a9ced26ecbdef1bb21db3fd7a144a8d2841"
+    },
+    "ui.auto.16caf7655452": {
+      "text": "vkd3d-proton",
+      "source_hash": "93268932cf38b67870067534f2854e9b3665adfa405fcc10b36acaf8b9329ade"
+    },
+    "ui.auto.29f016290e7e": {
+      "text": "Flip metering is disabled in the driver or not supported.",
+      "source_hash": "b4f7ddccf5ceecebb6fc333efca6ad0d67f27fbe766133b66b55786fff21ef2e"
+    },
+    "ui.auto.72bf2e0eaf08": {
+      "text": "Another app is using the driver's flip metering, only one per GPU can.",
+      "source_hash": "152eb8a00c6ad293479f884269a71a8416234a075b60ad9e96472e7679ea7c32"
+    },
+    "ui.auto.380cf8eee23c": {
+      "text": "Natural D10\nBalanced sharpening with a natural look.\nTrained on HDR photos and synthetic scenes with simulated TAA.\n\nB50-E1\nFewer dark outlines and a higher strength range.\nTrained using a blend of Natural-V4p2 and a DLSS M teacher.\n\nCrisp D10 p50\nStronger sharpening for a crisper image.\nTrained on the same data as Natural, with sharper targets.",
+      "source_hash": "ee080c2b854d4d487b47194194f486736c3bec9af2485985d25a469302c3744a"
+    },
+    "ui.auto.cf8468705371": {
+      "text": "Strong",
+      "source_hash": "30a04fdcb6bb10b03f55db14e88d7c1f5bcc9129d511e9b6b7dadd49bcb1a755"
+    },
+    "ui.auto.238cbf649482": {
+      "text": "Texture Strength",
+      "source_hash": "f4ff2efa1f8144bef4b8a67e7b7f18ffa9f6f65e0aefa7c75f733baf743d9e7f"
+    },
+    "ui.auto.36ea215e18f7": {
+      "text": "Brings out fine texture on top of the sharpening.\nDoesn't depend on Strength, it also works when that's 0.\n\n0 is off, 1.5 is light, 2.9 is strong.",
+      "source_hash": "9b5b8f7f81c30e1ce2fcba61ca1bc06e87c1f790cca8587ee3eb5353528d2e7e"
+    },
+    "ui.auto.45e18fd43dd3": {
+      "text": "Limiter Preset",
+      "source_hash": "121c5affe609b85339eebaf249890c2ca581fc52565b893078a19728f9838e29"
+    },
+    "ui.auto.8f1a2ba24b30": {
+      "text": "Delete key cycles the presets.\n\nPRODUCTION: Low-P, HC and HM on\nLOW-P OFF: only Low-P disabled\nALL OFF: Low-P, HC and HM disabled",
+      "source_hash": "f20c2d0f5bb3d0f0ab261f2ccd5f44b18d460171a574812fdfff6b6bd121c25a"
+    },
+    "ui.auto.b10e59f30076": {
+      "text": "Strength %s",
+      "source_hash": "0c3c94cb3eeed14875d7f233443be9daef07bfa3def2de7d2973723640d70589"
+    },
+    "ui.auto.1dc562a37608": {
+      "text": "Used instead of Strength and the game's value while this preset is active.\nFollows Strength until it's changed.",
+      "source_hash": "f83049dcbd8a32a231c14326a115cf571216ab8c8cf2d9aa75e3d1d69de4cb12"
     }
   }
 }
