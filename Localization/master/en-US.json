@@ -4013,6 +4013,14 @@
     "ui.auto.1dc562a37608": {
       "text": "Used instead of Strength and the game's value while this preset is active.\nFollows Strength until it's changed.",
       "source_hash": "f83049dcbd8a32a231c14326a115cf571216ab8c8cf2d9aa75e3d1d69de4cb12"
+    },
+    "ui.auto.ba8f6320f35a": {
+      "text": "Fullscreen Menu Detection",
+      "source_hash": "da41d71175f2f74f6d5c4479ce51c80eaf390cc29c070be34b71f0207c9570e0"
+    },
+    "ui.auto.596f4a2a485c": {
+      "text": "Lets DLSSG turn itself off when it detects a fullscreen menu\nMight not detect every menu\nGreyed out while there's no UI texture",
+      "source_hash": "258301478f723d3b136ed5b5dcf70a61dff8a56a58b454bfaa1a4bb8f9269d45"
     }
   }
 }

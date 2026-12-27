@@ -2,53 +2,11 @@
   "locale": "zh-CN",
   "scan": {
     "added": [
-      "ui.auto.9d50afaa9a4f",
-      "ui.auto.1f3397a93ae8",
-      "ui.auto.3bbdb6a1fe5b",
-      "ui.auto.0e94cc9f0ec1",
-      "ui.auto.bbc17ae30f27",
-      "ui.auto.99d2f571a507",
-      "ui.auto.3f48813cf442",
-      "ui.auto.ef97dc13c474",
-      "ui.auto.6d114b418e8f",
-      "ui.auto.d2fffa0c1688",
-      "ui.auto.01b6cdec017b",
-      "ui.auto.f050e0354689",
-      "ui.auto.437184e46fda",
-      "ui.auto.7f1934039273",
-      "ui.auto.f1f5f87a7efa",
-      "ui.auto.864f39a42b73",
-      "ui.auto.1c3e204a3576",
-      "ui.auto.eb3bc8c01f62",
-      "ui.auto.932cab8b006c",
-      "ui.auto.7fe91e57745d",
-      "ui.auto.2c9403d9932c",
-      "ui.auto.16caf7655452",
-      "ui.auto.29f016290e7e",
-      "ui.auto.72bf2e0eaf08",
-      "ui.auto.380cf8eee23c",
-      "ui.auto.cf8468705371",
-      "ui.auto.238cbf649482",
-      "ui.auto.36ea215e18f7",
-      "ui.auto.45e18fd43dd3",
-      "ui.auto.8f1a2ba24b30",
-      "ui.auto.b10e59f30076",
-      "ui.auto.1dc562a37608"
+      "ui.auto.ba8f6320f35a",
+      "ui.auto.596f4a2a485c"
     ],
-    "changed": [
-      "ui.auto.ef97dc13c474"
-    ],
-    "removed": [
-      "ui.auto.91d73eeec9f0",
-      "ui.auto.e942d107da61",
-      "ui.auto.c6ad55b3c271",
-      "ui.auto.128e5548add0",
-      "ui.auto.f9b371fd10f3",
-      "ui.auto.9a4b758a60ba",
-      "ui.auto.c8b9f2a20e8d",
-      "ui.auto.c28f25904c8b",
-      "ui.auto.6ad91fe0ba73"
-    ]
+    "changed": [],
+    "removed": []
   },
   "missing": [
     {
@@ -1975,6 +1933,16 @@
       "key": "ui.auto.1dc562a37608",
       "source": "Used instead of Strength and the game's value while this preset is active.\nFollows Strength until it's changed.",
       "source_hash": "f83049dcbd8a32a231c14326a115cf571216ab8c8cf2d9aa75e3d1d69de4cb12"
+    },
+    {
+      "key": "ui.auto.ba8f6320f35a",
+      "source": "Fullscreen Menu Detection",
+      "source_hash": "da41d71175f2f74f6d5c4479ce51c80eaf390cc29c070be34b71f0207c9570e0"
+    },
+    {
+      "key": "ui.auto.596f4a2a485c",
+      "source": "Lets DLSSG turn itself off when it detects a fullscreen menu\nMight not detect every menu\nGreyed out while there's no UI texture",
+      "source_hash": "258301478f723d3b136ed5b5dcf70a61dff8a56a58b454bfaa1a4bb8f9269d45"
     }
   ],
   "changed": []
