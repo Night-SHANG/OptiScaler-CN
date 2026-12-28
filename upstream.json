@@ -3,6 +3,6 @@
   "branch": "master",
   "commit": "auto",
   "stable_release": "v0.9.5",
-  "last_scanned_commit": "7e008081f3d4d6f35cb3060774251469ffc88472",
+  "last_scanned_commit": "43c528c957292d11cd75823d5cf02ab256f4ae09",
   "last_released_upstream_tag": "v0.9.5"
 }

@@ -1,10 +1,7 @@
 {
   "locale": "zh-CN",
   "scan": {
-    "added": [
-      "ui.auto.ba8f6320f35a",
-      "ui.auto.596f4a2a485c"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
   },
