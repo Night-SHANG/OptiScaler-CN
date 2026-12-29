@@ -1518,10 +1518,6 @@
       "text": "List of FGs reported by FFX SDK",
       "source_hash": "71692ab07904e12c20ad59b07b6eae217bb00e1d24c0f62ad6eca1562abf7ff1"
     },
-    "ui.auto.071edebfc3a2": {
-      "text": "Change FG",
-      "source_hash": "cfdfc928776980d1f67c0ac8c3ed48bd039bf31372bdcdca1865c60649106cf2"
-    },
     "ui.auto.3b6d47196702": {
       "text": "Allow Async",
       "source_hash": "58f3f23c77527515a7e10e4435fca634a771d457a5a410e4bfaaae0513ba52f2"
@@ -3594,10 +3590,6 @@
       "text": "Distance scale",
       "source_hash": "28e67368e25a9d5f708891cea0351879d455d9653fdf9629a60247ce074a59fc"
     },
-    "ui.auto.a1c18e5f4edb": {
-      "text": "How far things are in the game's own units.\nNeeded to keep up with walking, not just with turning.\nA wrong value makes the image wobble while you walk.\nUnreal Engine is usually around 1000",
-      "source_hash": "4fd579e92aa62f452077cdb1fc2d72f3a4b9d910a9c37616137e2fb7ccd0dbe8"
-    },
     "ui.auto.3d5907fa0d13": {
       "text": "Read mouse as late as possible",
       "source_hash": "93e93b2c7270b99ecbbfd4f81ae80de178befb48c38b03028fa7434e45b0c00a"
@@ -4021,6 +4013,10 @@
     "ui.auto.596f4a2a485c": {
       "text": "Lets DLSSG turn itself off when it detects a fullscreen menu\nMight not detect every menu\nGreyed out while there's no UI texture",
       "source_hash": "258301478f723d3b136ed5b5dcf70a61dff8a56a58b454bfaa1a4bb8f9269d45"
+    },
+    "ui.auto.d95e410cdabb": {
+      "text": "How far things are in the game's own units.\nNeeded to keep up with walking, not just with turning.\nA wrong value makes the image wobble while you walk.\nUnreal Engine is usually around 1, or 1000\nwhen only its DLSSG is replaced",
+      "source_hash": "5a0bf0fe57c12074b07176b7e6fd7b03d47d28bff2a7fc462a3f3e3c939dc954"
     }
   }
 }
