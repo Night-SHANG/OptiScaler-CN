@@ -1,9 +1,13 @@
 {
   "locale": "zh-CN",
   "scan": {
-    "added": [],
+    "added": [
+      "ui.auto.31becce22538"
+    ],
     "changed": [],
-    "removed": []
+    "removed": [
+      "ui.auto.36ea215e18f7"
+    ]
   },
   "missing": [
     {
@@ -1902,11 +1906,6 @@
       "source_hash": "f4ff2efa1f8144bef4b8a67e7b7f18ffa9f6f65e0aefa7c75f733baf743d9e7f"
     },
     {
-      "key": "ui.auto.36ea215e18f7",
-      "source": "Brings out fine texture on top of the sharpening.\nDoesn't depend on Strength, it also works when that's 0.\n\n0 is off, 1.5 is light, 2.9 is strong.",
-      "source_hash": "9b5b8f7f81c30e1ce2fcba61ca1bc06e87c1f790cca8587ee3eb5353528d2e7e"
-    },
-    {
       "key": "ui.auto.45e18fd43dd3",
       "source": "Limiter Preset",
       "source_hash": "121c5affe609b85339eebaf249890c2ca581fc52565b893078a19728f9838e29"
@@ -1940,6 +1939,11 @@
       "key": "ui.auto.d95e410cdabb",
       "source": "How far things are in the game's own units.\nNeeded to keep up with walking, not just with turning.\nA wrong value makes the image wobble while you walk.\nUnreal Engine is usually around 1, or 1000\nwhen only its DLSSG is replaced",
       "source_hash": "5a0bf0fe57c12074b07176b7e6fd7b03d47d28bff2a7fc462a3f3e3c939dc954"
+    },
+    {
+      "key": "ui.auto.31becce22538",
+      "source": "Brings out fine texture on top of the sharpening.\n\n0 is off, 1.5 is light, 2.9 is strong.",
+      "source_hash": "b5af6fb4a34ea22cdbdfa5eb428f4e51b6c4f7757a8517ccc2b02109c39000d4"
     }
   ],
   "changed": []
